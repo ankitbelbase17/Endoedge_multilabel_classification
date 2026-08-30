@@ -19,7 +19,7 @@ Read this file first when picking the work up in a new session.
 | `scripts/harness.py` | chains runs, atomic state, auto-resume from newest checkpoint |
 | `scripts/13_key_presence_csv.py` | regenerates `reports/schema_key_presence.csv` |
 | `configs/train_v2.yaml` | all training knobs |
-| `configs/target_schema_v2.json` | formal draft-07 schema for the 9-key target |
+| `configs/target_schema_v2.json` | draft-07 schema: sparse training target at the root, dense annotation record under `definitions` |
 | `reports/schema_key_presence.csv` | **source of truth for training** (29,938 rows) |
 | `run_chain.sh` | login-node launcher (use with `setsid`) |
 | `run_chain.sbatch` | compute-node launcher — **preferred**, see §6 |
@@ -61,8 +61,10 @@ LIMUC rows are Mayo 1–3 where vascular-pattern loss is definitional. Only 6 im
 v1 → v2 remap: 54 source classes → 43 target signatures with **0 within-dataset
 collisions** (lossless). All 29,938 targets validate against `configs/target_schema_v2.json`.
 
-⚠️ Note the mismatch: the JSON Schema says all nine keys are always present. That
-describes the *annotation record*. The **training target is sparse** — see §3.
+`configs/target_schema_v2.json` carries both forms and keeps them distinct: the
+**root** is the sparse training target (§3) and `definitions.annotation_record` is
+the dense nine-key form the CSV pipeline works with. All 29,938 images validate
+against both, 0 failures.
 
 ---
 
@@ -181,7 +183,8 @@ Plain `nohup ... &` does **not** survive the session's process-group teardown �
 ## 8. Open items
 
 - `src/endoedge/schema.py` is still v1 (6 keys). Training does not read it, but it
-  should be brought to v2 before anyone trusts it.
+  should be brought to v2 before anyone trusts it. `configs/target_schema_v2.json`
+  is the authority in the meantime.
 - `jsonl/*.jsonl` are v1-era and stale. Training reads the CSV, not these.
 - Each checkpoint is **19 GB** because `get_state_dict` serialises all 8.85 B base
   params although only 663.7 M are trainable. Saving trainables only would cut it ~7×.

@@ -2,57 +2,144 @@
   "$schema": "http://json-schema.org/draft-07/schema#",
   "$id": "endoedge/target_schema_v2",
   "title": "Endo_edge unified GI endoscopy report target (v2)",
-  "description": "One JSON object per image. All nine keys are ALWAYS present; null means the source annotation does not establish a value, not that the value is negative.",
+  "description": "The TRAINING TARGET: the JSON object the model is taught to emit for one image. It carries ONLY the keys the source annotation establishes; a key that is not established is OMITTED, never emitted as null. Because those tokens never appear in the assistant turn they never enter the cross-entropy, so the masking is structural and no separate loss mask is needed. Consequently `null` is not a legal value anywhere in this schema. The dense nine-key form that the annotation pipeline works with -- all keys always present, null meaning 'not established' -- is kept below as `definitions.annotation_record`. Measured over all 29,938 images: targets carry 2, 4, 5 or 6 keys in exactly 8 distinct key sets; no image establishes more than 6.",
+
   "type": "object",
   "additionalProperties": false,
-  "required": ["abnormality_present","abnormality_type","grade","instrument_present",
-               "landmark","landmark_certain","prep_quality","procedure","tract"],
+  "minProperties": 2,
+  "maxProperties": 6,
+
+  "required": ["instrument_present", "landmark_certain"],
+
+  "dependencies": {
+    "abnormality_type": ["abnormality_present"],
+    "grade":            ["abnormality_present", "abnormality_type", "tract"],
+    "landmark":         ["landmark_certain", "tract"],
+    "procedure":        ["abnormality_present", "tract"],
+    "prep_quality":     ["tract"]
+  },
+
   "properties": {
     "abnormality_present": {
-      "description": "Is a pathological abnormality visible? null = not established by the source.",
-      "type": ["boolean","null"]
+      "description": "Is a pathological abnormality visible? Present only when the source annotation settles the question.",
+      "$ref": "#/definitions/bool"
     },
     "abnormality_type": {
-      "description": "Pathology only. Instruments and procedures live in their own keys.",
-      "type": ["string","null"],
-      "enum": ["ulcerative_colitis","polyp","esophagitis","barretts","blood_in_lumen",
-               "colorectal_cancer","mucosal_inflammation","angiectasia","erythema",
-               "esophageal_varices","ulcer","hemorrhoids", null]
+      "description": "Pathology only. Instruments and procedures live in their own keys. Implies abnormality_present.",
+      "$ref": "#/definitions/abnormality_type"
     },
     "grade": {
-      "description": "Severity, only for findings the corpus grades. Valid values depend on abnormality_type.",
-      "type": ["string","null"],
-      "enum": ["a","b-d","short-segment","long-segment","0-1","1","1-2","2","2-3","3", null]
+      "description": "Severity. Only three abnormality types are graded by the corpus, and their scales are disjoint -- see the allOf below.",
+      "$ref": "#/definitions/grade"
     },
     "instrument_present": {
-      "description": "An accessory tool / instrument is visible in the frame. Never null.",
+      "description": "An accessory tool / instrument is visible in the frame. Established for every image, so always present.",
       "type": "boolean"
     },
     "landmark": {
-      "description": "Anatomical landmark visible in the frame.",
-      "type": ["string","null"],
-      "enum": ["esophagus","gej_zline","stomach","retroflex_stomach","pylorus","duodenal_bulb",
-               "small_bowel_terminal_ileum","cecum","ileocecal_valve","large_bowel_mucosa",
-               "retroflex_rectum","colon_diverticula", null]
+      "description": "Anatomical landmark visible in the frame. Present only for the 8,863 landmark images; implies tract.",
+      "$ref": "#/definitions/landmark"
     },
     "landmark_certain": {
-      "description": "false = anatomy UNKNOWN (not annotated), not anatomy absent. Never null.",
+      "description": "false = anatomy UNKNOWN (not annotated), NOT anatomy absent. Established for every image, so always present. false whenever `landmark` is omitted.",
       "type": "boolean"
     },
     "prep_quality": {
       "description": "Bowel preparation / mucosal view quality (Boston Bowel Prep Scale).",
-      "type": ["string","null"],
-      "enum": ["adequate","inadequate","impacted_stool", null]
+      "$ref": "#/definitions/prep_quality"
     },
     "procedure": {
       "description": "Therapeutic intervention shown. Distinct from a pathological finding.",
-      "type": ["string","null"],
-      "enum": ["dyed_lifted_polyp","dyed_resection_margin","resected_polyp","resection_margin", null]
+      "$ref": "#/definitions/procedure"
     },
     "tract": {
       "description": "Which GI tract the image is from.",
-      "type": ["string","null"],
-      "enum": ["upper","lower", null]
+      "$ref": "#/definitions/tract"
+    }
+  },
+
+  "allOf": [
+    {
+      "$comment": "grade scales are per-abnormality and do not overlap.",
+      "if":   {"required": ["grade"], "properties": {"abnormality_type": {"const": "ulcerative_colitis"}}},
+      "then": {"properties": {"grade": {"enum": ["0-1", "1", "1-2", "2", "2-3", "3"]}}}
+    },
+    {
+      "if":   {"required": ["grade"], "properties": {"abnormality_type": {"const": "esophagitis"}}},
+      "then": {"properties": {"grade": {"enum": ["a", "b-d"]}}}
+    },
+    {
+      "if":   {"required": ["grade"], "properties": {"abnormality_type": {"const": "barretts"}}},
+      "then": {"properties": {"grade": {"enum": ["short-segment", "long-segment"]}}}
+    },
+    {
+      "$comment": "Only those three types are graded at all.",
+      "if":   {"required": ["grade"]},
+      "then": {"properties": {"abnormality_type": {"enum": ["ulcerative_colitis", "esophagitis", "barretts"]}}}
+    },
+    {
+      "$comment": "Naming a landmark is what makes the anatomy certain.",
+      "if":   {"required": ["landmark"]},
+      "then": {"properties": {"landmark_certain": {"const": true}}}
+    },
+    {
+      "$comment": "No landmark named means the anatomy was not annotated.",
+      "if":   {"not": {"required": ["landmark"]}},
+      "then": {"properties": {"landmark_certain": {"const": false}}}
+    },
+    {
+      "$comment": "Landmark and tract must agree on upper vs lower GI.",
+      "if":   {"properties": {"landmark": {"enum": ["esophagus", "gej_zline", "stomach", "retroflex_stomach", "pylorus", "duodenal_bulb"]}}, "required": ["landmark"]},
+      "then": {"properties": {"tract": {"const": "upper"}}}
+    },
+    {
+      "if":   {"properties": {"landmark": {"enum": ["small_bowel_terminal_ileum", "cecum", "ileocecal_valve", "large_bowel_mucosa", "retroflex_rectum", "colon_diverticula"]}}, "required": ["landmark"]},
+      "then": {"properties": {"tract": {"const": "lower"}}}
+    }
+  ],
+
+  "definitions": {
+    "bool": {"type": "boolean"},
+    "abnormality_type": {
+      "type": "string",
+      "enum": ["ulcerative_colitis", "polyp", "esophagitis", "barretts", "blood_in_lumen",
+               "colorectal_cancer", "mucosal_inflammation", "angiectasia", "erythema",
+               "esophageal_varices", "ulcer", "hemorrhoids"]
+    },
+    "grade": {
+      "type": "string",
+      "enum": ["a", "b-d", "short-segment", "long-segment", "0-1", "1", "1-2", "2", "2-3", "3"]
+    },
+    "landmark": {
+      "type": "string",
+      "enum": ["esophagus", "gej_zline", "stomach", "retroflex_stomach", "pylorus", "duodenal_bulb",
+               "small_bowel_terminal_ileum", "cecum", "ileocecal_valve", "large_bowel_mucosa",
+               "retroflex_rectum", "colon_diverticula"]
+    },
+    "prep_quality": {"type": "string", "enum": ["adequate", "inadequate", "impacted_stool"]},
+    "procedure": {
+      "type": "string",
+      "enum": ["dyed_lifted_polyp", "dyed_resection_margin", "resected_polyp", "resection_margin"]
+    },
+    "tract": {"type": "string", "enum": ["upper", "lower"]},
+
+    "annotation_record": {
+      "$comment": "The dense internal form used by the annotation/CSV pipeline, NOT the training target. All nine keys are always present and null means 'the source annotation does not establish a value' -- it never means a negative. dataset_v2.RecordV2.answer projects this down to the sparse target above by dropping every key whose has_<key> column is 'no'.",
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["abnormality_present", "abnormality_type", "grade", "instrument_present",
+                   "landmark", "landmark_certain", "prep_quality", "procedure", "tract"],
+      "properties": {
+        "abnormality_present": {"type": ["boolean", "null"]},
+        "abnormality_type":    {"oneOf": [{"$ref": "#/definitions/abnormality_type"}, {"type": "null"}]},
+        "grade":               {"oneOf": [{"$ref": "#/definitions/grade"}, {"type": "null"}]},
+        "instrument_present":  {"type": "boolean"},
+        "landmark":            {"oneOf": [{"$ref": "#/definitions/landmark"}, {"type": "null"}]},
+        "landmark_certain":    {"type": "boolean"},
+        "prep_quality":        {"oneOf": [{"$ref": "#/definitions/prep_quality"}, {"type": "null"}]},
+        "procedure":           {"oneOf": [{"$ref": "#/definitions/procedure"}, {"type": "null"}]},
+        "tract":               {"oneOf": [{"$ref": "#/definitions/tract"}, {"type": "null"}]}
+      }
     }
   }
 }

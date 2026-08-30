@@ -366,7 +366,7 @@ A(table([
 A(P("Files", 'h1'))
 A(table([
   ["Path","Purpose"],
-  ["configs/target_schema_v2.json","Formal JSON Schema; all 29,938 targets validate, 0 failures"],
+  ["configs/target_schema_v2.json","Sparse training target + dense annotation record; all 29,938 validate against both, 0 failures"],
   ["configs/train_v2.yaml","The three runs and all hyperparameters"],
   ["reports/schema_key_presence.csv","29,938 x 25 — per-image key presence and values"],
   ["src/endoedge/prompts_v2.py","25 role prompts, paired/unpaired construction"],
