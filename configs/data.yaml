@@ -1,0 +1,63 @@
+# Endo_edge -- data pipeline configuration.
+# python3 scripts/10_check_dataloader.py --config configs/data.yaml
+
+data:
+  root: /iopsstor/scratch/cscs/dthapa/EndoEdge
+  # jsonl_dir: null                 # defaults to <root>/jsonl
+  splits:
+    train: train.jsonl
+    val: val.jsonl
+    test: test.jsonl
+
+  # The JSONL was written against another user's scratch, which is read-only
+  # from this account. Paths under these roots are rewritten onto `root` as the
+  # rows are read; nothing on disk is modified.
+  stale_roots:
+    - /iopsstor/scratch/cscs/dbartaula/Endo_edge
+    - /capstor/scratch/cscs/dbartaula/Endo_edge
+
+  check_images_exist: true
+  drop_missing_images: true
+
+  # sources: [gastrovision, hyperkvasir, limuc]   # null = all three
+  # Fold angiectasia / erythema / esophageal_varices / ulcer / hemorrhoids into
+  # one residual class. Off by default: it is an evaluation decision, and those
+  # classes are still worth keeping distinct in the data.
+  fold_rare_findings: false
+  max_records: null                 # debug only: truncate each split
+
+processor:
+  model_id: Qwen/Qwen3-VL-8B-Instruct
+  # Qwen3-VL: patch 16, merge 2 -> one visual token per 32x32 px block, so the
+  # visual token ceiling is max_pixels / 1024.
+  #   128*128  =  16384 ->  16 tokens floor
+  #   768*768  = 589824 -> 576 tokens ceiling
+  # The checkpoint default is 16.7 Mpx (~16k tokens); leaving it unset would let
+  # one 2 Mpx GastroVision frame dominate the sequence.
+  min_pixels: 16384
+  max_pixels: 589824
+  max_length: 1024
+  on_overflow: error                # error | warn | skip
+  trust_remote_code: false
+
+loader:
+  batch_size: 4
+  eval_batch_size: 8
+  num_workers: 8
+  pin_memory: true
+  prefetch_factor: 4
+  persistent_workers: true
+  drop_last: true
+  seed: 0
+
+  # Long tail: ulcerative_colitis has 6,022 images, ulcer and hemorrhoids have
+  # 6. alpha=0.5 is inverse-sqrt frequency -- lifts the tail without letting six
+  # images own an epoch. Pair with a class-balanced or focal loss and report
+  # macro-F1 with per-class recall.
+  balance: true
+  balance_key: combined             # landmark | finding | grade | task | combined
+  balance_alpha: 0.5
+  samples_per_epoch: null           # defaults to len(train)
+  replacement: true
+
+# log_dir: null                     # defaults to <root>/logs

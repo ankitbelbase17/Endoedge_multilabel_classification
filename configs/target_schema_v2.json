@@ -1,0 +1,58 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "$id": "endoedge/target_schema_v2",
+  "title": "Endo_edge unified GI endoscopy report target (v2)",
+  "description": "One JSON object per image. All nine keys are ALWAYS present; null means the source annotation does not establish a value, not that the value is negative.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["abnormality_present","abnormality_type","grade","instrument_present",
+               "landmark","landmark_certain","prep_quality","procedure","tract"],
+  "properties": {
+    "abnormality_present": {
+      "description": "Is a pathological abnormality visible? null = not established by the source.",
+      "type": ["boolean","null"]
+    },
+    "abnormality_type": {
+      "description": "Pathology only. Instruments and procedures live in their own keys.",
+      "type": ["string","null"],
+      "enum": ["ulcerative_colitis","polyp","esophagitis","barretts","blood_in_lumen",
+               "colorectal_cancer","mucosal_inflammation","angiectasia","erythema",
+               "esophageal_varices","ulcer","hemorrhoids", null]
+    },
+    "grade": {
+      "description": "Severity, only for findings the corpus grades. Valid values depend on abnormality_type.",
+      "type": ["string","null"],
+      "enum": ["a","b-d","short-segment","long-segment","0-1","1","1-2","2","2-3","3", null]
+    },
+    "instrument_present": {
+      "description": "An accessory tool / instrument is visible in the frame. Never null.",
+      "type": "boolean"
+    },
+    "landmark": {
+      "description": "Anatomical landmark visible in the frame.",
+      "type": ["string","null"],
+      "enum": ["esophagus","gej_zline","stomach","retroflex_stomach","pylorus","duodenal_bulb",
+               "small_bowel_terminal_ileum","cecum","ileocecal_valve","large_bowel_mucosa",
+               "retroflex_rectum","colon_diverticula", null]
+    },
+    "landmark_certain": {
+      "description": "false = anatomy UNKNOWN (not annotated), not anatomy absent. Never null.",
+      "type": "boolean"
+    },
+    "prep_quality": {
+      "description": "Bowel preparation / mucosal view quality (Boston Bowel Prep Scale).",
+      "type": ["string","null"],
+      "enum": ["adequate","inadequate","impacted_stool", null]
+    },
+    "procedure": {
+      "description": "Therapeutic intervention shown. Distinct from a pathological finding.",
+      "type": ["string","null"],
+      "enum": ["dyed_lifted_polyp","dyed_resection_margin","resected_polyp","resection_margin", null]
+    },
+    "tract": {
+      "description": "Which GI tract the image is from.",
+      "type": ["string","null"],
+      "enum": ["upper","lower", null]
+    }
+  }
+}

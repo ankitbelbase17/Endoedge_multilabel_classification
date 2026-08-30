@@ -1,0 +1,27 @@
+# ---- datasets: 12 GB of endoscopy frames, fetched by scripts/00*_download.sh
+data/
+
+# ---- training artefacts: checkpoints are ~19 GB each
+runs/
+wandb/
+*.distcp
+*.safetensors
+*.pt
+
+# ---- download / job logs (regenerable, mostly progress-bar noise)
+logs/
+runs_harness.out
+slurm-*.out
+
+# ---- python
+__pycache__/
+*.py[cod]
+.venv/
+envs/
+
+# ---- misc
+*.png
+.DS_Store
+
+# ---- intermediate md5/path caches for the coverage scripts
+reports/.cache/
