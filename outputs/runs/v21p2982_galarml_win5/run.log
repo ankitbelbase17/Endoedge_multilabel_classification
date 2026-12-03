@@ -1,0 +1,6 @@
+2026-11-19 16:51:30,902 INFO    findings_window: v21p2982_galarml_win5: 1594 kept frames, 319 windows of 5
+2026-11-19 16:52:04,644 INFO    vlm: galar_read: 100/319 online calls done
+2026-11-19 16:52:36,101 INFO    vlm: galar_read: 200/319 online calls done
+2026-11-19 16:53:06,736 INFO    vlm: galar_read: 300/319 online calls done
+2026-11-19 16:53:14,428 INFO    vlm: galar_read: 319 calls, 0 failed, 1165381+57690 tokens, $0.5374
+2026-11-19 16:53:14,460 INFO    findings_window: done: 1594 frames, 0 failed; {'cached_tokens_galar_read': 70272.0, 'calls_galar_read': 319.0, 'failed_galar_read': 0.0, 'prompt_tokens_galar_read': 1165381.0, 'completion_tokens_galar_read': 57690.0, 'cost_usd_galar_read': 0.53737, 'cost_usd_total': 0.53737}

@@ -1,0 +1,114 @@
+{
+ "video": 64,
+ "system": "PillCam SB3",
+ "split": "test",
+ "n_frames": 9205,
+ "event_gap_rows": 3,
+ "sections_visited": [
+  "small intestine"
+ ],
+ "reached_colon": false,
+ "transit_rows": {
+  "gastric": null,
+  "small_bowel": null
+ },
+ "landmarks_first_frame": {
+  "z-line": null,
+  "pylorus": null,
+  "ampulla of vater": null,
+  "ileocecal valve": null
+ },
+ "findings_by_section": {
+  "small intestine": [
+   {
+    "label": "erosion",
+    "saurin": "P1",
+    "repo_finding_type": "erosion",
+    "n_events": 6,
+    "n_pos_frames": 21,
+    "frames": [
+     [
+      750,
+      765
+     ],
+     [
+      11145,
+      11150
+     ],
+     [
+      12360,
+      12360
+     ],
+     [
+      13330,
+      13330
+     ],
+     [
+      23200,
+      23240
+     ],
+     [
+      28310,
+      28325
+     ]
+    ]
+   },
+   {
+    "label": "ulcer",
+    "saurin": "P2",
+    "repo_finding_type": "ulcer",
+    "n_events": 6,
+    "n_pos_frames": 26,
+    "frames": [
+     [
+      12175,
+      12180
+     ],
+     [
+      12320,
+      12335
+     ],
+     [
+      12365,
+      12400
+     ],
+     [
+      12430,
+      12440
+     ],
+     [
+      13385,
+      13410
+     ],
+     [
+      36390,
+      36405
+     ]
+    ]
+   },
+   {
+    "label": "lymphangioectasis",
+    "saurin": "P0",
+    "repo_finding_type": "other",
+    "n_events": 2,
+    "n_pos_frames": 18,
+    "frames": [
+     [
+      36260,
+      36355
+     ],
+     [
+      43970,
+      43970
+     ]
+    ]
+   }
+  ]
+ },
+ "study_labels": [
+  "erosion",
+  "lymphangioectasis",
+  "ulcer"
+ ],
+ "study_saurin_max": "P2"
+}

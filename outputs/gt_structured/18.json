@@ -1,0 +1,78 @@
+{
+ "video": 18,
+ "system": "PillCam SB3",
+ "split": "trainval",
+ "n_frames": 12044,
+ "event_gap_rows": 3,
+ "sections_visited": [
+  "mouth",
+  "esophagus",
+  "stomach",
+  "small intestine",
+  "colon"
+ ],
+ "reached_colon": true,
+ "transit_rows": {
+  "gastric": 178,
+  "small_bowel": 7684
+ },
+ "landmarks_first_frame": {
+  "z-line": 560,
+  "pylorus": 1430,
+  "ampulla of vater": null,
+  "ileocecal valve": 39875
+ },
+ "findings_by_section": {
+  "stomach": [
+   {
+    "label": "erythema",
+    "saurin": "P1",
+    "repo_finding_type": "erythema",
+    "n_events": 1,
+    "n_pos_frames": 3,
+    "frames": [
+     [
+      1390,
+      1400
+     ]
+    ]
+   }
+  ],
+  "small intestine": [
+   {
+    "label": "hematin",
+    "saurin": "P2",
+    "repo_finding_type": "bleeding",
+    "n_events": 1,
+    "n_pos_frames": 2,
+    "frames": [
+     [
+      28650,
+      28655
+     ]
+    ]
+   }
+  ],
+  "colon": [
+   {
+    "label": "polyp",
+    "saurin": "P2",
+    "repo_finding_type": "polyp",
+    "n_events": 1,
+    "n_pos_frames": 38,
+    "frames": [
+     [
+      57145,
+      57330
+     ]
+    ]
+   }
+  ]
+ },
+ "study_labels": [
+  "erythema",
+  "hematin",
+  "polyp"
+ ],
+ "study_saurin_max": "P2"
+}

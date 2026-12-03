@@ -1,0 +1,52 @@
+{
+ "video": 55,
+ "sections": [
+  {
+   "section": "stomach",
+   "repo_segments": [
+    "stomach"
+   ],
+   "lines": [
+    "Luminal blood in 3 episodes (frames 98-192; 47 positive frames; Saurin P2)."
+   ]
+  },
+  {
+   "section": "small intestine",
+   "repo_segments": [
+    "duodenum",
+    "jejunum",
+    "ileum"
+   ],
+   "lines": [
+    "Luminal blood in 17 episodes (frames 2,222-26,719; 114 positive frames; Saurin P2).",
+    "Erythema in 4 episodes (frames 19,931-20,079; 62 positive frames; Saurin P1).",
+    "Erosion in 3 episodes (frames 4,494-26,703; 22 positive frames; Saurin P1).",
+    "Foreign body in 1 episode (frames 1,260-1,262; 3 positive frames; Saurin P0)."
+   ]
+  },
+  {
+   "section": "colon",
+   "repo_segments": [
+    "cecum",
+    "ascending_colon",
+    "transverse_colon",
+    "descending_colon",
+    "sigmoid_colon",
+    "rectum"
+   ],
+   "lines": [
+    "Luminal blood in 84 episodes (frames 27,713-121,023; 6069 positive frames; Saurin P2).",
+    "Erosion in 11 episodes (frames 61,372-120,944; 191 positive frames; Saurin P1)."
+   ]
+  }
+ ],
+ "impression": "Findings by bleeding potential - P2: blood (colon), blood (small intestine), blood (stomach); P1: erosion (colon), erosion (small intestine), erythema (small intestine); P0: foreign body (small intestine). Complete study: capsule reached the colon. Gastric transit 1,170 frames (1.0% of recording); small-bowel transit 26,416 frames (21.7%).",
+ "recommendation": "",
+ "study_labels": [
+  "blood",
+  "erosion",
+  "erythema",
+  "foreign body"
+ ],
+ "study_saurin_max": "P2"
+}

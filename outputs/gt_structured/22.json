@@ -1,0 +1,81 @@
+{
+ "video": 22,
+ "system": "PillCam SB3",
+ "split": "trainval",
+ "n_frames": 7529,
+ "event_gap_rows": 3,
+ "sections_visited": [
+  "mouth",
+  "esophagus",
+  "stomach",
+  "small intestine"
+ ],
+ "reached_colon": false,
+ "transit_rows": {
+  "gastric": 6,
+  "small_bowel": null
+ },
+ "landmarks_first_frame": {
+  "z-line": null,
+  "pylorus": 130,
+  "ampulla of vater": null,
+  "ileocecal valve": null
+ },
+ "findings_by_section": {
+  "small intestine": [
+   {
+    "label": "angiectasia",
+    "saurin": "P2",
+    "repo_finding_type": "other",
+    "n_events": 1,
+    "n_pos_frames": 4,
+    "frames": [
+     [
+      8310,
+      8325
+     ]
+    ]
+   },
+   {
+    "label": "lymphangioectasis",
+    "saurin": "P0",
+    "repo_finding_type": "other",
+    "n_events": 1,
+    "n_pos_frames": 10,
+    "frames": [
+     [
+      29950,
+      29995
+     ]
+    ]
+   },
+   {
+    "label": "hematin",
+    "saurin": "P2",
+    "repo_finding_type": "bleeding",
+    "n_events": 3,
+    "n_pos_frames": 16,
+    "frames": [
+     [
+      33580,
+      33595
+     ],
+     [
+      35820,
+      35835
+     ],
+     [
+      36585,
+      36630
+     ]
+    ]
+   }
+  ]
+ },
+ "study_labels": [
+  "angiectasia",
+  "hematin",
+  "lymphangioectasis"
+ ],
+ "study_saurin_max": "P2"
+}

@@ -1,0 +1,11 @@
+label,tier,gt_events,gt_pos_frames,gt_pos_frames_kept,gt_sections,gpt_frames_kept,gpt_episodes,gpt_sections,frame_tp,frame_fp,frame_fn,frame_precision,frame_recall,gt_events_seen,gt_events_detected,event_recall,gpt_episodes_matching_gt,gpt_false_episodes,episode_precision
+ulcer,P2,1,7,1,stomach,35,22,"small intestine, stomach",0,35,1,0.0,0.0,1,0,0.0,0,22,0.0
+polyp,P2,1,3,0,stomach,1,1,colon,0,1,0,0.0,,1,0,0.0,0,1,0.0
+erythema,P1,0,0,0,,14,12,stomach,0,14,0,0.0,,0,0,,0,12,0.0
+erosion,P1,8,53,9,stomach,1,1,stomach,0,1,9,0.0,0.0,8,0,0.0,0,1,0.0
+foreign body,P0,0,0,0,,2,2,"small intestine, stomach",0,2,0,0.0,,0,0,,0,2,0.0
+esophagitis,P1,0,0,0,,1,1,esophagus,0,1,0,0.0,,0,0,,0,1,0.0
+hematin,P2,0,0,0,,1,1,stomach,0,1,0,0.0,,0,0,,0,1,0.0
+cancer,P2,0,0,0,,1,1,small intestine,0,1,0,0.0,,0,0,,0,1,0.0
+bleeding sign,P2,0,0,0,,1,1,stomach,0,1,0,0.0,,0,0,,0,1,0.0
+_any,-,9,63,10,stomach,56,33,"colon, small intestine, stomach",0,56,10,0.0,0.0,9,2,0.2222222222222222,5,28,0.15151515151515152

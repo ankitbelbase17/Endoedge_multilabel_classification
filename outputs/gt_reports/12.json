@@ -1,0 +1,50 @@
+{
+ "video": 12,
+ "sections": [
+  {
+   "section": "stomach",
+   "repo_segments": [
+    "stomach"
+   ],
+   "lines": [
+    "Erosion in 1 episode (frames 1,615-1,660; 10 positive frames; Saurin P1)."
+   ]
+  },
+  {
+   "section": "small intestine",
+   "repo_segments": [
+    "duodenum",
+    "jejunum",
+    "ileum"
+   ],
+   "lines": [
+    "Angiectasia in 2 episodes (frames 29,635-29,850; 5 positive frames; Saurin P2).",
+    "Erosion in 1 episode (frame 29,910; 1 positive frames; Saurin P1).",
+    "Lymphangiectasia in 2 episodes (frames 27,150-27,210; 4 positive frames; Saurin P0)."
+   ]
+  },
+  {
+   "section": "colon",
+   "repo_segments": [
+    "cecum",
+    "ascending_colon",
+    "transverse_colon",
+    "descending_colon",
+    "sigmoid_colon",
+    "rectum"
+   ],
+   "lines": [
+    "Luminal blood in 3 episodes (frames 62,475-88,695; 30 positive frames; Saurin P2)."
+   ]
+  }
+ ],
+ "impression": "Findings by bleeding potential - P2: angiectasia (small intestine), blood (colon); P1: erosion (small intestine), erosion (stomach); P0: lymphangioectasis (small intestine). Complete study: capsule reached the colon. Gastric transit 1,466 frames (8.3% of recording); small-bowel transit 10,467 frames (59.0%).",
+ "recommendation": "",
+ "study_labels": [
+  "angiectasia",
+  "blood",
+  "erosion",
+  "lymphangioectasis"
+ ],
+ "study_saurin_max": "P2"
+}

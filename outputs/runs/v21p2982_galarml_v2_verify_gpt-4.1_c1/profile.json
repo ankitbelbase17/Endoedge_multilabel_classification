@@ -1,0 +1,25 @@
+{
+  "timings": {
+    "vlm_call_online": {
+      "calls": 54,
+      "total_s": 103.221,
+      "mean_s": 1.9115,
+      "max_s": 3.089
+    },
+    "verify": {
+      "calls": 1,
+      "total_s": 14.005,
+      "mean_s": 14.0055,
+      "max_s": 14.005
+    }
+  },
+  "counters": {
+    "cached_tokens_verify": 0.0,
+    "calls_verify": 54.0,
+    "failed_verify": 0.0,
+    "prompt_tokens_verify": 84160.0,
+    "completion_tokens_verify": 2416.0,
+    "cost_usd_verify": 0.18765,
+    "cost_usd_total": 0.18765
+  }
+}

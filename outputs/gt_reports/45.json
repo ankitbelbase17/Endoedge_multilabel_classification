@@ -1,0 +1,34 @@
+{
+ "video": 45,
+ "sections": [
+  {
+   "section": "stomach",
+   "repo_segments": [
+    "stomach"
+   ],
+   "lines": [
+    "Luminal blood in 522 episodes (frames 133-75,458; 22461 positive frames; Saurin P2).",
+    "Erosion in 40 episodes (frames 21,787-29,225; 557 positive frames; Saurin P1)."
+   ]
+  },
+  {
+   "section": "small intestine",
+   "repo_segments": [
+    "duodenum",
+    "jejunum",
+    "ileum"
+   ],
+   "lines": [
+    "Luminal blood in 24 episodes (frames 83,242-102,669; 351 positive frames; Saurin P2).",
+    "Erosion in 1 episode (frames 87,875-87,876; 2 positive frames; Saurin P1)."
+   ]
+  }
+ ],
+ "impression": "Findings by bleeding potential - P2: blood (small intestine), blood (stomach); P1: erosion (small intestine), erosion (stomach). Incomplete study: capsule did not reach the colon. Gastric transit 82,930 frames (64.8% of recording).",
+ "recommendation": "",
+ "study_labels": [
+  "blood",
+  "erosion"
+ ],
+ "study_saurin_max": "P2"
+}

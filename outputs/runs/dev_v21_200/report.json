@@ -1,0 +1,88 @@
+{
+ "video": 21,
+ "model": "gpt-4.1-mini",
+ "sections": [
+  {
+   "landmark": "stomach",
+   "lines": [
+    {
+     "text": "There is visible peeling and sloughing of the gastric mucosal layer.",
+     "citations": [
+      {
+       "span": [
+        17,
+        67
+       ],
+       "order": 2,
+       "row": 2,
+       "galar_frame": 35,
+       "phrase": "peeling and sloughing of the gastric mucosal layer"
+      }
+     ],
+     "cited_orders": [
+      2
+     ],
+     "confidence": 0.85
+    },
+    {
+     "text": "Mucosal erosion with irregularity and loss of surface integrity is present in the stomach.",
+     "citations": [
+      {
+       "span": [
+        0,
+        63
+       ],
+       "order": 4,
+       "row": 4,
+       "galar_frame": 45,
+       "phrase": "Mucosal erosion with irregularity and loss of surface integrity"
+      }
+     ],
+     "cited_orders": [
+      4
+     ],
+     "confidence": 0.85
+    },
+    {
+     "text": "Clusters of white, shiny foreign material and a round mucosal defect with white exudate consistent with an ulcer are noted.",
+     "citations": [
+      {
+       "span": [
+        12,
+        41
+       ],
+       "order": 15,
+       "row": 15,
+       "galar_frame": 100,
+       "phrase": "white, shiny foreign material"
+      },
+      {
+       "span": [
+        48,
+        112
+       ],
+       "order": 162,
+       "row": 162,
+       "galar_frame": 835,
+       "phrase": "round mucosal defect with white exudate consistent with an ulcer"
+      }
+     ],
+     "cited_orders": [
+      15,
+      162
+     ],
+     "confidence": 0.95
+    }
+   ],
+   "observation_orders": [
+    2,
+    4,
+    15,
+    17,
+    162
+   ]
+  }
+ ],
+ "impression": "The capsule endoscopy reveals gastric mucosal sloughing, erosions, and an ulcer with exudate in the stomach, consistent with active gastric mucosal injury and ulceration.",
+ "recommendation": "Recommend upper endoscopy with biopsy to assess the etiology of the gastric mucosal injury and ulceration, including evaluation for Helicobacter pylori infection and malignancy. Initiate acid suppression therapy and monitor clinical response. Early review is warranted if symptoms worsen or bleeding occurs."
+}

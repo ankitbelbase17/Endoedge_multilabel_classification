@@ -1,0 +1,40 @@
+{
+ "video": 79,
+ "sections": [
+  {
+   "section": "stomach",
+   "repo_segments": [
+    "stomach"
+   ],
+   "lines": [
+    "Luminal blood in 3 episodes (frames 5,260-5,605; 35 positive frames; Saurin P2)."
+   ]
+  },
+  {
+   "section": "small intestine",
+   "repo_segments": [
+    "duodenum",
+    "jejunum",
+    "ileum"
+   ],
+   "lines": [
+    "Polypoid lesion in 27 episodes (frames 16,890-33,180; 335 positive frames; Saurin P2).",
+    "Hematin (digested blood) in 3 episodes (frames 23,515-33,315; 40 positive frames; Saurin P2).",
+    "Ulceration in 1 episode (frames 22,300-22,310; 3 positive frames; Saurin P2).",
+    "Erosion in 1 episode (frames 22,300-22,310; 3 positive frames; Saurin P1).",
+    "Lymphangiectasia in 1 episode (frame 17,570; 1 positive frames; Saurin P0)."
+   ]
+  }
+ ],
+ "impression": "Findings by bleeding potential - P2: blood (stomach), hematin (small intestine), polyp (small intestine), ulcer (small intestine); P1: erosion (small intestine); P0: lymphangioectasis (small intestine). Complete study: capsule reached the colon. Gastric transit 1,327 frames (17.3% of recording); small-bowel transit 5,382 frames (70.1%).",
+ "recommendation": "",
+ "study_labels": [
+  "blood",
+  "erosion",
+  "hematin",
+  "lymphangioectasis",
+  "polyp",
+  "ulcer"
+ ],
+ "study_saurin_max": "P2"
+}

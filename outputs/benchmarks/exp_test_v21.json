@@ -1,0 +1,129 @@
+[
+ {
+  "name": "v1 (previous)",
+  "run": "v21p2982_gpt-4.1-mini_galarml_blurp10"
+ },
+ {
+  "name": "v1+cp+plaus",
+  "run": "v21p2982_gpt-4.1-mini_galarml_blurp10",
+  "post": {
+   "anatomy": "colour_cp",
+   "section_plausible": true
+  }
+ },
+ {
+  "name": "names",
+  "run": "v21p2982_galarml_names"
+ },
+ {
+  "name": "names+cp+plaus",
+  "run": "v21p2982_galarml_names",
+  "post": {
+   "anatomy": "colour_cp",
+   "section_plausible": true
+  }
+ },
+ {
+  "name": "report",
+  "run": "v21p2982_galarml_report"
+ },
+ {
+  "name": "report+cp+plaus",
+  "run": "v21p2982_galarml_report",
+  "post": {
+   "anatomy": "colour_cp",
+   "section_plausible": true
+  }
+ },
+ {
+  "name": "report+cues",
+  "run": "v21p2982_galarml_report",
+  "post": {
+   "anatomy": "cues"
+  }
+ },
+ {
+  "name": "v2",
+  "run": "v21p2982_galarml_v2"
+ },
+ {
+  "name": "v2+cp+plaus [CHOSEN]",
+  "run": "v21p2982_galarml_v2",
+  "post": {
+   "anatomy": "colour_cp",
+   "section_plausible": true
+  }
+ },
+ {
+  "name": "v2+fewshot",
+  "run": "v21p2982_galarml_v2fsE1E31"
+ },
+ {
+  "name": "v2+fewshot+cp+plaus",
+  "run": "v21p2982_galarml_v2fsE1E31",
+  "post": {
+   "anatomy": "colour_cp",
+   "section_plausible": true
+  }
+ },
+ {
+  "name": "v2+cp+plaus+verify41",
+  "run": "v21p2982_galarml_v2",
+  "post": {
+   "anatomy": "colour_cp",
+   "section_plausible": true,
+   "verifier": "v21p2982_galarml_v2_verify_gpt-4.1_c1"
+  },
+  "extra_runs": [
+   "v21p2982_galarml_v2_verify_gpt-4.1_c1"
+  ]
+ },
+ {
+  "name": "v2|anat:window15",
+  "run": "v21p2982_galarml_v2",
+  "post": {
+   "anatomy": "window",
+   "anatomy_window": 15
+  }
+ },
+ {
+  "name": "v2|anat:monotone",
+  "run": "v21p2982_galarml_v2",
+  "post": {
+   "anatomy": "monotone"
+  }
+ },
+ {
+  "name": "v2|anat:wincall",
+  "run": "v21p2982_galarml_v2",
+  "post": {
+   "anatomy_source": "v21p2982_anatw8s4"
+  },
+  "extra_runs": [
+   "v21p2982_anatw8s4"
+  ]
+ },
+ {
+  "name": "v2|anat:wincall+monotone",
+  "run": "v21p2982_galarml_v2",
+  "post": {
+   "anatomy_source": "v21p2982_anatw8s4",
+   "anatomy": "monotone"
+  },
+  "extra_runs": [
+   "v21p2982_anatw8s4"
+  ]
+ },
+ {
+  "name": "win5 (temporal)",
+  "run": "v21p2982_galarml_win5"
+ },
+ {
+  "name": "win5+cp+plaus",
+  "run": "v21p2982_galarml_win5",
+  "post": {
+   "anatomy": "colour_cp",
+   "section_plausible": true
+  }
+ }
+]

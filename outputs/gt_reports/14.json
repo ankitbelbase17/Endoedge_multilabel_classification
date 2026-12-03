@@ -1,0 +1,40 @@
+{
+ "video": 14,
+ "sections": [
+  {
+   "section": "small intestine",
+   "repo_segments": [
+    "duodenum",
+    "jejunum",
+    "ileum"
+   ],
+   "lines": [
+    "Angiectasia in 10 episodes (frames 2,165-9,695; 43 positive frames; Saurin P2).",
+    "Ulceration in 3 episodes (frames 9,230-9,670; 58 positive frames; Saurin P2)."
+   ]
+  },
+  {
+   "section": "colon",
+   "repo_segments": [
+    "cecum",
+    "ascending_colon",
+    "transverse_colon",
+    "descending_colon",
+    "sigmoid_colon",
+    "rectum"
+   ],
+   "lines": [
+    "Angiectasia in 1 episode (frames 9,750-9,835; 18 positive frames; Saurin P2).",
+    "Polypoid lesion in 1 episode (frames 16,685-17,060; 75 positive frames; Saurin P2)."
+   ]
+  }
+ ],
+ "impression": "Findings by bleeding potential - P2: angiectasia (colon), angiectasia (small intestine), polyp (colon), ulcer (small intestine). Complete study: capsule reached the colon. Gastric transit 149 frames (2.8% of recording); small-bowel transit 1,758 frames (32.7%).",
+ "recommendation": "",
+ "study_labels": [
+  "angiectasia",
+  "polyp",
+  "ulcer"
+ ],
+ "study_saurin_max": "P2"
+}

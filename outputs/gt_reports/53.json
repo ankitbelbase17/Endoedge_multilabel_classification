@@ -1,0 +1,57 @@
+{
+ "video": 53,
+ "sections": [
+  {
+   "section": "stomach",
+   "repo_segments": [
+    "stomach"
+   ],
+   "lines": [
+    "Luminal blood in 189 episodes (frames 165-9,398; 6180 positive frames; Saurin P2).",
+    "Polypoid lesion in 130 episodes (frames 1-9,428; 4235 positive frames; Saurin P2)."
+   ]
+  },
+  {
+   "section": "small intestine",
+   "repo_segments": [
+    "duodenum",
+    "jejunum",
+    "ileum"
+   ],
+   "lines": [
+    "Polypoid lesion in 51 episodes (frames 9,497-27,797; 587 positive frames; Saurin P2).",
+    "Luminal blood in 47 episodes (frames 9,545-46,389; 1014 positive frames; Saurin P2).",
+    "Angiectasia in 19 episodes (frames 10,070-46,971; 168 positive frames; Saurin P2).",
+    "Erosion in 10 episodes (frames 41,101-46,203; 35 positive frames; Saurin P1).",
+    "Erythema in 4 episodes (frames 41,135-46,199; 32 positive frames; Saurin P1)."
+   ]
+  },
+  {
+   "section": "colon",
+   "repo_segments": [
+    "cecum",
+    "ascending_colon",
+    "transverse_colon",
+    "descending_colon",
+    "sigmoid_colon",
+    "rectum"
+   ],
+   "lines": [
+    "Luminal blood in 38 episodes (frames 47,680-128,054; 1007 positive frames; Saurin P2).",
+    "Polypoid lesion in 1 episode (frames 49,903-49,907; 5 positive frames; Saurin P2).",
+    "Erythema in 7 episodes (frames 62,768-77,508; 48 positive frames; Saurin P1).",
+    "Erosion in 3 episodes (frames 65,134-71,403; 42 positive frames; Saurin P1)."
+   ]
+  }
+ ],
+ "impression": "Findings by bleeding potential - P2: angiectasia (small intestine), blood (colon), blood (small intestine), blood (stomach), polyp (colon), polyp (small intestine), polyp (stomach); P1: erosion (colon), erosion (small intestine), erythema (colon), erythema (small intestine). Complete study: capsule reached the colon. Gastric transit 9,442 frames (7.2% of recording); small-bowel transit 37,538 frames (28.6%).",
+ "recommendation": "",
+ "study_labels": [
+  "angiectasia",
+  "blood",
+  "erosion",
+  "erythema",
+  "polyp"
+ ],
+ "study_saurin_max": "P2"
+}

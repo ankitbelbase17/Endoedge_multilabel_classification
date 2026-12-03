@@ -1,0 +1,27 @@
+2026-11-19 13:14:29,077 INFO    run: run v21p2982_gpt-4.1-mini_galar_blurp10: {'video': 21, 'model': 'gpt-4.1-mini', 'backend': 'batch', 'vocab': 'galar', 'run_name': 'v21p2982_gpt-4.1-mini_galar_blurp10', 'until': None, 'blur': 'p10', 'max_rows': 2982, 'analysis_backend': 'online'}
+2026-11-19 13:14:29,305 INFO    vlm: segment: resuming 1 batch(es) from batch_state_segment.json
+2026-11-19 13:14:29,906 INFO    vlm: segment: batch batch_6afe890b99b081908e162da408c11622 completed (BatchRequestCounts(completed=267, failed=0, total=267))
+2026-11-19 13:14:31,998 INFO    vlm: segment: 267 calls, 0 failed, 157263+3523 tokens, $0.0343
+2026-11-19 13:14:32,077 INFO    run: stage segment done {'anchors': 267, 'segments': 35}
+2026-11-19 13:14:50,555 INFO    vlm: analyse: 100/1594 online calls done
+2026-11-19 13:15:06,153 INFO    vlm: analyse: 200/1594 online calls done
+2026-11-19 13:15:19,870 INFO    vlm: analyse: 300/1594 online calls done
+2026-11-19 13:15:33,470 INFO    vlm: analyse: 400/1594 online calls done
+2026-11-19 13:15:48,184 INFO    vlm: analyse: 500/1594 online calls done
+2026-11-19 13:16:02,281 INFO    vlm: analyse: 600/1594 online calls done
+2026-11-19 13:16:16,071 INFO    vlm: analyse: 700/1594 online calls done
+2026-11-19 13:16:30,223 INFO    vlm: analyse: 800/1594 online calls done
+2026-11-19 13:16:43,595 INFO    vlm: analyse: 900/1594 online calls done
+2026-11-19 13:16:57,414 INFO    vlm: analyse: 1000/1594 online calls done
+2026-11-19 13:17:11,923 INFO    vlm: analyse: 1100/1594 online calls done
+2026-11-19 13:17:26,611 INFO    vlm: analyse: 1200/1594 online calls done
+2026-11-19 13:17:40,551 INFO    vlm: analyse: 1300/1594 online calls done
+2026-11-19 13:17:54,375 INFO    vlm: analyse: 1400/1594 online calls done
+2026-11-19 13:18:08,112 INFO    vlm: analyse: 1500/1594 online calls done
+2026-11-19 13:18:22,101 INFO    vlm: analyse: 1594 calls, 0 failed, 1028660+51266 tokens, $0.4935
+2026-11-19 13:18:22,144 INFO    run: stage analyse done {'analysed': 1594, 'failed': 0}
+2026-11-19 13:18:26,050 INFO    vlm: report: 5 calls, 0 failed, 2346+1039 tokens, $0.0026
+2026-11-19 13:18:26,089 INFO    run: stage report done {'sections': 5, 'flagged_per_landmark': {'esophagus': 7, 'stomach': 516, 'duodenum': 39, 'ileum': 2, 'cecum': 23}, 'observations_used': {'esophagus': 7, 'stomach': 15, 'duodenum': 15, 'ileum': 2, 'cecum': 15}}
+2026-11-19 13:18:29,114 INFO    vlm: summary: 1 calls, 0 failed, 583+217 tokens, $0.0006
+2026-11-19 13:18:29,241 INFO    run: stage summary done {'impression_chars': 360}
+2026-11-19 13:18:29,241 INFO    run: finished in 240.2 s; cost so far $0.5309

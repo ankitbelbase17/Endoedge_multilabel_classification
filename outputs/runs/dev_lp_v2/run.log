@@ -1,0 +1,3 @@
+2026-11-19 15:57:18,008 INFO    galar_ml: dev_lp_v2: 3 kept frames from v21p2982_gpt-4.1-mini_galar_blurp10
+2026-11-19 15:57:21,638 INFO    vlm: galar_read: 3 calls, 0 failed, 4230+131 tokens, $0.0019
+2026-11-19 15:57:21,644 INFO    galar_ml: done {'read': 3, 'failed': 0}; {'timings': {'vlm_call_online': {'calls': 3, 'total_s': 8.007, 'mean_s': 2.6691, 'max_s': 3.401}, 'read': {'calls': 1, 'total_s': 3.406, 'mean_s': 3.4063, 'max_s': 3.406}}, 'counters': {'cached_tokens_galar_read': 0.0, 'calls_galar_read': 3.0, 'failed_galar_read': 0.0, 'prompt_tokens_galar_read': 4230.0, 'completion_tokens_galar_read': 131.0, 'cost_usd_galar_read': 0.0019, 'cost_usd_total': 0.0019}}

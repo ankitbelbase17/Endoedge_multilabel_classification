@@ -1,0 +1,46 @@
+{
+ "video": 26,
+ "sections": [
+  {
+   "section": "stomach",
+   "repo_segments": [
+    "stomach"
+   ],
+   "lines": [
+    "Ulceration in 3 episodes (frames 5,040-5,725; 106 positive frames; Saurin P2)."
+   ]
+  },
+  {
+   "section": "small intestine",
+   "repo_segments": [
+    "duodenum",
+    "jejunum",
+    "ileum"
+   ],
+   "lines": [
+    "Polypoid lesion in 2 episodes (frames 43,830-55,870; 2399 positive frames; Saurin P2)."
+   ]
+  },
+  {
+   "section": "colon",
+   "repo_segments": [
+    "cecum",
+    "ascending_colon",
+    "transverse_colon",
+    "descending_colon",
+    "sigmoid_colon",
+    "rectum"
+   ],
+   "lines": [
+    "Polypoid lesion in 2 episodes (frames 57,695-59,945; 23 positive frames; Saurin P2)."
+   ]
+  }
+ ],
+ "impression": "Findings by bleeding potential - P2: polyp (colon), polyp (small intestine), ulcer (stomach). Complete study: capsule reached the colon. Gastric transit 147 frames (1.2% of recording); small-bowel transit 10,040 frames (84.8%).",
+ "recommendation": "",
+ "study_labels": [
+  "polyp",
+  "ulcer"
+ ],
+ "study_saurin_max": "P2"
+}

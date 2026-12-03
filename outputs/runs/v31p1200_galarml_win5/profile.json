@@ -1,0 +1,25 @@
+{
+  "timings": {
+    "vlm_call_online": {
+      "calls": 69,
+      "total_s": 248.781,
+      "mean_s": 3.6055,
+      "max_s": 10.229
+    },
+    "read": {
+      "calls": 1,
+      "total_s": 32.178,
+      "mean_s": 32.1784,
+      "max_s": 32.178
+    }
+  },
+  "counters": {
+    "cached_tokens_galar_read": 49152.0,
+    "calls_galar_read": 69.0,
+    "failed_galar_read": 0.0,
+    "prompt_tokens_galar_read": 252195.0,
+    "completion_tokens_galar_read": 13732.0,
+    "cost_usd_galar_read": 0.1081,
+    "cost_usd_total": 0.1081
+  }
+}

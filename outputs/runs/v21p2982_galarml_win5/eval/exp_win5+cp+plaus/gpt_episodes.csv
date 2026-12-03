@@ -1,0 +1,9 @@
+video,label,saurin,bleeding_sign,section,multi_section,start_row,end_row,start_frame,end_frame,span_rows,n_pos_frames,start_t,end_t,matches_gt
+21,ulcer,P2,False,esophagus,False,9,11,70,80,3,3,0.0012,0.00147,False
+21,ulcer,P2,False,stomach,False,80,87,425,460,8,6,0.0107,0.01164,False
+21,ulcer,P2,False,stomach,False,455,463,2300,2340,9,9,0.06085,0.06192,False
+21,erythema,P1,False,small intestine,False,2068,2071,10365,10380,4,4,0.27658,0.27698,False
+21,erythema,P1,False,small intestine,False,2174,2182,10895,10935,9,9,0.29076,0.29183,False
+21,erythema,P1,False,small intestine,False,2267,2269,11360,11370,3,3,0.3032,0.30346,False
+21,erosion,P1,False,stomach,False,51,52,280,285,2,2,0.00682,0.00695,False
+21,foreign body,P0,False,stomach,False,0,0,25,25,1,1,0.0,0.0,False

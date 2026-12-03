@@ -1,0 +1,59 @@
+{
+ "video": 36,
+ "sections": [
+  {
+   "section": "stomach",
+   "repo_segments": [
+    "stomach"
+   ],
+   "lines": [
+    "Erosion in 1 episode (frames 5,335-5,375; 9 positive frames; Saurin P1).",
+    "Inflammatory (IBD-type) mucosa in 1 episode (frames 5,335-5,375; 9 positive frames; Saurin P1)."
+   ]
+  },
+  {
+   "section": "small intestine",
+   "repo_segments": [
+    "duodenum",
+    "jejunum",
+    "ileum"
+   ],
+   "lines": [
+    "Ulceration in 5 episodes (frames 9,835-11,055; 35 positive frames; Saurin P2).",
+    "Luminal blood in 4 episodes (frames 10,545-11,055; 23 positive frames; Saurin P2).",
+    "Inflammatory (IBD-type) mucosa in 5 episodes (frames 9,835-11,055; 47 positive frames; Saurin P1).",
+    "Erosion in 1 episode (frames 10,875-10,925; 11 positive frames; Saurin P1)."
+   ]
+  },
+  {
+   "section": "colon",
+   "repo_segments": [
+    "cecum",
+    "ascending_colon",
+    "transverse_colon",
+    "descending_colon",
+    "sigmoid_colon",
+    "rectum"
+   ],
+   "lines": [
+    "Luminal blood in 52 episodes (frames 26,795-63,830; 186 positive frames; Saurin P2).",
+    "Ulceration in 47 episodes (frames 12,215-62,155; 173 positive frames; Saurin P2).",
+    "Angiectasia in 1 episode (frames 37,530-37,550; 5 positive frames; Saurin P2).",
+    "Inflammatory (IBD-type) mucosa in 64 episodes (frames 12,215-63,885; 242 positive frames; Saurin P1).",
+    "Erosion in 24 episodes (frames 12,250-63,885; 67 positive frames; Saurin P1).",
+    "Lymphangiectasia in 3 episodes (frames 12,785-31,895; 15 positive frames; Saurin P0)."
+   ]
+  }
+ ],
+ "impression": "Findings by bleeding potential - P2: angiectasia (colon), blood (colon), blood (small intestine), ulcer (colon), ulcer (small intestine); P1: IBD (colon), IBD (small intestine), IBD (stomach), erosion (colon), erosion (small intestine), erosion (stomach); P0: lymphangioectasis (colon). Complete study: capsule reached the colon. Gastric transit 1,568 frames (11.8% of recording); small-bowel transit 648 frames (4.9%).",
+ "recommendation": "",
+ "study_labels": [
+  "IBD",
+  "angiectasia",
+  "blood",
+  "erosion",
+  "lymphangioectasis",
+  "ulcer"
+ ],
+ "study_saurin_max": "P2"
+}

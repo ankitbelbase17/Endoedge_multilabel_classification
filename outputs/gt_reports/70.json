@@ -1,0 +1,33 @@
+{
+ "video": 70,
+ "sections": [
+  {
+   "section": "stomach",
+   "repo_segments": [
+    "stomach"
+   ],
+   "lines": [
+    "Angiectasia in 15 episodes (frames 1,665-3,950; 48 positive frames; Saurin P2)."
+   ]
+  },
+  {
+   "section": "small intestine",
+   "repo_segments": [
+    "duodenum",
+    "jejunum",
+    "ileum"
+   ],
+   "lines": [
+    "Angiectasia in 16 episodes (frames 10,335-20,350; 73 positive frames; Saurin P2).",
+    "Lymphangiectasia in 113 episodes (frames 9,360-43,710; 630 positive frames; Saurin P0)."
+   ]
+  }
+ ],
+ "impression": "Findings by bleeding potential - P2: angiectasia (small intestine), angiectasia (stomach); P0: lymphangioectasis (small intestine). Complete study: capsule reached the colon. Gastric transit 1,260 frames (8.6% of recording); small-bowel transit 13,116 frames (89.8%).",
+ "recommendation": "",
+ "study_labels": [
+  "angiectasia",
+  "lymphangioectasis"
+ ],
+ "study_saurin_max": "P2"
+}

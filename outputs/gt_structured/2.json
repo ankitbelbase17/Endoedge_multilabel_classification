@@ -1,0 +1,194 @@
+{
+ "video": 2,
+ "system": "PillCam SB3",
+ "split": "trainval",
+ "n_frames": 5216,
+ "event_gap_rows": 3,
+ "sections_visited": [
+  "mouth",
+  "esophagus",
+  "stomach",
+  "small intestine",
+  "colon"
+ ],
+ "reached_colon": true,
+ "transit_rows": {
+  "gastric": 246,
+  "small_bowel": 3238
+ },
+ "landmarks_first_frame": {
+  "z-line": null,
+  "pylorus": null,
+  "ampulla of vater": null,
+  "ileocecal valve": 19680
+ },
+ "findings_by_section": {
+  "mouth": [
+   {
+    "label": "ulcer",
+    "saurin": "P2",
+    "repo_finding_type": "ulcer",
+    "n_events": 1,
+    "n_pos_frames": 3,
+    "frames": [
+     [
+      2260,
+      2270
+     ]
+    ]
+   }
+  ],
+  "stomach": [
+   {
+    "label": "blood",
+    "saurin": "P2",
+    "repo_finding_type": "bleeding",
+    "n_events": 1,
+    "n_pos_frames": 5,
+    "frames": [
+     [
+      2835,
+      2855
+     ]
+    ]
+   }
+  ],
+  "small intestine": [
+   {
+    "label": "blood",
+    "saurin": "P2",
+    "repo_finding_type": "bleeding",
+    "n_events": 4,
+    "n_pos_frames": 9,
+    "frames": [
+     [
+      5595,
+      5605
+     ],
+     [
+      5705,
+      5710
+     ],
+     [
+      5855,
+      5865
+     ],
+     [
+      16670,
+      16670
+     ]
+    ]
+   },
+   {
+    "label": "active bleeding",
+    "saurin": "P2",
+    "repo_finding_type": "bleeding",
+    "n_events": 1,
+    "n_pos_frames": 1,
+    "frames": [
+     [
+      5600,
+      5600
+     ]
+    ]
+   },
+   {
+    "label": "lymphangioectasis",
+    "saurin": "P0",
+    "repo_finding_type": "other",
+    "n_events": 8,
+    "n_pos_frames": 25,
+    "frames": [
+     [
+      8500,
+      8505
+     ],
+     [
+      8545,
+      8565
+     ],
+     [
+      8595,
+      8610
+     ],
+     [
+      9315,
+      9325
+     ],
+     [
+      13600,
+      13620
+     ],
+     [
+      14910,
+      14920
+     ],
+     [
+      18910,
+      18915
+     ],
+     [
+      19660,
+      19665
+     ]
+    ]
+   },
+   {
+    "label": "angiectasia",
+    "saurin": "P2",
+    "repo_finding_type": "other",
+    "n_events": 5,
+    "n_pos_frames": 16,
+    "frames": [
+     [
+      15950,
+      15955
+     ],
+     [
+      16005,
+      16070
+     ],
+     [
+      16190,
+      16190
+     ],
+     [
+      16230,
+      16230
+     ],
+     [
+      16275,
+      16275
+     ]
+    ]
+   }
+  ],
+  "colon": [
+   {
+    "label": "blood",
+    "saurin": "P2",
+    "repo_finding_type": "bleeding",
+    "n_events": 2,
+    "n_pos_frames": 7,
+    "frames": [
+     [
+      24650,
+      24670
+     ],
+     [
+      25330,
+      25345
+     ]
+    ]
+   }
+  ]
+ },
+ "study_labels": [
+  "active bleeding",
+  "angiectasia",
+  "blood",
+  "lymphangioectasis",
+  "ulcer"
+ ],
+ "study_saurin_max": "P2"
+}

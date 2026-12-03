@@ -1,0 +1,238 @@
+{
+ "video": 79,
+ "system": "PillCam SB3",
+ "split": "test",
+ "n_frames": 7674,
+ "event_gap_rows": 3,
+ "sections_visited": [
+  "mouth",
+  "esophagus",
+  "stomach",
+  "small intestine",
+  "colon"
+ ],
+ "reached_colon": true,
+ "transit_rows": {
+  "gastric": 1327,
+  "small_bowel": 5382
+ },
+ "landmarks_first_frame": {
+  "z-line": 115,
+  "pylorus": 6730,
+  "ampulla of vater": null,
+  "ileocecal valve": 33575
+ },
+ "findings_by_section": {
+  "stomach": [
+   {
+    "label": "blood",
+    "saurin": "P2",
+    "repo_finding_type": "bleeding",
+    "n_events": 3,
+    "n_pos_frames": 35,
+    "frames": [
+     [
+      5260,
+      5350
+     ],
+     [
+      5400,
+      5430
+     ],
+     [
+      5565,
+      5605
+     ]
+    ]
+   }
+  ],
+  "small intestine": [
+   {
+    "label": "polyp",
+    "saurin": "P2",
+    "repo_finding_type": "polyp",
+    "n_events": 27,
+    "n_pos_frames": 335,
+    "frames": [
+     [
+      16890,
+      16940
+     ],
+     [
+      18205,
+      18250
+     ],
+     [
+      18390,
+      18405
+     ],
+     [
+      18955,
+      18960
+     ],
+     [
+      18995,
+      19000
+     ],
+     [
+      19085,
+      19100
+     ],
+     [
+      19730,
+      19745
+     ],
+     [
+      19940,
+      19955
+     ],
+     [
+      19985,
+      20120
+     ],
+     [
+      20155,
+      20690
+     ],
+     [
+      20730,
+      20770
+     ],
+     [
+      20825,
+      20850
+     ],
+     [
+      20880,
+      20890
+     ],
+     [
+      20970,
+      20985
+     ],
+     [
+      21135,
+      21155
+     ],
+     [
+      21190,
+      21225
+     ],
+     [
+      21660,
+      21660
+     ],
+     [
+      21710,
+      21740
+     ],
+     [
+      22400,
+      22415
+     ],
+     [
+      22470,
+      22555
+     ],
+     [
+      22940,
+      23075
+     ],
+     [
+      23175,
+      23190
+     ],
+     [
+      24630,
+      24820
+     ],
+     [
+      26370,
+      26385
+     ],
+     [
+      27050,
+      27100
+     ],
+     [
+      27345,
+      27360
+     ],
+     [
+      33140,
+      33180
+     ]
+    ]
+   },
+   {
+    "label": "lymphangioectasis",
+    "saurin": "P0",
+    "repo_finding_type": "other",
+    "n_events": 1,
+    "n_pos_frames": 1,
+    "frames": [
+     [
+      17570,
+      17570
+     ]
+    ]
+   },
+   {
+    "label": "ulcer",
+    "saurin": "P2",
+    "repo_finding_type": "ulcer",
+    "n_events": 1,
+    "n_pos_frames": 3,
+    "frames": [
+     [
+      22300,
+      22310
+     ]
+    ]
+   },
+   {
+    "label": "erosion",
+    "saurin": "P1",
+    "repo_finding_type": "erosion",
+    "n_events": 1,
+    "n_pos_frames": 3,
+    "frames": [
+     [
+      22300,
+      22310
+     ]
+    ]
+   },
+   {
+    "label": "hematin",
+    "saurin": "P2",
+    "repo_finding_type": "bleeding",
+    "n_events": 3,
+    "n_pos_frames": 40,
+    "frames": [
+     [
+      23515,
+      23690
+     ],
+     [
+      26395,
+      26405
+     ],
+     [
+      33315,
+      33315
+     ]
+    ]
+   }
+  ]
+ },
+ "study_labels": [
+  "blood",
+  "erosion",
+  "hematin",
+  "lymphangioectasis",
+  "polyp",
+  "ulcer"
+ ],
+ "study_saurin_max": "P2"
+}

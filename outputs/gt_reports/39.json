@@ -1,0 +1,57 @@
+{
+ "video": 39,
+ "sections": [
+  {
+   "section": "stomach",
+   "repo_segments": [
+    "stomach"
+   ],
+   "lines": [
+    "Luminal blood in 243 episodes (frames 3,340-13,562; 1604 positive frames; Saurin P2).",
+    "Active bleeding in 73 episodes (frames 3,888-12,492; 273 positive frames; Saurin P2).",
+    "Erosion in 264 episodes (frames 3,779-13,562; 2111 positive frames; Saurin P1).",
+    "Erythema in 1 episode (frames 11,875-11,883; 9 positive frames; Saurin P1)."
+   ]
+  },
+  {
+   "section": "small intestine",
+   "repo_segments": [
+    "duodenum",
+    "jejunum",
+    "ileum"
+   ],
+   "lines": [
+    "Luminal blood in 13 episodes (frames 14,239-16,292; 268 positive frames; Saurin P2).",
+    "Polypoid lesion in 6 episodes (frames 13,920-15,471; 433 positive frames; Saurin P2).",
+    "Erosion in 7 episodes (frames 15,122-15,939; 195 positive frames; Saurin P1).",
+    "Lymphangiectasia in 6 episodes (frames 27,097-43,175; 73 positive frames; Saurin P0)."
+   ]
+  },
+  {
+   "section": "colon",
+   "repo_segments": [
+    "cecum",
+    "ascending_colon",
+    "transverse_colon",
+    "descending_colon",
+    "sigmoid_colon",
+    "rectum"
+   ],
+   "lines": [
+    "Luminal blood in 10 episodes (frames 107,358-130,156; 8693 positive frames; Saurin P2).",
+    "Erosion in 3 episodes (frames 83,300-87,834; 110 positive frames; Saurin P1)."
+   ]
+  }
+ ],
+ "impression": "Findings by bleeding potential - P2: active bleeding (stomach), blood (colon), blood (small intestine), blood (stomach), polyp (small intestine); P1: erosion (colon), erosion (small intestine), erosion (stomach), erythema (stomach); P0: lymphangioectasis (small intestine). Complete study: capsule reached the colon. Gastric transit 13,484 frames (10.3% of recording); small-bowel transit 47,371 frames (36.2%).",
+ "recommendation": "",
+ "study_labels": [
+  "active bleeding",
+  "blood",
+  "erosion",
+  "erythema",
+  "lymphangioectasis",
+  "polyp"
+ ],
+ "study_saurin_max": "P2"
+}

@@ -1,0 +1,20 @@
+video,label,saurin,bleeding_sign,section,multi_section,start_row,end_row,start_frame,end_frame,span_rows,n_pos_frames,start_t,end_t,matches_gt
+31,ulcer,P2,False,small intestine,False,9,9,110,110,1,1,0.00036,0.00036,False
+31,ulcer,P2,False,small intestine,False,19,21,160,170,3,3,0.00076,0.00084,False
+31,ulcer,P2,False,stomach,False,73,73,430,430,1,1,0.00293,0.00293,False
+31,ulcer,P2,False,small intestine,False,327,327,1700,1700,1,1,0.01312,0.01312,False
+31,ulcer,P2,False,stomach,False,595,596,3040,3045,2,2,0.02388,0.02392,False
+31,ulcer,P2,False,small intestine,False,614,614,3135,3135,1,1,0.02464,0.02464,False
+31,ulcer,P2,False,small intestine,False,715,718,3640,3655,4,4,0.02869,0.02881,True
+31,ulcer,P2,False,small intestine,False,933,933,4730,4730,1,1,0.03744,0.03744,False
+31,ulcer,P2,False,small intestine,False,1060,1063,5365,5380,4,4,0.04254,0.04266,False
+31,foreign body,P0,False,esophagus,False,8,8,105,105,1,1,0.00032,0.00032,False
+31,foreign body,P0,False,small intestine,False,790,792,4015,4025,3,3,0.0317,0.03178,False
+31,esophagitis,P1,False,esophagus,False,17,17,150,150,1,1,0.00068,0.00068,False
+31,esophagitis,P1,False,esophagus,False,71,71,420,420,1,1,0.00285,0.00285,False
+31,esophagitis,P1,False,esophagus,False,379,379,1960,1960,1,1,0.01521,0.01521,False
+31,esophagitis,P1,False,esophagus,False,451,451,2320,2320,1,1,0.0181,0.0181,False
+31,esophagitis,P1,False,esophagus,False,500,502,2565,2575,3,3,0.02007,0.02015,False
+31,esophagitis,P1,False,esophagus,False,547,548,2800,2805,2,2,0.02195,0.02199,False
+31,esophagitis,P1,False,esophagus,False,845,845,4290,4290,1,1,0.03391,0.03391,False
+31,esophagitis,P1,False,esophagus,False,989,991,5010,5020,3,3,0.03969,0.03977,False

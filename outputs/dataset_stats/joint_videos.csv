@@ -1,0 +1,6 @@
+section,ulcer,polyp,active bleeding,blood,erythema,erosion,angiectasia,IBD,foreign body,hematin,cancer,lymphangioectasis
+mouth,1,0,0,2,0,1,0,0,0,0,0,0
+esophagus,0,0,0,2,1,2,0,0,0,1,0,0
+stomach,2,7,1,26,11,22,6,1,0,6,0,1
+small intestine,14,28,12,47,21,40,37,4,4,17,3,36
+colon,4,9,0,33,7,17,11,4,0,6,0,3

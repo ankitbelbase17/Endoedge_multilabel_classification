@@ -1,0 +1,47 @@
+{
+ "video": 15,
+ "sections": [
+  {
+   "section": "small intestine",
+   "repo_segments": [
+    "duodenum",
+    "jejunum",
+    "ileum"
+   ],
+   "lines": [
+    "Polypoid lesion in 17 episodes (frames 4,770-10,940; 674 positive frames; Saurin P2).",
+    "Luminal blood in 4 episodes (frames 4,750-9,395; 9 positive frames; Saurin P2).",
+    "Erythema in 2 episodes (frames 4,750-10,850; 1196 positive frames; Saurin P1).",
+    "Inflammatory (IBD-type) mucosa in 2 episodes (frames 5,235-10,855; 1051 positive frames; Saurin P1)."
+   ]
+  },
+  {
+   "section": "colon",
+   "repo_segments": [
+    "cecum",
+    "ascending_colon",
+    "transverse_colon",
+    "descending_colon",
+    "sigmoid_colon",
+    "rectum"
+   ],
+   "lines": [
+    "Polypoid lesion in 17 episodes (frames 11,295-21,785; 196 positive frames; Saurin P2).",
+    "Luminal blood in 3 episodes (frames 11,345-57,705; 187 positive frames; Saurin P2).",
+    "Hematin (digested blood) in 2 episodes (frames 34,805-36,110; 126 positive frames; Saurin P2).",
+    "Erythema in 15 episodes (frames 11,340-57,705; 818 positive frames; Saurin P1).",
+    "Inflammatory (IBD-type) mucosa in 10 episodes (frames 11,340-57,705; 792 positive frames; Saurin P1)."
+   ]
+  }
+ ],
+ "impression": "Findings by bleeding potential - P2: blood (colon), blood (small intestine), hematin (colon), polyp (colon), polyp (small intestine); P1: IBD (colon), IBD (small intestine), erythema (colon), erythema (small intestine). Complete study: capsule reached the colon. Gastric transit 135 frames (1.2% of recording); small-bowel transit 2,020 frames (17.5%).",
+ "recommendation": "",
+ "study_labels": [
+  "IBD",
+  "blood",
+  "erythema",
+  "hematin",
+  "polyp"
+ ],
+ "study_saurin_max": "P2"
+}

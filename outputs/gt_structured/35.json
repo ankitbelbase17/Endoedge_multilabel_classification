@@ -1,0 +1,231 @@
+{
+ "video": 35,
+ "system": "PillCam SB3",
+ "split": "trainval",
+ "n_frames": 9643,
+ "event_gap_rows": 3,
+ "sections_visited": [
+  "small intestine",
+  "colon"
+ ],
+ "reached_colon": true,
+ "transit_rows": {
+  "gastric": null,
+  "small_bowel": 8594
+ },
+ "landmarks_first_frame": {
+  "z-line": null,
+  "pylorus": null,
+  "ampulla of vater": null,
+  "ileocecal valve": null
+ },
+ "findings_by_section": {
+  "small intestine": [
+   {
+    "label": "blood",
+    "saurin": "P2",
+    "repo_finding_type": "bleeding",
+    "n_events": 22,
+    "n_pos_frames": 660,
+    "frames": [
+     [
+      10,
+      10
+     ],
+     [
+      45,
+      130
+     ],
+     [
+      365,
+      2380
+     ],
+     [
+      2750,
+      2840
+     ],
+     [
+      3335,
+      3420
+     ],
+     [
+      3445,
+      3905
+     ],
+     [
+      3935,
+      3965
+     ],
+     [
+      4895,
+      4965
+     ],
+     [
+      5745,
+      5770
+     ],
+     [
+      5815,
+      5895
+     ],
+     [
+      6005,
+      6010
+     ],
+     [
+      6055,
+      6080
+     ],
+     [
+      8110,
+      8170
+     ],
+     [
+      8200,
+      8250
+     ],
+     [
+      8815,
+      8815
+     ],
+     [
+      9285,
+      9295
+     ],
+     [
+      10360,
+      10380
+     ],
+     [
+      11120,
+      11145
+     ],
+     [
+      11180,
+      11200
+     ],
+     [
+      11230,
+      11270
+     ],
+     [
+      11320,
+      11340
+     ],
+     [
+      42865,
+      42885
+     ]
+    ]
+   },
+   {
+    "label": "polyp",
+    "saurin": "P2",
+    "repo_finding_type": "polyp",
+    "n_events": 4,
+    "n_pos_frames": 33,
+    "frames": [
+     [
+      330,
+      335
+     ],
+     [
+      34550,
+      34605
+     ],
+     [
+      34655,
+      34765
+     ],
+     [
+      39435,
+      39440
+     ]
+    ]
+   },
+   {
+    "label": "hematin",
+    "saurin": "P2",
+    "repo_finding_type": "bleeding",
+    "n_events": 10,
+    "n_pos_frames": 174,
+    "frames": [
+     [
+      5630,
+      5635
+     ],
+     [
+      5685,
+      5705
+     ],
+     [
+      5930,
+      5975
+     ],
+     [
+      6000,
+      6060
+     ],
+     [
+      6340,
+      6865
+     ],
+     [
+      6920,
+      7055
+     ],
+     [
+      7675,
+      7675
+     ],
+     [
+      7955,
+      8000
+     ],
+     [
+      8035,
+      8040
+     ],
+     [
+      8270,
+      8280
+     ]
+    ]
+   }
+  ],
+  "colon": [
+   {
+    "label": "hematin",
+    "saurin": "P2",
+    "repo_finding_type": "bleeding",
+    "n_events": 1,
+    "n_pos_frames": 883,
+    "frames": [
+     [
+      42990,
+      47415
+     ]
+    ]
+   },
+   {
+    "label": "blood",
+    "saurin": "P2",
+    "repo_finding_type": "bleeding",
+    "n_events": 1,
+    "n_pos_frames": 874,
+    "frames": [
+     [
+      43045,
+      47410
+     ]
+    ]
+   }
+  ]
+ },
+ "study_labels": [
+  "blood",
+  "hematin",
+  "polyp"
+ ],
+ "study_saurin_max": "P2"
+}

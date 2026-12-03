@@ -1,0 +1,20 @@
+finding,videos_pos,videos_neg,pos_trainval,pos_test,prevalence
+ulcer,16,64,13,3,0.2
+polyp,33,47,24,9,0.4125
+active bleeding,13,67,11,2,0.1625
+blood,51,29,45,6,0.6375
+erythema,30,50,20,10,0.375
+erosion,45,35,37,8,0.5625
+angiectasia,41,39,30,11,0.5125
+IBD,4,76,4,0,0.05
+foreign body,4,76,4,0,0.05
+esophagitis,0,80,0,0,0.0
+varices,0,80,0,0,0.0
+hematin,22,58,13,9,0.275
+celiac,0,80,0,0,0.0
+cancer,3,77,1,2,0.0375
+lymphangioectasis,39,41,27,12,0.4875
+any P2,77,3,58,19,0.9625
+any P2 lesion (no bleeding sign),64,16,46,18,0.8
+any P1,57,23,43,14,0.7125
+any P0,41,39,29,12,0.5125

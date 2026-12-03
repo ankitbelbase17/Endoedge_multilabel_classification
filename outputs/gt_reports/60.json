@@ -1,0 +1,51 @@
+{
+ "video": 60,
+ "sections": [
+  {
+   "section": "stomach",
+   "repo_segments": [
+    "stomach"
+   ],
+   "lines": [
+    "Luminal blood in 38 episodes (frames 1,537-8,265; 203 positive frames; Saurin P2)."
+   ]
+  },
+  {
+   "section": "small intestine",
+   "repo_segments": [
+    "duodenum",
+    "jejunum",
+    "ileum"
+   ],
+   "lines": [
+    "Luminal blood in 11 episodes (frames 9,963-108,365; 35713 positive frames; Saurin P2).",
+    "Polypoid lesion in 5 episodes (frames 32,712-33,071; 17 positive frames; Saurin P2).",
+    "Erythema in 1 episode (frames 41,869-41,870; 2 positive frames; Saurin P1).",
+    "Lymphangiectasia in 60 episodes (frames 15,484-42,081; 474 positive frames; Saurin P0)."
+   ]
+  },
+  {
+   "section": "colon",
+   "repo_segments": [
+    "cecum",
+    "ascending_colon",
+    "transverse_colon",
+    "descending_colon",
+    "sigmoid_colon",
+    "rectum"
+   ],
+   "lines": [
+    "Luminal blood in 104 episodes (frames 108,371-128,022; 17342 positive frames; Saurin P2)."
+   ]
+  }
+ ],
+ "impression": "Findings by bleeding potential - P2: blood (colon), blood (small intestine), blood (stomach), polyp (small intestine); P1: erythema (small intestine); P0: lymphangioectasis (small intestine). Complete study: capsule reached the colon. Gastric transit 8,200 frames (6.4% of recording); small-bowel transit 100,080 frames (78.2%).",
+ "recommendation": "",
+ "study_labels": [
+  "blood",
+  "erythema",
+  "lymphangioectasis",
+  "polyp"
+ ],
+ "study_saurin_max": "P2"
+}

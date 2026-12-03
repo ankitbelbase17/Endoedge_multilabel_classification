@@ -1,0 +1,201 @@
+{
+ "video": 80,
+ "system": "PillCam SB3",
+ "split": "test",
+ "n_frames": 13679,
+ "event_gap_rows": 3,
+ "sections_visited": [
+  "mouth",
+  "esophagus",
+  "stomach",
+  "small intestine",
+  "colon"
+ ],
+ "reached_colon": true,
+ "transit_rows": {
+  "gastric": 783,
+  "small_bowel": 11379
+ },
+ "landmarks_first_frame": {
+  "z-line": 180,
+  "pylorus": 4080,
+  "ampulla of vater": null,
+  "ileocecal valve": 60975
+ },
+ "findings_by_section": {
+  "stomach": [
+   {
+    "label": "polyp",
+    "saurin": "P2",
+    "repo_finding_type": "polyp",
+    "n_events": 9,
+    "n_pos_frames": 67,
+    "frames": [
+     [
+      400,
+      450
+     ],
+     [
+      500,
+      625
+     ],
+     [
+      655,
+      680
+     ],
+     [
+      735,
+      775
+     ],
+     [
+      805,
+      815
+     ],
+     [
+      870,
+      880
+     ],
+     [
+      965,
+      995
+     ],
+     [
+      1125,
+      1135
+     ],
+     [
+      1770,
+      1770
+     ]
+    ]
+   }
+  ],
+  "small intestine": [
+   {
+    "label": "angiectasia",
+    "saurin": "P2",
+    "repo_finding_type": "other",
+    "n_events": 16,
+    "n_pos_frames": 98,
+    "frames": [
+     [
+      4150,
+      4155
+     ],
+     [
+      4810,
+      4895
+     ],
+     [
+      4980,
+      4980
+     ],
+     [
+      5375,
+      5375
+     ],
+     [
+      7290,
+      7290
+     ],
+     [
+      7695,
+      7725
+     ],
+     [
+      8120,
+      8120
+     ],
+     [
+      17980,
+      17980
+     ],
+     [
+      18395,
+      18405
+     ],
+     [
+      42020,
+      42075
+     ],
+     [
+      48985,
+      49065
+     ],
+     [
+      49090,
+      49105
+     ],
+     [
+      49180,
+      49195
+     ],
+     [
+      52065,
+      52080
+     ],
+     [
+      55755,
+      55845
+     ],
+     [
+      56125,
+      56155
+     ]
+    ]
+   },
+   {
+    "label": "lymphangioectasis",
+    "saurin": "P0",
+    "repo_finding_type": "other",
+    "n_events": 1,
+    "n_pos_frames": 5,
+    "frames": [
+     [
+      18275,
+      18295
+     ]
+    ]
+   },
+   {
+    "label": "hematin",
+    "saurin": "P2",
+    "repo_finding_type": "bleeding",
+    "n_events": 1,
+    "n_pos_frames": 7,
+    "frames": [
+     [
+      46200,
+      46230
+     ]
+    ]
+   }
+  ],
+  "colon": [
+   {
+    "label": "angiectasia",
+    "saurin": "P2",
+    "repo_finding_type": "other",
+    "n_events": 2,
+    "n_pos_frames": 23,
+    "frames": [
+     [
+      61545,
+      61650
+     ],
+     [
+      61685,
+      61685
+     ]
+    ]
+   }
+  ]
+ },
+ "study_labels": [
+  "angiectasia",
+  "hematin",
+  "lymphangioectasis",
+  "polyp"
+ ],
+ "study_saurin_max": "P2"
+}

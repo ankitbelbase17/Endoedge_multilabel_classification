@@ -1,0 +1,296 @@
+{
+ "video": 6,
+ "system": "PillCam SB3",
+ "split": "trainval",
+ "n_frames": 6078,
+ "event_gap_rows": 3,
+ "sections_visited": [
+  "esophagus",
+  "stomach",
+  "small intestine",
+  "colon"
+ ],
+ "reached_colon": true,
+ "transit_rows": {
+  "gastric": 908,
+  "small_bowel": 4918
+ },
+ "landmarks_first_frame": {
+  "z-line": 200,
+  "pylorus": 4930,
+  "ampulla of vater": null,
+  "ileocecal valve": 29470
+ },
+ "findings_by_section": {
+  "esophagus": [
+   {
+    "label": "hematin",
+    "saurin": "P2",
+    "repo_finding_type": "bleeding",
+    "n_events": 1,
+    "n_pos_frames": 56,
+    "frames": [
+     [
+      110,
+      385
+     ]
+    ]
+   },
+   {
+    "label": "erythema",
+    "saurin": "P1",
+    "repo_finding_type": "erythema",
+    "n_events": 1,
+    "n_pos_frames": 1,
+    "frames": [
+     [
+      390,
+      390
+     ]
+    ]
+   }
+  ],
+  "stomach": [
+   {
+    "label": "erythema",
+    "saurin": "P1",
+    "repo_finding_type": "erythema",
+    "n_events": 3,
+    "n_pos_frames": 14,
+    "frames": [
+     [
+      3200,
+      3235
+     ],
+     [
+      3280,
+      3330
+     ],
+     [
+      4925,
+      4925
+     ]
+    ]
+   },
+   {
+    "label": "hematin",
+    "saurin": "P2",
+    "repo_finding_type": "bleeding",
+    "n_events": 5,
+    "n_pos_frames": 290,
+    "frames": [
+     [
+      3230,
+      3255
+     ],
+     [
+      3355,
+      3360
+     ],
+     [
+      3445,
+      3445
+     ],
+     [
+      3480,
+      3790
+     ],
+     [
+      3970,
+      5100
+     ]
+    ]
+   },
+   {
+    "label": "blood",
+    "saurin": "P2",
+    "repo_finding_type": "bleeding",
+    "n_events": 1,
+    "n_pos_frames": 2,
+    "frames": [
+     [
+      3570,
+      3575
+     ]
+    ]
+   }
+  ],
+  "small intestine": [
+   {
+    "label": "ulcer",
+    "saurin": "P2",
+    "repo_finding_type": "ulcer",
+    "n_events": 2,
+    "n_pos_frames": 8,
+    "frames": [
+     [
+      5085,
+      5120
+     ],
+     [
+      8730,
+      8730
+     ]
+    ]
+   },
+   {
+    "label": "hematin",
+    "saurin": "P2",
+    "repo_finding_type": "bleeding",
+    "n_events": 10,
+    "n_pos_frames": 127,
+    "frames": [
+     [
+      5140,
+      5185
+     ],
+     [
+      5270,
+      5375
+     ],
+     [
+      5400,
+      5625
+     ],
+     [
+      5710,
+      5725
+     ],
+     [
+      5790,
+      5790
+     ],
+     [
+      5890,
+      5895
+     ],
+     [
+      6310,
+      6385
+     ],
+     [
+      6460,
+      6535
+     ],
+     [
+      6580,
+      6625
+     ],
+     [
+      6675,
+      6700
+     ]
+    ]
+   },
+   {
+    "label": "erythema",
+    "saurin": "P1",
+    "repo_finding_type": "erythema",
+    "n_events": 6,
+    "n_pos_frames": 21,
+    "frames": [
+     [
+      5255,
+      5255
+     ],
+     [
+      5600,
+      5600
+     ],
+     [
+      8700,
+      8705
+     ],
+     [
+      8735,
+      8740
+     ],
+     [
+      8790,
+      8795
+     ],
+     [
+      20820,
+      20880
+     ]
+    ]
+   },
+   {
+    "label": "erosion",
+    "saurin": "P1",
+    "repo_finding_type": "erosion",
+    "n_events": 4,
+    "n_pos_frames": 11,
+    "frames": [
+     [
+      5600,
+      5600
+     ],
+     [
+      8705,
+      8710
+     ],
+     [
+      8735,
+      8750
+     ],
+     [
+      18215,
+      18230
+     ]
+    ]
+   },
+   {
+    "label": "blood",
+    "saurin": "P2",
+    "repo_finding_type": "bleeding",
+    "n_events": 3,
+    "n_pos_frames": 69,
+    "frames": [
+     [
+      17435,
+      17550
+     ],
+     [
+      17600,
+      17815
+     ],
+     [
+      18215,
+      18230
+     ]
+    ]
+   },
+   {
+    "label": "foreign body",
+    "saurin": "P0",
+    "repo_finding_type": "other",
+    "n_events": 3,
+    "n_pos_frames": 59,
+    "frames": [
+     [
+      17520,
+      17620
+     ],
+     [
+      17675,
+      17795
+     ],
+     [
+      17825,
+      17950
+     ]
+    ]
+   }
+  ]
+ },
+ "study_labels": [
+  "blood",
+  "erosion",
+  "erythema",
+  "foreign body",
+  "hematin",
+  "ulcer"
+ ],
+ "study_saurin_max": "P2"
+}

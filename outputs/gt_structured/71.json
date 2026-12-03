@@ -1,0 +1,249 @@
+{
+ "video": 71,
+ "system": "PillCam SB3",
+ "split": "test",
+ "n_frames": 9073,
+ "event_gap_rows": 3,
+ "sections_visited": [
+  "mouth",
+  "esophagus",
+  "stomach",
+  "small intestine",
+  "colon"
+ ],
+ "reached_colon": true,
+ "transit_rows": {
+  "gastric": 815,
+  "small_bowel": 7099
+ },
+ "landmarks_first_frame": {
+  "z-line": null,
+  "pylorus": 4200,
+  "ampulla of vater": null,
+  "ileocecal valve": 39685
+ },
+ "findings_by_section": {
+  "stomach": [
+   {
+    "label": "hematin",
+    "saurin": "P2",
+    "repo_finding_type": "bleeding",
+    "n_events": 6,
+    "n_pos_frames": 44,
+    "frames": [
+     [
+      410,
+      440
+     ],
+     [
+      700,
+      700
+     ],
+     [
+      770,
+      770
+     ],
+     [
+      1335,
+      1470
+     ],
+     [
+      3765,
+      3765
+     ],
+     [
+      4100,
+      4140
+     ]
+    ]
+   },
+   {
+    "label": "angiectasia",
+    "saurin": "P2",
+    "repo_finding_type": "other",
+    "n_events": 9,
+    "n_pos_frames": 60,
+    "frames": [
+     [
+      555,
+      590
+     ],
+     [
+      1285,
+      1300
+     ],
+     [
+      1350,
+      1365
+     ],
+     [
+      1440,
+      1470
+     ],
+     [
+      3135,
+      3195
+     ],
+     [
+      3440,
+      3450
+     ],
+     [
+      3475,
+      3480
+     ],
+     [
+      3895,
+      3935
+     ],
+     [
+      4040,
+      4085
+     ]
+    ]
+   },
+   {
+    "label": "erythema",
+    "saurin": "P1",
+    "repo_finding_type": "erythema",
+    "n_events": 16,
+    "n_pos_frames": 166,
+    "frames": [
+     [
+      1310,
+      1330
+     ],
+     [
+      1475,
+      1625
+     ],
+     [
+      1655,
+      1715
+     ],
+     [
+      1845,
+      1895
+     ],
+     [
+      1980,
+      2020
+     ],
+     [
+      2050,
+      2110
+     ],
+     [
+      2375,
+      2420
+     ],
+     [
+      2650,
+      2650
+     ],
+     [
+      3010,
+      3110
+     ],
+     [
+      3215,
+      3225
+     ],
+     [
+      3265,
+      3270
+     ],
+     [
+      3305,
+      3320
+     ],
+     [
+      3365,
+      3370
+     ],
+     [
+      3675,
+      3750
+     ],
+     [
+      3780,
+      3795
+     ],
+     [
+      4075,
+      4200
+     ]
+    ]
+   }
+  ],
+  "small intestine": [
+   {
+    "label": "hematin",
+    "saurin": "P2",
+    "repo_finding_type": "bleeding",
+    "n_events": 1,
+    "n_pos_frames": 6,
+    "frames": [
+     [
+      4230,
+      4255
+     ]
+    ]
+   },
+   {
+    "label": "angiectasia",
+    "saurin": "P2",
+    "repo_finding_type": "other",
+    "n_events": 4,
+    "n_pos_frames": 45,
+    "frames": [
+     [
+      8875,
+      8930
+     ],
+     [
+      20580,
+      20590
+     ],
+     [
+      37500,
+      37635
+     ],
+     [
+      37885,
+      37905
+     ]
+    ]
+   }
+  ],
+  "colon": [
+   {
+    "label": "hematin",
+    "saurin": "P2",
+    "repo_finding_type": "bleeding",
+    "n_events": 3,
+    "n_pos_frames": 889,
+    "frames": [
+     [
+      39690,
+      44020
+     ],
+     [
+      44125,
+      44195
+     ],
+     [
+      44905,
+      44935
+     ]
+    ]
+   }
+  ]
+ },
+ "study_labels": [
+  "angiectasia",
+  "erythema",
+  "hematin"
+ ],
+ "study_saurin_max": "P2"
+}

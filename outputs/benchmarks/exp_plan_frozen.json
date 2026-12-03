@@ -1,0 +1,14 @@
+{
+ "frozen_at": "2026-11-19, before any new call on the test video (21)",
+ "dev": ["video 31 rows 0-1199 (gastric; 10 erosion/ulcer/polyp episodes)", "video 1 rows 0-1199 (stomach->small intestine at row 625; 6 angiectasia episodes)"],
+ "test": "video 21 rows 0-2981 (unchanged; 7 episodes: 3 erosion, 3 blood, 1 lymphangiectasia)",
+ "chosen_config": {"prompt": "v2 (evidence first, view, explicit look-alikes)", "model": "gpt-4.1-mini",
+                   "post": {"anatomy": "colour_cp", "section_plausible": true},
+                   "why": "best false-alarm reduction on video 31 with the most episodes found (2/10); colour change point gives 97% / 85% anatomy on the two dev videos independent of prompt"},
+ "fixed_rules": {"colour_cp": "one change point on 6 colour/texture statistics; accepted if B/R drops >20%; no boundary -> stomach if mean B/R >= 0.45",
+                 "section_plausible": "esophagitis oesophagus only; varices oesophagus/stomach; celiac, lymphangiectasia small intestine; IBD small intestine/colon"},
+ "also_reported_on_test (user-requested comparisons, not selected on test)": ["v1 (original Galar-options prompt)", "names (no definitions)", "report (report-field JSON)", "v2 + few-shot E1+E31", "v2 + gpt-4.1 verifier", "anatomy: window majority 15, window calls w8 s4 (+monotone), colour_cp"],
+ "not_used": {"token-probability threshold": "gpt-4.1-mini is saturated (P=1.00 on every flag) at temperature 0",
+              "confidence threshold": ">=0.9 removes the true lesions on both dev videos",
+              "gpt-4.1 as first reader": "worse than mini on video 31 (0/10 episodes, anatomy 11%) at 4.5x the cost"}
+}

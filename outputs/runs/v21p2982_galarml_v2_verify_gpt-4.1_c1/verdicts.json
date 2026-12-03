@@ -1,0 +1,446 @@
+[
+{
+"order": 0,
+"flagged": [
+"polyp"
+],
+"confirmed": [],
+"observation": "The flagged frame shows a close-up view of a mucosal fold with a specular light reflection and some debris or bubble, but no definite raised or protruding lesion is visible."
+},
+{
+"order": 9,
+"flagged": [
+"polyp"
+],
+"confirmed": [],
+"observation": "The flagged frame shows a normal mucosal fold seen end-on, with no evidence of a raised or protruding lesion. The appearance is due to the orientation of the fold and light reflection."
+},
+{
+"order": 22,
+"flagged": [
+"erythema"
+],
+"confirmed": [],
+"observation": "The flagged frame shows normal mucosa with some overlying whitish debris or food residue; there is no clear area of mucosal erythema or break."
+},
+{
+"order": 29,
+"flagged": [
+"ulcer"
+],
+"confirmed": [],
+"observation": "The flagged frame shows irregular, whitish material lying on the mucosal surface without clear evidence of a mucosal break or depth; these appearances are consistent with adherent debris or food residue rather than an ulcer."
+},
+{
+"order": 40,
+"flagged": [
+"lymphangioectasis"
+],
+"confirmed": [],
+"observation": "The flagged frame shows normal mucosa with scattered small white spots, which are consistent with normal villi or possibly small debris, but there are no clearly visible white-tipped, swollen villi characteristic of lymphangiectasia."
+},
+{
+"order": 42,
+"flagged": [
+"lymphangioectasis"
+],
+"confirmed": [],
+"observation": "The flagged frame shows normal small bowel mucosa with scattered small white particles, which appear to be debris or food residue rather than true mucosal lesions."
+},
+{
+"order": 51,
+"flagged": [
+"ulcer"
+],
+"confirmed": [
+"ulcer"
+],
+"observation": "The flagged frame shows a well-demarcated mucosal break with depth and a yellowish-white base, surrounded by a red rim, consistent with an ulcer."
+},
+{
+"order": 52,
+"flagged": [
+"erosion"
+],
+"confirmed": [],
+"observation": "The flagged frame shows a patch of yellowish material overlying the mucosa, without clear evidence of a mucosal break, depth, or surrounding erythema. The appearance is most consistent with debris or residue rather than a true erosion."
+},
+{
+"order": 80,
+"flagged": [
+"ulcer"
+],
+"confirmed": [],
+"observation": "The flagged frame shows multiple irregular white and yellowish patches on the mucosa, but these lack clear depth or a red rim and appear more consistent with debris or food residue rather than true mucosal breaks."
+},
+{
+"order": 83,
+"flagged": [
+"hematin"
+],
+"confirmed": [
+"hematin"
+],
+"observation": "The flagged frame shows a dark brown to black streak on the mucosa, consistent with altered (digested) blood, without evidence of fresh blood or mucosal break."
+},
+{
+"order": 153,
+"flagged": [
+"erosion"
+],
+"confirmed": [],
+"observation": "The flagged frame shows a patch of whitish material adherent to the mucosa, without clear evidence of a mucosal break or depth. The appearance is more consistent with debris or residue rather than an erosion."
+},
+{
+"order": 176,
+"flagged": [
+"foreign body"
+],
+"confirmed": [],
+"observation": "The flagged frame shows a small, irregular, whitish object lying on the mucosal surface, consistent with food residue or debris rather than a foreign body."
+},
+{
+"order": 213,
+"flagged": [
+"polyp"
+],
+"confirmed": [],
+"observation": "The flagged frame shows a patch of whitish material adherent to a mucosal fold, without clear evidence of a raised or protruding lesion; the appearance is most consistent with debris or food residue rather than a true polyp."
+},
+{
+"order": 275,
+"flagged": [
+"polyp"
+],
+"confirmed": [],
+"observation": "The flagged frame shows several irregular, whitish, lumpy particles lying on the mucosal surface, consistent with food residue or debris, with no definite mucosal abnormality or protruding lesion visible."
+},
+{
+"order": 351,
+"flagged": [
+"ulcer"
+],
+"confirmed": [],
+"observation": "The flagged frame shows a piece of whitish debris or food residue lying on the mucosal surface, without evidence of a mucosal break, depth, or red rim."
+},
+{
+"order": 422,
+"flagged": [
+"hematin"
+],
+"confirmed": [
+"hematin"
+],
+"observation": "The flagged frame shows a patch of dark brown-black discoloration on the mucosa, consistent with altered (digested) blood, without evidence of fresh blood or active bleeding."
+},
+{
+"order": 453,
+"flagged": [
+"esophagitis"
+],
+"confirmed": [],
+"observation": "The flagged frame shows a patch of white material with some overlying debris and possible light reflection, but there are no clear features of mucosal breaks, erosions, or red streaks characteristic of esophagitis."
+},
+{
+"order": 455,
+"flagged": [
+"erythema",
+"ulcer"
+],
+"confirmed": [
+"ulcer"
+],
+"observation": "The flagged frame shows a well-defined mucosal break with depth and a yellowish base, surrounded by a red rim, consistent with an ulcer. There is no clear evidence of erythema beyond the ulcer margin."
+},
+{
+"order": 458,
+"flagged": [
+"ulcer"
+],
+"confirmed": [
+"ulcer"
+],
+"observation": "The flagged frame shows a well-defined mucosal break with depth and a yellowish-white base, surrounded by a red rim, consistent with an ulcer."
+},
+{
+"order": 460,
+"flagged": [
+"ulcer"
+],
+"confirmed": [],
+"observation": "The flagged frame shows a patch of yellowish material overlying the mucosa, with no clear evidence of a mucosal break with depth or a fibrin base. The appearance is consistent with debris or bile rather than an ulcer."
+},
+{
+"order": 466,
+"flagged": [
+"foreign body"
+],
+"confirmed": [],
+"observation": "The flagged frame shows normal mucosa with some overlying whitish and yellowish debris, but no evidence of a foreign body or other mucosal abnormality."
+},
+{
+"order": 1027,
+"flagged": [
+"foreign body"
+],
+"confirmed": [],
+"observation": "The flagged frame shows a couple of thin, whitish, thread-like structures overlying the mucosa, which are consistent with food residue or debris rather than a foreign body."
+},
+{
+"order": 1242,
+"flagged": [
+"ulcer"
+],
+"confirmed": [],
+"observation": "The flagged frame shows normal mucosa with some bile staining and a few small bubbles; there is no visible mucosal break, depth, or fibrin base to suggest an ulcer."
+},
+{
+"order": 1397,
+"flagged": [
+"ulcer"
+],
+"confirmed": [],
+"observation": "The flagged frame shows normal mucosa with some small bubbles and no evidence of mucosal break, depth, or fibrin base."
+},
+{
+"order": 1575,
+"flagged": [
+"erythema"
+],
+"confirmed": [],
+"observation": "The flagged frame shows normal mucosa with some mild pink-to-red coloration and a few bubbles, but no discrete area of erythema or mucosal abnormality."
+},
+{
+"order": 1597,
+"flagged": [
+"foreign body"
+],
+"confirmed": [],
+"observation": "The flagged frame shows normal small bowel mucosa with a small circular light reflection near the center; no foreign body is visible."
+},
+{
+"order": 1652,
+"flagged": [
+"foreign body"
+],
+"confirmed": [],
+"observation": "The flagged frame shows normal small bowel mucosa with some bile staining and a few small bubbles; there is no evidence of a foreign body or other abnormality."
+},
+{
+"order": 1657,
+"flagged": [
+"erythema",
+"ulcer"
+],
+"confirmed": [],
+"observation": "The flagged frame shows normal small bowel mucosa with no visible mucosal breaks, erythema, or other abnormalities. The apparent redness is due to normal mucosal color and lighting."
+},
+{
+"order": 1688,
+"flagged": [
+"erythema"
+],
+"confirmed": [],
+"observation": "The flagged frame shows normal small bowel mucosa with no discrete area of abnormal redness or mucosal break; the pink hue is within normal variation and likely due to proximity of the capsule to the wall."
+},
+{
+"order": 1784,
+"flagged": [
+"erosion"
+],
+"confirmed": [],
+"observation": "The flagged frame shows a small, round, white spot on the mucosa, but it appears superficial and could represent a small debris particle rather than a true mucosal break. There is no clear evidence of a mucosal break or depth."
+},
+{
+"order": 1850,
+"flagged": [
+"ulcer"
+],
+"confirmed": [],
+"observation": "The flagged frame shows normal small bowel mucosa with prominent folds and no evidence of a mucosal break, depth, or fibrin base. The appearance is consistent with normal villi and folds, not an ulcer."
+},
+{
+"order": 1872,
+"flagged": [
+"lymphangioectasis"
+],
+"confirmed": [],
+"observation": "The flagged frame shows normal small bowel mucosa with villi and some mild bile staining; there are no scattered white spots or white-tipped swollen villi to suggest lymphangiectasia."
+},
+{
+"order": 1889,
+"flagged": [
+"erythema"
+],
+"confirmed": [],
+"observation": "The flagged frame shows normal small bowel mucosa with some mild pinkness, but no discrete area of erythema or mucosal abnormality. The color variation is within normal limits and likely due to lighting or proximity effects."
+},
+{
+"order": 1927,
+"flagged": [
+"erythema"
+],
+"confirmed": [],
+"observation": "The flagged frame shows normal small bowel mucosa with some mild variation in color, but no discrete area of erythema or mucosal abnormality."
+},
+{
+"order": 1966,
+"flagged": [
+"erythema"
+],
+"confirmed": [],
+"observation": "The flagged frame shows normal mucosa with some mild pink-to-red coloration, likely due to the proximity of the capsule to the wall. There is no discrete patch or area of abnormal redness, and no mucosal break or other abnormality is visible."
+},
+{
+"order": 2019,
+"flagged": [
+"erythema"
+],
+"confirmed": [],
+"observation": "The flagged frame shows normal mucosa with some mild pink coloration and overlying bubbles, but no discrete area of erythema or mucosal abnormality."
+},
+{
+"order": 2064,
+"flagged": [
+"erythema"
+],
+"confirmed": [],
+"observation": "The flagged frame shows normal mucosa with some mild pinkness and overlying bubbles, but no discrete area of erythema or mucosal abnormality."
+},
+{
+"order": 2081,
+"flagged": [
+"celiac"
+],
+"confirmed": [],
+"observation": "The flagged frame shows normal small bowel mucosa with visible villi and no evidence of scalloping, mosaic pattern, fissuring, or flattening."
+},
+{
+"order": 2082,
+"flagged": [
+"celiac"
+],
+"confirmed": [],
+"observation": "The flagged frame shows normal small bowel mucosa with visible villi and no evidence of scalloping, mosaic pattern, fissuring, or flattening."
+},
+{
+"order": 2148,
+"flagged": [
+"erythema"
+],
+"confirmed": [],
+"observation": "The flagged frame shows normal mucosa with some overlying bubbles and mild pink coloration, likely due to proximity of the capsule to the wall. No discrete area of erythema or mucosal abnormality is visible."
+},
+{
+"order": 2173,
+"flagged": [
+"erythema"
+],
+"confirmed": [],
+"observation": "The flagged frame shows normal mucosa with some overlying bubbles and a central area of slightly increased redness, but this is within the range of normal mucosal color and is not a distinct patch of erythema."
+},
+{
+"order": 2174,
+"flagged": [
+"erythema"
+],
+"confirmed": [],
+"observation": "The flagged frame shows normal mucosa with some mild pinkness, but no discrete area of erythema or mucosal abnormality. The appearance is likely due to normal mucosal color and lighting effects."
+},
+{
+"order": 2216,
+"flagged": [
+"erosion"
+],
+"confirmed": [],
+"observation": "The flagged frame shows normal mucosa with overlying bile staining and numerous bubbles; there is no visible mucosal break, erosion, or other abnormality."
+},
+{
+"order": 2267,
+"flagged": [
+"erythema"
+],
+"confirmed": [],
+"observation": "The flagged frame shows normal mucosa with some mild pink-to-red coloration and overlying bubbles, but no discrete area of erythema or mucosal break is visible."
+},
+{
+"order": 2304,
+"flagged": [
+"erythema"
+],
+"confirmed": [],
+"observation": "The flagged frame shows normal mucosa with some bubbles and mild variation in color, but no discrete area of erythema or mucosal abnormality."
+},
+{
+"order": 2431,
+"flagged": [
+"erythema"
+],
+"confirmed": [],
+"observation": "The flagged frame shows normal mucosa with some overlying bubbles and mild pink coloration, but no discrete area of erythema or mucosal abnormality."
+},
+{
+"order": 2471,
+"flagged": [
+"erythema"
+],
+"confirmed": [],
+"observation": "The flagged frame shows normal mucosa with some bile staining and a few bubbles; there is no discrete area of erythema or mucosal abnormality."
+},
+{
+"order": 2531,
+"flagged": [
+"ulcer"
+],
+"confirmed": [],
+"observation": "The flagged frame shows a small, superficial, flat white spot without clear depth, surrounded by normal mucosa. There are also several bubbles present."
+},
+{
+"order": 2738,
+"flagged": [
+"ulcer"
+],
+"confirmed": [],
+"observation": "The flagged frame shows a patch of bubbles and bile-stained fluid with normal appearing mucosa; there is a round white area at the top edge, but it lacks clear depth or a red rim and could represent a specular reflection or debris."
+},
+{
+"order": 2788,
+"flagged": [
+"erosion"
+],
+"confirmed": [],
+"observation": "The flagged frame shows normal small bowel mucosa with some mild color variation and normal villous pattern; no mucosal breaks, erosions, or other abnormalities are visible."
+},
+{
+"order": 2813,
+"flagged": [
+"foreign body"
+],
+"confirmed": [],
+"observation": "The flagged frame shows several small, round, shiny bubbles on the mucosal surface, which are typical of air bubbles and not a foreign body."
+},
+{
+"order": 2815,
+"flagged": [
+"erythema"
+],
+"confirmed": [],
+"observation": "The flagged frame shows normal mucosa with some yellowish discoloration, likely due to bile staining, and no clear area of erythema or mucosal abnormality."
+},
+{
+"order": 2832,
+"flagged": [
+"polyp"
+],
+"confirmed": [],
+"observation": "The flagged frame shows a patch of yellow-brown discoloration on the mucosa, with no definite raised or protruding lesion. The appearance is consistent with bile staining and there are no features of a polyp."
+},
+{
+"order": 2878,
+"flagged": [
+"erosion"
+],
+"confirmed": [],
+"observation": "The flagged frame shows normal mucosa with a cluster of bubbles overlying the surface; no mucosal break or lesion is visible."
+}
+]

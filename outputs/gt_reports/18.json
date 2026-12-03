@@ -1,0 +1,47 @@
+{
+ "video": 18,
+ "sections": [
+  {
+   "section": "stomach",
+   "repo_segments": [
+    "stomach"
+   ],
+   "lines": [
+    "Erythema in 1 episode (frames 1,390-1,400; 3 positive frames; Saurin P1)."
+   ]
+  },
+  {
+   "section": "small intestine",
+   "repo_segments": [
+    "duodenum",
+    "jejunum",
+    "ileum"
+   ],
+   "lines": [
+    "Hematin (digested blood) in 1 episode (frames 28,650-28,655; 2 positive frames; Saurin P2)."
+   ]
+  },
+  {
+   "section": "colon",
+   "repo_segments": [
+    "cecum",
+    "ascending_colon",
+    "transverse_colon",
+    "descending_colon",
+    "sigmoid_colon",
+    "rectum"
+   ],
+   "lines": [
+    "Polypoid lesion in 1 episode (frames 57,145-57,330; 38 positive frames; Saurin P2)."
+   ]
+  }
+ ],
+ "impression": "Findings by bleeding potential - P2: hematin (small intestine), polyp (colon); P1: erythema (stomach). Complete study: capsule reached the colon. Gastric transit 178 frames (1.5% of recording); small-bowel transit 7,684 frames (63.8%).",
+ "recommendation": "",
+ "study_labels": [
+  "erythema",
+  "hematin",
+  "polyp"
+ ],
+ "study_saurin_max": "P2"
+}

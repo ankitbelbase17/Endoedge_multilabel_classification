@@ -1,0 +1,316 @@
+{
+ "video": 23,
+ "system": "PillCam SB3",
+ "split": "trainval",
+ "n_frames": 11785,
+ "event_gap_rows": 3,
+ "sections_visited": [
+  "mouth",
+  "esophagus",
+  "stomach",
+  "small intestine",
+  "colon"
+ ],
+ "reached_colon": true,
+ "transit_rows": {
+  "gastric": 19,
+  "small_bowel": 9835
+ },
+ "landmarks_first_frame": {
+  "z-line": 2885,
+  "pylorus": 14575,
+  "ampulla of vater": null,
+  "ileocecal valve": 52115
+ },
+ "findings_by_section": {
+  "mouth": [
+   {
+    "label": "blood",
+    "saurin": "P2",
+    "repo_finding_type": "bleeding",
+    "n_events": 4,
+    "n_pos_frames": 13,
+    "frames": [
+     [
+      2510,
+      2510
+     ],
+     [
+      2555,
+      2610
+     ],
+     [
+      2705,
+      2720
+     ],
+     [
+      2780,
+      2785
+     ]
+    ]
+   },
+   {
+    "label": "erosion",
+    "saurin": "P1",
+    "repo_finding_type": "erosion",
+    "n_events": 3,
+    "n_pos_frames": 5,
+    "frames": [
+     [
+      2635,
+      2635
+     ],
+     [
+      2710,
+      2715
+     ],
+     [
+      2775,
+      2790
+     ]
+    ]
+   }
+  ],
+  "esophagus": [
+   {
+    "label": "erosion",
+    "saurin": "P1",
+    "repo_finding_type": "erosion",
+    "n_events": 1,
+    "n_pos_frames": 3,
+    "frames": [
+     [
+      2825,
+      2835
+     ]
+    ]
+   },
+   {
+    "label": "blood",
+    "saurin": "P2",
+    "repo_finding_type": "bleeding",
+    "n_events": 1,
+    "n_pos_frames": 2,
+    "frames": [
+     [
+      2830,
+      2835
+     ]
+    ]
+   }
+  ],
+  "stomach": [
+   {
+    "label": "erosion",
+    "saurin": "P1",
+    "repo_finding_type": "erosion",
+    "n_events": 2,
+    "n_pos_frames": 6,
+    "frames": [
+     [
+      2975,
+      2985
+     ],
+     [
+      13150,
+      13160
+     ]
+    ]
+   },
+   {
+    "label": "polyp",
+    "saurin": "P2",
+    "repo_finding_type": "polyp",
+    "n_events": 1,
+    "n_pos_frames": 1,
+    "frames": [
+     [
+      4170,
+      4170
+     ]
+    ]
+   },
+   {
+    "label": "blood",
+    "saurin": "P2",
+    "repo_finding_type": "bleeding",
+    "n_events": 5,
+    "n_pos_frames": 88,
+    "frames": [
+     [
+      9370,
+      9420
+     ],
+     [
+      12185,
+      12280
+     ],
+     [
+      12480,
+      12740
+     ],
+     [
+      12790,
+      12800
+     ],
+     [
+      12835,
+      12850
+     ]
+    ]
+   }
+  ],
+  "small intestine": [
+   {
+    "label": "blood",
+    "saurin": "P2",
+    "repo_finding_type": "bleeding",
+    "n_events": 12,
+    "n_pos_frames": 28,
+    "frames": [
+     [
+      3075,
+      3080
+     ],
+     [
+      50910,
+      50915
+     ],
+     [
+      51035,
+      51045
+     ],
+     [
+      51100,
+      51125
+     ],
+     [
+      51160,
+      51160
+     ],
+     [
+      51215,
+      51240
+     ],
+     [
+      51285,
+      51320
+     ],
+     [
+      51345,
+      51345
+     ],
+     [
+      51495,
+      51495
+     ],
+     [
+      51610,
+      51615
+     ],
+     [
+      51750,
+      51750
+     ],
+     [
+      52120,
+      52120
+     ]
+    ]
+   },
+   {
+    "label": "erosion",
+    "saurin": "P1",
+    "repo_finding_type": "erosion",
+    "n_events": 7,
+    "n_pos_frames": 26,
+    "frames": [
+     [
+      3075,
+      3080
+     ],
+     [
+      14705,
+      14715
+     ],
+     [
+      36905,
+      36920
+     ],
+     [
+      37020,
+      37030
+     ],
+     [
+      37095,
+      37155
+     ],
+     [
+      37180,
+      37205
+     ],
+     [
+      38735,
+      38735
+     ]
+    ]
+   },
+   {
+    "label": "ulcer",
+    "saurin": "P2",
+    "repo_finding_type": "ulcer",
+    "n_events": 2,
+    "n_pos_frames": 8,
+    "frames": [
+     [
+      15560,
+      15560
+     ],
+     [
+      24825,
+      24855
+     ]
+    ]
+   },
+   {
+    "label": "polyp",
+    "saurin": "P2",
+    "repo_finding_type": "polyp",
+    "n_events": 2,
+    "n_pos_frames": 3,
+    "frames": [
+     [
+      16390,
+      16395
+     ],
+     [
+      46455,
+      46455
+     ]
+    ]
+   }
+  ],
+  "colon": [
+   {
+    "label": "blood",
+    "saurin": "P2",
+    "repo_finding_type": "bleeding",
+    "n_events": 1,
+    "n_pos_frames": 4,
+    "frames": [
+     [
+      54075,
+      54090
+     ]
+    ]
+   }
+  ]
+ },
+ "study_labels": [
+  "blood",
+  "erosion",
+  "polyp",
+  "ulcer"
+ ],
+ "study_saurin_max": "P2"
+}

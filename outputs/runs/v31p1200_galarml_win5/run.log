@@ -1,0 +1,3 @@
+2026-11-19 16:49:40,747 INFO    findings_window: v31p1200_galarml_win5: 345 kept frames, 69 windows of 5
+2026-11-19 16:50:13,032 INFO    vlm: galar_read: 69 calls, 0 failed, 252195+13732 tokens, $0.1081
+2026-11-19 16:50:13,043 INFO    findings_window: done: 345 frames, 0 failed; {'cached_tokens_galar_read': 49152.0, 'calls_galar_read': 69.0, 'failed_galar_read': 0.0, 'prompt_tokens_galar_read': 252195.0, 'completion_tokens_galar_read': 13732.0, 'cost_usd_galar_read': 0.1081, 'cost_usd_total': 0.1081}

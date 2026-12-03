@@ -1,0 +1,53 @@
+{
+ "video": 47,
+ "sections": [
+  {
+   "section": "stomach",
+   "repo_segments": [
+    "stomach"
+   ],
+   "lines": [
+    "Luminal blood in 15 episodes (frames 76-3,100; 151 positive frames; Saurin P2).",
+    "Erosion in 1 episode (frames 9,311-9,318; 8 positive frames; Saurin P1)."
+   ]
+  },
+  {
+   "section": "small intestine",
+   "repo_segments": [
+    "duodenum",
+    "jejunum",
+    "ileum"
+   ],
+   "lines": [
+    "Polypoid lesion in 44 episodes (frames 10,027-21,806; 849 positive frames; Saurin P2).",
+    "Luminal blood in 39 episodes (frames 10,044-30,225; 371 positive frames; Saurin P2).",
+    "Erosion in 270 episodes (frames 10,049-55,537; 11190 positive frames; Saurin P1)."
+   ]
+  },
+  {
+   "section": "colon",
+   "repo_segments": [
+    "cecum",
+    "ascending_colon",
+    "transverse_colon",
+    "descending_colon",
+    "sigmoid_colon",
+    "rectum"
+   ],
+   "lines": [
+    "Luminal blood in 3 episodes (frames 74,444-96,898; 278 positive frames; Saurin P2).",
+    "Erosion in 79 episodes (frames 60,473-96,962; 5122 positive frames; Saurin P1).",
+    "Erythema in 4 episodes (frames 96,787-96,932; 24 positive frames; Saurin P1)."
+   ]
+  }
+ ],
+ "impression": "Findings by bleeding potential - P2: blood (colon), blood (small intestine), blood (stomach), polyp (small intestine); P1: erosion (colon), erosion (small intestine), erosion (stomach), erythema (colon). Complete study: capsule reached the colon. Gastric transit 9,950 frames (10.2% of recording); small-bowel transit 45,564 frames (46.9%).",
+ "recommendation": "",
+ "study_labels": [
+  "blood",
+  "erosion",
+  "erythema",
+  "polyp"
+ ],
+ "study_saurin_max": "P2"
+}

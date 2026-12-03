@@ -1,0 +1,61 @@
+{
+ "video": 40,
+ "sections": [
+  {
+   "section": "esophagus",
+   "repo_segments": [
+    "esophagus"
+   ],
+   "lines": [
+    "Luminal blood in 1 episode (frame 105; 1 positive frames; Saurin P2)."
+   ]
+  },
+  {
+   "section": "stomach",
+   "repo_segments": [
+    "stomach"
+   ],
+   "lines": [
+    "Luminal blood in 38 episodes (frames 110-4,758; 742 positive frames; Saurin P2).",
+    "Erosion in 10 episodes (frames 3,305-4,647; 155 positive frames; Saurin P1)."
+   ]
+  },
+  {
+   "section": "small intestine",
+   "repo_segments": [
+    "duodenum",
+    "jejunum",
+    "ileum"
+   ],
+   "lines": [
+    "Ulceration in 32 episodes (frames 12,683-26,170; 2756 positive frames; Saurin P2).",
+    "Luminal blood in 4 episodes (frames 5,522-12,694; 18 positive frames; Saurin P2).",
+    "Erosion in 16 episodes (frames 5,507-28,640; 678 positive frames; Saurin P1)."
+   ]
+  },
+  {
+   "section": "colon",
+   "repo_segments": [
+    "cecum",
+    "ascending_colon",
+    "transverse_colon",
+    "descending_colon",
+    "sigmoid_colon",
+    "rectum"
+   ],
+   "lines": [
+    "Ulceration in 40 episodes (frames 33,499-123,712; 2022 positive frames; Saurin P2).",
+    "Luminal blood in 13 episodes (frames 30,111-51,641; 916 positive frames; Saurin P2).",
+    "Erosion in 115 episodes (frames 28,967-123,738; 1335 positive frames; Saurin P1)."
+   ]
+  }
+ ],
+ "impression": "Findings by bleeding potential - P2: blood (colon), blood (esophagus), blood (small intestine), blood (stomach), ulcer (colon), ulcer (small intestine); P1: erosion (colon), erosion (small intestine), erosion (stomach). Complete study: capsule reached the colon. Gastric transit 5,378 frames (4.1% of recording); small-bowel transit 23,201 frames (17.7%).",
+ "recommendation": "",
+ "study_labels": [
+  "blood",
+  "erosion",
+  "ulcer"
+ ],
+ "study_saurin_max": "P2"
+}

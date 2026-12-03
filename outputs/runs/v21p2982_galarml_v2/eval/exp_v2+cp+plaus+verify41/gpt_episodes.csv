@@ -1,0 +1,5 @@
+video,label,saurin,bleeding_sign,section,multi_section,start_row,end_row,start_frame,end_frame,span_rows,n_pos_frames,start_t,end_t,matches_gt
+21,ulcer,P2,False,stomach,False,51,51,280,280,1,1,0.00682,0.00682,False
+21,ulcer,P2,False,stomach,False,455,458,2300,2315,4,4,0.06085,0.06125,False
+21,hematin,P2,True,stomach,False,83,83,440,440,1,1,0.0111,0.0111,False
+21,hematin,P2,True,stomach,False,422,422,2135,2135,1,1,0.05644,0.05644,False

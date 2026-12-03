@@ -1,0 +1,12 @@
+2026-11-19 09:14:53,237 INFO    run: run dev_v21_200_p10: {'video': 21, 'model': 'gpt-4.1-mini', 'backend': 'online', 'vocab': 'galar', 'run_name': 'dev_v21_200_p10', 'until': None, 'blur': 'p10', 'max_rows': 200, 'analysis_backend': None}
+2026-11-19 09:15:21,762 INFO    run: stage extract done {'frames': 200}
+2026-11-19 09:15:21,783 INFO    run: stage preprocess done {'sampled': 200, 'blurry': 20, 'redundant': 98, 'kept': 82, 'blur_mode': 'p10', 'blur_threshold': 18.71009464263916}
+2026-11-19 09:15:25,245 INFO    vlm: segment: 15 calls, 0 failed, 8835+195 tokens, $0.0038
+2026-11-19 09:15:25,251 INFO    run: stage segment done {'anchors': 15, 'segments': 8}
+2026-11-19 09:15:46,492 INFO    vlm: analyse: 82 calls, 0 failed, 52942+3422 tokens, $0.0267
+2026-11-19 09:15:47,144 INFO    run: stage analyse done {'analysed': 82, 'failed': 0}
+2026-11-19 09:15:52,981 INFO    vlm: report: 4 calls, 0 failed, 1632+505 tokens, $0.0015
+2026-11-19 09:15:53,025 INFO    run: stage report done {'sections': 4, 'flagged_per_landmark': {'esophagus': 1, 'stomach': 40, 'ileum': 2, 'cecum': 18}, 'observations_used': {'esophagus': 1, 'stomach': 15, 'ileum': 2, 'cecum': 15}}
+2026-11-19 09:15:55,932 INFO    vlm: summary: 1 calls, 0 failed, 426+158 tokens, $0.0004
+2026-11-19 09:15:57,033 INFO    run: stage summary done {'impression_chars': 287}
+2026-11-19 09:15:57,042 INFO    run: finished in 63.8 s; cost so far $0.0324

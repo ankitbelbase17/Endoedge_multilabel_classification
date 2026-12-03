@@ -1,0 +1,38 @@
+{
+ "video": 17,
+ "sections": [
+  {
+   "section": "small intestine",
+   "repo_segments": [
+    "duodenum",
+    "jejunum",
+    "ileum"
+   ],
+   "lines": [
+    "Luminal blood in 2 episodes (frames 43,365-47,865; 11 positive frames; Saurin P2).",
+    "Lymphangiectasia in 133 episodes (frames 14,290-89,980; 2737 positive frames; Saurin P0)."
+   ]
+  },
+  {
+   "section": "colon",
+   "repo_segments": [
+    "cecum",
+    "ascending_colon",
+    "transverse_colon",
+    "descending_colon",
+    "sigmoid_colon",
+    "rectum"
+   ],
+   "lines": [
+    "Luminal blood in 4 episodes (frames 125,045-125,860; 139 positive frames; Saurin P2)."
+   ]
+  }
+ ],
+ "impression": "Findings by bleeding potential - P2: blood (colon), blood (small intestine); P0: lymphangioectasis (small intestine). Complete study: capsule reached the colon. Gastric transit 2,327 frames (8.4% of recording); small-bowel transit 20,880 frames (75.3%).",
+ "recommendation": "",
+ "study_labels": [
+  "blood",
+  "lymphangioectasis"
+ ],
+ "study_saurin_max": "P2"
+}

@@ -1,0 +1,84 @@
+{
+ "video": 76,
+ "system": "PillCam SB3",
+ "split": "test",
+ "n_frames": 15345,
+ "event_gap_rows": 3,
+ "sections_visited": [
+  "mouth",
+  "esophagus",
+  "stomach",
+  "small intestine",
+  "colon"
+ ],
+ "reached_colon": true,
+ "transit_rows": {
+  "gastric": 313,
+  "small_bowel": 12548
+ },
+ "landmarks_first_frame": {
+  "z-line": null,
+  "pylorus": 1655,
+  "ampulla of vater": null,
+  "ileocecal valve": null
+ },
+ "findings_by_section": {
+  "stomach": [
+   {
+    "label": "erosion",
+    "saurin": "P1",
+    "repo_finding_type": "erosion",
+    "n_events": 1,
+    "n_pos_frames": 11,
+    "frames": [
+     [
+      1365,
+      1415
+     ]
+    ]
+   }
+  ],
+  "small intestine": [
+   {
+    "label": "lymphangioectasis",
+    "saurin": "P0",
+    "repo_finding_type": "other",
+    "n_events": 3,
+    "n_pos_frames": 29,
+    "frames": [
+     [
+      11230,
+      11270
+     ],
+     [
+      19680,
+      19755
+     ],
+     [
+      20040,
+      20055
+     ]
+    ]
+   },
+   {
+    "label": "angiectasia",
+    "saurin": "P2",
+    "repo_finding_type": "other",
+    "n_events": 1,
+    "n_pos_frames": 8471,
+    "frames": [
+     [
+      34370,
+      76720
+     ]
+    ]
+   }
+  ]
+ },
+ "study_labels": [
+  "angiectasia",
+  "erosion",
+  "lymphangioectasis"
+ ],
+ "study_saurin_max": "P2"
+}

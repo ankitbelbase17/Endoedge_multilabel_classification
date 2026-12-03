@@ -1,0 +1,81 @@
+video,system,split,n_frames,n_sections_with_findings,n_section_findings,n_study_labels,n_events,events_P0,events_P1,events_P2,events_P2_lesion_only,events_any_pathology,frames_any_pathology
+1,PillCam SB3,trainval,27711,3,8,5,35,1,0,34,27,31,1566
+2,PillCam SB3,trainval,5216,4,7,5,22,8,0,14,6,21,65
+3,PillCam SB3,trainval,14607,0,0,0,0,0,0,0,0,0,0
+4,PillCam SB3,trainval,4539,1,4,4,25,0,2,23,22,24,160
+5,PillCam SB3,trainval,7625,1,3,3,12,0,9,3,1,12,73
+6,PillCam SB3,trainval,6078,3,11,6,39,3,14,22,2,21,609
+7,PillCam SB3,trainval,24522,2,5,4,53,2,0,51,3,47,9838
+8,PillCam SB3,trainval,6809,1,1,1,1,0,0,1,0,1,1532
+9,PillCam SB3,trainval,4339,1,2,2,7,1,0,6,6,7,52
+10,PillCam SB3,trainval,9745,2,4,3,45,0,0,45,0,35,4562
+11,PillCam SB3,trainval,24351,2,5,4,159,117,0,42,36,147,2613
+12,PillCam SB3,trainval,17744,3,5,4,9,2,2,5,2,9,50
+13,PillCam SB3,trainval,4056,3,9,7,31,11,12,8,8,26,256
+14,PillCam COLON2,trainval,5375,2,4,3,15,0,0,15,15,14,192
+15,PillCam COLON2,trainval,11510,2,9,5,72,0,29,43,34,21,2106
+16,PillCam SB3,trainval,17451,2,3,3,35,24,8,3,3,32,1359
+17,PillCam SB3,trainval,27747,2,3,2,139,133,0,6,0,137,2877
+18,PillCam SB3,trainval,12044,3,3,3,3,0,1,2,1,3,43
+19,PillCam SB3,trainval,29384,2,12,8,209,3,13,193,171,192,4096
+20,PillCam COLON2,trainval,13499,2,6,4,144,20,36,88,5,138,1092
+21,PillCam SB3,trainval,7478,2,5,4,31,7,5,19,16,22,311
+22,PillCam SB3,trainval,7529,1,3,3,5,1,0,4,1,5,30
+23,PillCam SB3,trainval,11785,5,12,4,41,0,13,28,5,37,181
+24,PillCam SB3,trainval,13418,1,1,1,33,0,0,33,33,33,214
+25,PillCam SB3,trainval,22477,4,10,7,115,0,51,64,13,101,2168
+26,PillCam SB3,trainval,11841,3,3,2,7,0,0,7,7,7,2528
+27,PillCam SB3,trainval,14796,1,3,3,13,0,0,13,5,9,911
+28,PillCam SB3,trainval,12016,3,6,5,23,12,5,6,6,19,2302
+29,PillCam SB3,trainval,16018,2,5,4,82,2,10,70,4,74,3921
+30,PillCam SB3,trainval,16953,2,11,9,75,1,7,67,3,22,14504
+31,PillCam SB2,trainval,24919,2,9,7,227,11,12,204,115,133,5199
+32,PillCam SB2,trainval,23421,2,2,1,3,3,0,0,0,3,8
+33,PillCam SB3,trainval,13297,2,4,4,20,11,6,3,0,18,162
+34,PillCam COLON2,trainval,10867,2,10,7,116,0,77,39,5,44,1006
+35,PillCam SB3,trainval,9643,2,5,3,38,0,0,38,4,34,1748
+36,PillCam COLON2,trainval,13326,3,12,6,208,3,96,109,53,110,463
+37,PillCam SB3,trainval,18125,3,10,5,323,0,234,89,84,128,2019
+38,PillCam SB3,trainval,6209,1,3,3,16,5,1,10,10,14,125
+39,Olympus,trainval,130776,3,10,6,626,6,275,345,6,331,12274
+40,Olympus,trainval,131204,4,9,3,269,0,141,128,72,241,8093
+41,Olympus,trainval,133764,3,8,4,83,11,17,55,10,83,5935
+42,Olympus,trainval,100086,3,5,3,441,0,5,436,0,436,72116
+43,Olympus,trainval,119946,2,3,2,227,0,223,4,0,224,2876
+44,Olympus,trainval,131259,3,6,3,170,0,44,126,4,160,3789
+45,Olympus,trainval,127906,2,4,2,587,0,41,546,0,540,23044
+46,Olympus,trainval,129289,3,5,3,116,0,2,114,54,116,4955
+47,Olympus,trainval,97139,3,8,4,455,0,354,101,44,449,17776
+48,Olympus,trainval,122061,3,4,2,463,0,1,462,0,462,50107
+49,Olympus,trainval,124677,2,4,3,599,17,5,577,0,599,30201
+50,Olympus,trainval,126779,2,5,4,13,5,2,6,2,12,39
+51,Olympus,trainval,131823,3,5,2,514,0,267,247,0,476,10318
+52,Olympus,trainval,131573,2,6,4,68,2,7,59,13,60,6957
+53,Olympus,trainval,131036,3,11,5,499,0,24,475,201,285,10561
+54,Olympus,trainval,125264,3,8,4,327,0,8,319,247,315,13940
+55,Olympus,trainval,121488,3,7,4,123,1,18,104,0,110,6298
+56,Olympus,trainval,130217,3,6,3,436,0,5,431,37,414,17260
+57,Olympus,trainval,115309,3,6,4,113,0,3,110,12,109,2255
+58,Olympus,trainval,130689,3,9,4,219,0,42,177,28,217,3907
+59,Olympus,trainval,130232,3,4,2,196,0,0,196,0,192,60968
+60,Olympus,trainval,127997,3,6,4,219,60,1,158,5,215,53745
+61,PillCam SB3,test,9601,1,2,2,16,12,0,4,4,13,66
+62,PillCam SB3,test,4604,2,9,6,80,0,17,63,38,40,2709
+63,PillCam SB3,test,8608,1,3,3,13,3,9,1,1,13,102
+64,PillCam SB3,test,9205,1,3,3,14,2,6,6,6,13,65
+65,PillCam SB3,test,14380,2,4,3,53,0,0,53,3,52,484
+66,PillCam SB3,test,14246,3,5,4,25,8,3,14,14,25,483
+67,PillCam SB3,test,10543,3,7,4,55,0,22,33,22,48,412
+68,PillCam SB3,test,8030,2,4,3,45,16,6,23,23,42,527
+69,PillCam SB3,test,9839,2,4,4,26,18,0,8,7,25,1206
+70,PillCam SB3,test,14604,2,3,2,144,113,0,31,31,137,749
+71,PillCam SB3,test,9073,3,6,3,39,0,16,23,13,29,1187
+72,PillCam SB3,test,13286,2,2,1,10,0,10,0,0,10,52
+73,PillCam SB3,test,5459,2,5,3,65,0,60,5,5,57,947
+74,PillCam SB3,test,20018,2,10,7,159,0,3,156,73,96,12411
+75,PillCam SB3,test,9303,1,2,2,4,0,0,4,0,3,7420
+76,PillCam SB3,test,15345,2,3,3,5,3,1,1,1,5,8511
+77,PillCam SB3,test,20848,1,3,3,11,8,2,1,1,11,32
+78,PillCam SB3,test,16210,2,7,6,45,4,23,18,13,36,461
+79,PillCam SB3,test,7674,2,6,6,36,1,1,34,28,34,414
+80,PillCam SB3,test,13679,3,5,4,29,1,0,28,27,29,200

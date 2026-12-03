@@ -1,0 +1,282 @@
+{
+ "video": 78,
+ "system": "PillCam SB3",
+ "split": "test",
+ "n_frames": 16210,
+ "event_gap_rows": 3,
+ "sections_visited": [
+  "esophagus",
+  "stomach",
+  "small intestine",
+  "colon"
+ ],
+ "reached_colon": true,
+ "transit_rows": {
+  "gastric": 378,
+  "small_bowel": 15819
+ },
+ "landmarks_first_frame": {
+  "z-line": null,
+  "pylorus": null,
+  "ampulla of vater": null,
+  "ileocecal valve": null
+ },
+ "findings_by_section": {
+  "stomach": [
+   {
+    "label": "erythema",
+    "saurin": "P1",
+    "repo_finding_type": "erythema",
+    "n_events": 8,
+    "n_pos_frames": 192,
+    "frames": [
+     [
+      5,
+      35
+     ],
+     [
+      80,
+      810
+     ],
+     [
+      855,
+      865
+     ],
+     [
+      1385,
+      1390
+     ],
+     [
+      1415,
+      1455
+     ],
+     [
+      1480,
+      1480
+     ],
+     [
+      1600,
+      1620
+     ],
+     [
+      1655,
+      1785
+     ]
+    ]
+   },
+   {
+    "label": "blood",
+    "saurin": "P2",
+    "repo_finding_type": "bleeding",
+    "n_events": 5,
+    "n_pos_frames": 45,
+    "frames": [
+     [
+      1145,
+      1155
+     ],
+     [
+      1250,
+      1380
+     ],
+     [
+      1485,
+      1500
+     ],
+     [
+      1540,
+      1595
+     ],
+     [
+      1625,
+      1640
+     ]
+    ]
+   }
+  ],
+  "small intestine": [
+   {
+    "label": "angiectasia",
+    "saurin": "P2",
+    "repo_finding_type": "other",
+    "n_events": 5,
+    "n_pos_frames": 45,
+    "frames": [
+     [
+      4780,
+      4790
+     ],
+     [
+      5670,
+      5675
+     ],
+     [
+      6735,
+      6885
+     ],
+     [
+      7275,
+      7280
+     ],
+     [
+      11560,
+      11590
+     ]
+    ]
+   },
+   {
+    "label": "lymphangioectasis",
+    "saurin": "P0",
+    "repo_finding_type": "other",
+    "n_events": 4,
+    "n_pos_frames": 15,
+    "frames": [
+     [
+      40945,
+      41005
+     ],
+     [
+      41225,
+      41225
+     ],
+     [
+      41600,
+      41600
+     ],
+     [
+      41760,
+      41760
+     ]
+    ]
+   },
+   {
+    "label": "erythema",
+    "saurin": "P1",
+    "repo_finding_type": "erythema",
+    "n_events": 15,
+    "n_pos_frames": 82,
+    "frames": [
+     [
+      74850,
+      74870
+     ],
+     [
+      74945,
+      74985
+     ],
+     [
+      75105,
+      75110
+     ],
+     [
+      75190,
+      75190
+     ],
+     [
+      75215,
+      75225
+     ],
+     [
+      75255,
+      75255
+     ],
+     [
+      75725,
+      75745
+     ],
+     [
+      76125,
+      76145
+     ],
+     [
+      77340,
+      77390
+     ],
+     [
+      77485,
+      77530
+     ],
+     [
+      77590,
+      77590
+     ],
+     [
+      77720,
+      77795
+     ],
+     [
+      78395,
+      78395
+     ],
+     [
+      78940,
+      78995
+     ],
+     [
+      80380,
+      80395
+     ]
+    ]
+   },
+   {
+    "label": "cancer",
+    "saurin": "P2",
+    "repo_finding_type": "mass",
+    "n_events": 6,
+    "n_pos_frames": 49,
+    "frames": [
+     [
+      79610,
+      79625
+     ],
+     [
+      79800,
+      79825
+     ],
+     [
+      80070,
+      80150
+     ],
+     [
+      80180,
+      80190
+     ],
+     [
+      80355,
+      80375
+     ],
+     [
+      80555,
+      80620
+     ]
+    ]
+   },
+   {
+    "label": "polyp",
+    "saurin": "P2",
+    "repo_finding_type": "polyp",
+    "n_events": 2,
+    "n_pos_frames": 58,
+    "frames": [
+     [
+      79800,
+      79820
+     ],
+     [
+      80070,
+      80330
+     ]
+    ]
+   }
+  ]
+ },
+ "study_labels": [
+  "angiectasia",
+  "blood",
+  "cancer",
+  "erythema",
+  "lymphangioectasis",
+  "polyp"
+ ],
+ "study_saurin_max": "P2"
+}

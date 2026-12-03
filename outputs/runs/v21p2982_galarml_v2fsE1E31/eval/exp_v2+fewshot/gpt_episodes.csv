@@ -1,0 +1,80 @@
+video,label,saurin,bleeding_sign,section,multi_section,start_row,end_row,start_frame,end_frame,span_rows,n_pos_frames,start_t,end_t,matches_gt
+21,ulcer,P2,False,small intestine,False,4,5,45,50,2,2,0.00053,0.00067,False
+21,ulcer,P2,False,stomach,False,455,458,2300,2315,4,4,0.06085,0.06125,False
+21,ulcer,P2,False,small intestine,False,855,857,4300,4310,3,3,0.11435,0.11462,False
+21,ulcer,P2,False,stomach,False,868,868,4365,4365,1,1,0.11609,0.11609,False
+21,ulcer,P2,False,small intestine,False,2196,2196,11005,11005,1,1,0.2937,0.2937,False
+21,polyp,P2,False,small intestine,False,67,67,360,360,1,1,0.00896,0.00896,False
+21,polyp,P2,False,stomach,False,176,185,905,950,10,10,0.02354,0.02474,False
+21,polyp,P2,False,small intestine,False,1346,1346,6755,6755,1,1,0.18002,0.18002,False
+21,polyp,P2,False,small intestine,False,1929,1929,9670,9670,1,1,0.25799,0.25799,False
+21,polyp,P2,False,small intestine,False,1969,1970,9870,9875,2,2,0.26334,0.26347,False
+21,polyp,P2,False,stomach,False,2784,2784,13945,13945,1,1,0.37234,0.37234,False
+21,erythema,P1,False,stomach,False,455,457,2300,2310,3,3,0.06085,0.06112,False
+21,erythema,P1,False,small intestine,False,1060,1060,5325,5325,1,1,0.14177,0.14177,False
+21,erythema,P1,False,small intestine,False,1569,1569,7870,7870,1,1,0.20984,0.20984,False
+21,erythema,P1,False,small intestine,False,1575,1575,7900,7900,1,1,0.21065,0.21065,False
+21,erythema,P1,False,small intestine,False,1600,1601,8025,8030,2,2,0.21399,0.21412,False
+21,erythema,P1,False,small intestine,False,1632,1633,8185,8190,2,2,0.21827,0.2184,False
+21,erythema,P1,False,small intestine,False,1815,1815,9100,9100,1,1,0.24274,0.24274,False
+21,erythema,P1,False,stomach,False,1860,1861,9325,9330,2,2,0.24876,0.2489,False
+21,erythema,P1,False,small intestine,False,1887,1889,9460,9470,3,2,0.25237,0.25264,False
+21,erythema,P1,False,small intestine,False,1906,1906,9555,9555,1,1,0.25492,0.25492,False
+21,erythema,P1,False,small intestine,False,1923,1923,9640,9640,1,1,0.25719,0.25719,False
+21,erythema,P1,False,small intestine,False,1938,1940,9715,9725,3,3,0.25919,0.25946,False
+21,erythema,P1,False,small intestine,False,1965,1967,9850,9860,3,2,0.26281,0.26307,False
+21,erythema,P1,False,small intestine,False,2022,2022,10135,10135,1,1,0.27043,0.27043,False
+21,erythema,P1,False,small intestine,True,2057,2061,10310,10330,5,4,0.27511,0.27565,False
+21,erythema,P1,False,small intestine,False,2069,2069,10370,10370,1,1,0.27672,0.27672,False
+21,erythema,P1,False,small intestine,False,2088,2088,10465,10465,1,1,0.27926,0.27926,False
+21,erythema,P1,False,small intestine,False,2115,2116,10600,10605,2,2,0.28287,0.283,False
+21,erythema,P1,False,small intestine,False,2129,2130,10670,10675,2,2,0.28474,0.28487,False
+21,erythema,P1,False,small intestine,False,2163,2164,10840,10845,2,2,0.28929,0.28942,False
+21,erythema,P1,False,small intestine,False,2173,2176,10890,10905,4,4,0.29062,0.29103,False
+21,erythema,P1,False,small intestine,False,2209,2210,11070,11075,2,2,0.29544,0.29557,False
+21,erythema,P1,False,small intestine,False,2215,2216,11100,11105,2,2,0.29624,0.29638,False
+21,erythema,P1,False,small intestine,False,2245,2245,11250,11250,1,1,0.30025,0.30025,False
+21,erythema,P1,False,small intestine,False,2252,2252,11285,11285,1,1,0.30119,0.30119,False
+21,erythema,P1,False,small intestine,False,2267,2269,11360,11370,3,3,0.3032,0.30346,False
+21,erythema,P1,False,stomach,False,2275,2279,11400,11420,5,5,0.30427,0.3048,False
+21,erythema,P1,False,small intestine,False,2296,2296,11505,11505,1,1,0.30708,0.30708,False
+21,erythema,P1,False,small intestine,False,2301,2304,11530,11545,4,2,0.30774,0.30814,False
+21,erythema,P1,False,small intestine,False,2321,2321,11630,11630,1,1,0.31042,0.31042,False
+21,erythema,P1,False,small intestine,False,2474,2474,12395,12395,1,1,0.33088,0.33088,False
+21,erythema,P1,False,stomach,False,2486,2486,12455,12455,1,1,0.33249,0.33249,False
+21,erythema,P1,False,small intestine,False,2557,2557,12810,12810,1,1,0.34198,0.34198,False
+21,erythema,P1,False,small intestine,False,2606,2606,13055,13055,1,1,0.34854,0.34854,False
+21,erythema,P1,False,small intestine,False,2703,2703,13540,13540,1,1,0.36151,0.36151,False
+21,erythema,P1,False,small intestine,False,2781,2781,13930,13930,1,1,0.37194,0.37194,False
+21,erythema,P1,False,small intestine,False,2838,2838,14215,14215,1,1,0.37956,0.37956,False
+21,erythema,P1,False,small intestine,False,2850,2851,14275,14280,2,2,0.38117,0.3813,False
+21,erythema,P1,False,small intestine,False,2961,2962,14830,14835,2,2,0.39601,0.39615,False
+21,erosion,P1,False,stomach,False,725,725,3650,3650,1,1,0.09696,0.09696,False
+21,erosion,P1,False,small intestine,False,1755,1755,8800,8800,1,1,0.23472,0.23472,False
+21,erosion,P1,False,small intestine,False,2531,2532,12680,12685,2,2,0.3385,0.33864,False
+21,erosion,P1,False,small intestine,False,2878,2880,14415,14425,3,3,0.38491,0.38518,False
+21,angiectasia,P2,False,small intestine,False,1087,1088,5460,5465,2,2,0.14538,0.14551,False
+21,angiectasia,P2,False,small intestine,False,1907,1907,9560,9560,1,1,0.25505,0.25505,False
+21,angiectasia,P2,False,small intestine,False,2018,2018,10115,10115,1,1,0.26989,0.26989,False
+21,angiectasia,P2,False,small intestine,False,2668,2668,13365,13365,1,1,0.35683,0.35683,False
+21,angiectasia,P2,False,small intestine,False,2730,2730,13675,13675,1,1,0.36512,0.36512,False
+21,foreign body,P0,False,small intestine,False,3,3,40,40,1,1,0.0004,0.0004,False
+21,foreign body,P0,False,stomach,False,390,392,1975,1985,3,3,0.05216,0.05243,False
+21,foreign body,P0,False,small intestine,False,1027,1029,5160,5170,3,3,0.13735,0.13762,False
+21,foreign body,P0,False,small intestine,False,1356,1356,6805,6805,1,1,0.18136,0.18136,False
+21,varices,P2,False,small intestine,False,2705,2705,13550,13550,1,1,0.36178,0.36178,False
+21,hematin,P2,True,stomach,False,422,422,2135,2135,1,1,0.05644,0.05644,False
+21,hematin,P2,True,stomach,False,460,460,2325,2325,1,1,0.06152,0.06152,False
+21,hematin,P2,True,small intestine,False,2950,2950,14775,14775,1,1,0.39454,0.39454,False
+21,celiac,P0,False,small intestine,False,540,540,2725,2725,1,1,0.07222,0.07222,False
+21,celiac,P0,False,small intestine,False,1908,1908,9565,9565,1,1,0.25518,0.25518,False
+21,celiac,P0,False,small intestine,False,1958,1958,9815,9815,1,1,0.26187,0.26187,False
+21,celiac,P0,False,small intestine,False,1982,1988,9935,9965,7,4,0.26508,0.26588,False
+21,celiac,P0,False,small intestine,False,2009,2009,10070,10070,1,1,0.26869,0.26869,False
+21,celiac,P0,False,small intestine,False,2082,2082,10435,10435,1,1,0.27845,0.27845,False
+21,celiac,P0,False,small intestine,False,2534,2534,12695,12695,1,1,0.33891,0.33891,False
+21,cancer,P2,False,stomach,False,29,30,170,175,2,2,0.00388,0.00401,False
+21,cancer,P2,False,stomach,False,52,52,285,285,1,1,0.00695,0.00695,False
+21,cancer,P2,False,stomach,False,275,285,1400,1450,11,10,0.03678,0.03812,False
+21,lymphangioectasis,P0,False,small intestine,False,1734,1734,8695,8695,1,1,0.23191,0.23191,False
+21,lymphangioectasis,P0,False,small intestine,False,1826,1826,9155,9155,1,1,0.24422,0.24422,False

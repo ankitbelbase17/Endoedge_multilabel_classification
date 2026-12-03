@@ -1,0 +1,11 @@
+label,tier,gt_events,gt_pos_frames,gt_pos_frames_kept,gt_sections,gpt_frames_kept,gpt_episodes,gpt_sections,frame_tp,frame_fp,frame_fn,frame_precision,frame_recall,gt_events_seen,gt_events_detected,event_recall,gpt_episodes_matching_gt,gpt_false_episodes,episode_precision
+ulcer,P2,0,0,0,,3,3,stomach,0,3,0,0.0,,0,0,,0,3,0.0
+erythema,P1,0,0,0,,40,23,"mouth, stomach",0,40,0,0.0,,0,0,,0,23,0.0
+erosion,P1,0,0,0,,10,9,"mouth, stomach",0,10,0,0.0,,0,0,,0,9,0.0
+angiectasia,P2,6,52,27,"small intestine, stomach",1,1,stomach,0,1,27,0.0,0.0,6,0,0.0,0,1,0.0
+foreign body,P0,0,0,0,,4,3,"mouth, stomach",0,4,0,0.0,,0,0,,0,3,0.0
+esophagitis,P1,0,0,0,,1,1,stomach,0,1,0,0.0,,0,0,,0,1,0.0
+hematin,P2,0,0,0,,3,3,stomach,0,3,0,0.0,,0,0,,0,3,0.0
+lymphangioectasis,P0,0,0,0,,1,1,stomach,0,1,0,0.0,,0,0,,0,1,0.0
+bleeding sign,P2,0,0,0,,3,3,stomach,0,3,0,0.0,,0,0,,0,3,0.0
+_any,-,6,52,27,"small intestine, stomach",59,32,"mouth, stomach",6,53,21,0.1016949152542373,0.2222222222222222,6,2,0.3333333333333333,4,28,0.125

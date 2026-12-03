@@ -1,0 +1,10 @@
+landmark,section,text,categories,negated,cited_frames
+esophagus,esophagus,A foreign body resembling a thin wire or filament is present within the esophageal lumen.,['foreign body'],[],[70]
+esophagus,esophagus,"The esophageal mucosa shows multiple white plaques and irregular white exudate adherent to its surface, consistent with esophagitis.",['esophagitis'],[],"[100, 110, 3650, 3685, 3820, 3920]"
+esophagus,esophagus,"There is erythema, mucosal irregularity, and a round ulcer with white exudate, indicating inflammation and ulceration of the esophageal mucosa.","['erythema', 'inflammation', 'ulcer']",[],"[835, 3665, 3815, 3855]"
+stomach,stomach,"The gastric mucosa shows multiple ulcers with white exudate bases and necrotic areas, accompanied by surrounding erythema.","['erythema', 'ulcer']",[],"[1865, 1895, 2460]"
+stomach,stomach,"There is visible mucosal erosion and irregularity with loss of surface integrity, as well as peeling or sloughing of the mucosal layer.",['erosion'],[],"[35, 45]"
+stomach,stomach,"Foreign material including a dark elongated object and white irregular substances are lodged between mucosal folds, along with adherent debris and foamy bubbly substances partially obscuring the view.",[],[],"[40, 2235, 2570, 4475]"
+duodenum,small intestine,The duodenal mucosa shows multiple areas of patchy erythema with some regions exhibiting irregular surface texture and vascular patterns.,['erythema'],[],"[1590, 4165, 6380]"
+duodenum,small intestine,There is mild erythema present without evidence of ulceration or erosion.,['erythema'],"['erosion', 'ulcer']",[6265]
+duodenum,small intestine,"Foreign bodies are noted embedded in the duodenal mucosa, including a white curved object and a metallic item with a circular pattern, along with visible suture material.",['foreign body'],[],"[1620, 4145, 9320]"

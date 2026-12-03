@@ -1,0 +1,44 @@
+{
+ "video": 8,
+ "system": "PillCam SB3",
+ "split": "trainval",
+ "n_frames": 6809,
+ "event_gap_rows": 3,
+ "sections_visited": [
+  "stomach",
+  "small intestine",
+  "colon"
+ ],
+ "reached_colon": true,
+ "transit_rows": {
+  "gastric": 1857,
+  "small_bowel": 3419
+ },
+ "landmarks_first_frame": {
+  "z-line": null,
+  "pylorus": 9340,
+  "ampulla of vater": null,
+  "ileocecal valve": null
+ },
+ "findings_by_section": {
+  "colon": [
+   {
+    "label": "hematin",
+    "saurin": "P2",
+    "repo_finding_type": "bleeding",
+    "n_events": 1,
+    "n_pos_frames": 1532,
+    "frames": [
+     [
+      26450,
+      34105
+     ]
+    ]
+   }
+  ]
+ },
+ "study_labels": [
+  "hematin"
+ ],
+ "study_saurin_max": "P2"
+}

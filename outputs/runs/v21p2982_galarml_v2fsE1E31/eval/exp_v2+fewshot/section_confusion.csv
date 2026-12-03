@@ -1,0 +1,6 @@
+gt,mouth,esophagus,stomach,small intestine,colon
+mouth,0,1,1,4,0
+esophagus,0,2,0,1,0
+stomach,0,1,137,90,17
+small intestine,0,0,40,1299,1
+colon,0,0,0,0,0

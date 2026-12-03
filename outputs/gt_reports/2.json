@@ -1,0 +1,61 @@
+{
+ "video": 2,
+ "sections": [
+  {
+   "section": "mouth",
+   "repo_segments": [
+    "oropharynx"
+   ],
+   "lines": [
+    "Ulceration in 1 episode (frames 2,260-2,270; 3 positive frames; Saurin P2)."
+   ]
+  },
+  {
+   "section": "stomach",
+   "repo_segments": [
+    "stomach"
+   ],
+   "lines": [
+    "Luminal blood in 1 episode (frames 2,835-2,855; 5 positive frames; Saurin P2)."
+   ]
+  },
+  {
+   "section": "small intestine",
+   "repo_segments": [
+    "duodenum",
+    "jejunum",
+    "ileum"
+   ],
+   "lines": [
+    "Angiectasia in 5 episodes (frames 15,950-16,275; 16 positive frames; Saurin P2).",
+    "Luminal blood in 4 episodes (frames 5,595-16,670; 9 positive frames; Saurin P2).",
+    "Active bleeding in 1 episode (frame 5,600; 1 positive frames; Saurin P2).",
+    "Lymphangiectasia in 8 episodes (frames 8,500-19,665; 25 positive frames; Saurin P0)."
+   ]
+  },
+  {
+   "section": "colon",
+   "repo_segments": [
+    "cecum",
+    "ascending_colon",
+    "transverse_colon",
+    "descending_colon",
+    "sigmoid_colon",
+    "rectum"
+   ],
+   "lines": [
+    "Luminal blood in 2 episodes (frames 24,650-25,345; 7 positive frames; Saurin P2)."
+   ]
+  }
+ ],
+ "impression": "Findings by bleeding potential - P2: active bleeding (small intestine), angiectasia (small intestine), blood (colon), blood (small intestine), blood (stomach), ulcer (mouth); P0: lymphangioectasis (small intestine). Complete study: capsule reached the colon. Gastric transit 246 frames (4.7% of recording); small-bowel transit 3,238 frames (62.1%).",
+ "recommendation": "",
+ "study_labels": [
+  "active bleeding",
+  "angiectasia",
+  "blood",
+  "lymphangioectasis",
+  "ulcer"
+ ],
+ "study_saurin_max": "P2"
+}

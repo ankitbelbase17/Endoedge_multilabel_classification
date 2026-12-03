@@ -1,0 +1,62 @@
+[
+ {
+  "video": 1,
+  "row": 614,
+  "jpeg": "C:/Users/acer/galar_data/jpeg/1/003170.jpg",
+  "answer": {
+   "view": "clear",
+   "visible_evidence": "folds with several tiny, sharply demarcated bright red punctate spots on the mucosa, a few small bubbles",
+   "section": "stomach",
+   "findings": [
+    {
+     "finding": "angiectasia",
+     "confidence": 0.9
+    }
+   ]
+  }
+ },
+ {
+  "video": 1,
+  "row": 450,
+  "jpeg": "C:/Users/acer/galar_data/jpeg/1/002350.jpg",
+  "answer": {
+   "view": "partly_obscured",
+   "visible_evidence": "mucosal folds with dark brown debris and a dark round lumen; no mucosal lesion",
+   "section": "stomach",
+   "findings": []
+  }
+ },
+ {
+  "video": 1,
+  "row": 851,
+  "jpeg": "C:/Users/acer/galar_data/jpeg/1/004355.jpg",
+  "answer": {
+   "view": "clear",
+   "visible_evidence": "velvety villous mucosa stained orange by bile; no lesion",
+   "section": "small_intestine",
+   "findings": []
+  }
+ },
+ {
+  "video": 1,
+  "row": 999,
+  "jpeg": "C:/Users/acer/galar_data/jpeg/1/005095.jpg",
+  "answer": {
+   "view": "partly_obscured",
+   "visible_evidence": "clusters of yellow bubbles over villous mucosa; no lesion",
+   "section": "small_intestine",
+   "findings": []
+  }
+ },
+ {
+  "video": 1,
+  "row": 1100,
+  "jpeg": "C:/Users/acer/galar_data/jpeg/1/005600.jpg",
+  "answer": {
+   "view": "partly_obscured",
+   "visible_evidence": "bile-stained fluid with bubbles over villous mucosa; no lesion",
+   "section": "small_intestine",
+   "findings": []
+  }
+ }
+]

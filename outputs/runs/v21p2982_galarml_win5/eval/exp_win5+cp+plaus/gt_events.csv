@@ -1,0 +1,8 @@
+video,label,saurin,bleeding_sign,section,multi_section,start_row,end_row,start_frame,end_frame,span_rows,n_pos_frames,start_t,end_t,seen_by_model,detected_same_label,gpt_labels_on_event
+21,blood,P2,True,small intestine,False,806,810,4055,4075,5,5,0.1078,0.10833,True,False,
+21,blood,P2,True,small intestine,False,1589,1594,7970,7995,6,6,0.21252,0.21319,True,False,
+21,blood,P2,True,small intestine,False,1783,1784,8940,8945,2,2,0.23846,0.2386,True,False,
+21,erosion,P1,False,stomach,False,60,61,325,330,2,2,0.00802,0.00816,True,False,
+21,erosion,P1,False,stomach,False,67,67,360,360,1,1,0.00896,0.00896,True,False,
+21,erosion,P1,False,stomach,False,166,168,855,865,3,3,0.0222,0.02247,True,False,
+21,lymphangioectasis,P0,False,small intestine,False,1783,1784,8940,8945,2,2,0.23846,0.2386,True,False,

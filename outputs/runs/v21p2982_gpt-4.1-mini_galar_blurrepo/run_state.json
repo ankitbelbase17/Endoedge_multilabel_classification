@@ -1,0 +1,64 @@
+{
+ "done": [
+  "extract",
+  "preprocess",
+  "segment",
+  "analyse",
+  "report",
+  "summary"
+ ],
+ "stage_info": {
+  "extract": {
+   "frames": 2982
+  },
+  "preprocess": {
+   "sampled": 2982,
+   "blurry": 1792,
+   "redundant": 472,
+   "kept": 718,
+   "blur_mode": "repo",
+   "blur_threshold": 60.0
+  },
+  "segment": {
+   "anchors": 121,
+   "segments": 16
+  },
+  "analyse": {
+   "analysed": 718,
+   "failed": 0
+  },
+  "report": {
+   "sections": 3,
+   "flagged_per_landmark": {
+    "esophagus": 12,
+    "stomach": 158,
+    "duodenum": 13
+   },
+   "observations_used": {
+    "esophagus": 12,
+    "stomach": 15,
+    "duodenum": 13
+   }
+  },
+  "summary": {
+   "impression_chars": 251
+  }
+ },
+ "config": {
+  "video": 21,
+  "model": "gpt-4.1-mini",
+  "backend": "batch",
+  "vocab": "galar",
+  "max_rows": 2982,
+  "blur": "repo",
+  "deviations": [
+   "Input is Galar's stored-frame PNG sequence, not a video: every stored frame is used (Galar frames are already de-duplicated captures; there is no fps to resample at). Frames are re-encoded to JPEG q85 with PIL (repo: ffmpeg mjpeg at -q:v from quality 85); 512 px frames need no resize.",
+   "No MongoDB/S3/Celery: state is kept in run-dir files; calls go through the same request shape.",
+   "Frame-analysis finding_type enum = Galar vocabulary (user-approved Approach 1); all prompt text verbatim.",
+   "VLM = gpt-4.1-mini: the repo default gpt-4.1-nano is deprecated by OpenAI (404).",
+   "Blur gate: variant 'repo' keeps BLUR_THRESHOLD=60; variant 'p10' (user-approved) drops the blurriest 10% of each video (label-free percentile), because 60 discards most capsule frames.",
+   "Clinical indication is not in Galar; the summary prompt receives a fixed neutral indication.",
+   "Segmentation and frame analysis may be sent through the OpenAI Batch API (identical request bodies)."
+  ]
+ }
+}

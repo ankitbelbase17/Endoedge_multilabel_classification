@@ -1,0 +1,10 @@
+landmark,section,text,categories,negated,cited_frames
+esophagus,esophagus,A foreign body with reflective surfaces is lodged in the esophageal mucosa.,['foreign body'],[],[100]
+stomach,stomach,The gastric mucosa exhibits multiple ulcers with white exudate and several mucosal erosions.,"['erosion', 'ulcer']",[],"[150, 155]"
+stomach,stomach,There is patchy and diffuse erythema indicating localized and mild inflammation of the gastric lining.,"['erythema', 'inflammation']",[],"[120, 235]"
+stomach,stomach,Clusters of white foreign material are adherent to the gastric mucosa.,[],[],[110]
+ileum,small intestine,"The ileal mucosa shows areas of patchy erythema, indicating mild mucosal redness.",['erythema'],[],[860]
+ileum,small intestine,"Additionally, there is a prominent, raised, dark-colored mass lesion present on the ileal mucosa.",['mass'],[],[890]
+cecum,colon,"A smooth, rounded sessile polyp is present in the cecal mucosa.",['polyp'],[],[25]
+cecum,colon,"Multiple areas of white, irregular foreign material and deposits are adherent to the cecal mucosa, some with surrounding erythema suggesting inflammation.","['erythema', 'inflammation']",[],"[315, 330, 340]"
+cecum,colon,"A dark elongated foreign body is lodged between mucosal folds, and there is also fecal material and debris adherent to the mucosa, along with a visible area of dark blood.","['bleeding sign', 'foreign body']",[],"[40, 375, 385]"

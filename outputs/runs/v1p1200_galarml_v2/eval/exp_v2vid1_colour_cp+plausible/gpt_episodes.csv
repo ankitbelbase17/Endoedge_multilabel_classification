@@ -1,0 +1,17 @@
+video,label,saurin,bleeding_sign,section,multi_section,start_row,end_row,start_frame,end_frame,span_rows,n_pos_frames,start_t,end_t,matches_gt
+1,ulcer,P2,False,stomach,False,103,103,615,615,1,1,0.00372,0.00372,False
+1,erythema,P1,False,stomach,False,63,64,415,420,2,2,0.00227,0.00231,False
+1,erythema,P1,False,stomach,False,132,132,760,760,1,1,0.00476,0.00476,False
+1,erythema,P1,False,small intestine,False,934,934,4770,4770,1,1,0.03371,0.03371,False
+1,erosion,P1,False,stomach,False,151,152,855,860,2,2,0.00545,0.00549,False
+1,erosion,P1,False,stomach,False,205,205,1125,1125,1,1,0.0074,0.0074,False
+1,erosion,P1,False,stomach,False,624,624,3220,3220,1,1,0.02252,0.02252,False
+1,foreign body,P0,False,stomach,False,8,12,140,160,5,4,0.00029,0.00043,False
+1,foreign body,P0,False,stomach,False,19,19,195,195,1,1,0.00069,0.00069,False
+1,foreign body,P0,False,stomach,False,61,62,405,410,2,2,0.0022,0.00224,False
+1,foreign body,P0,False,stomach,False,68,74,440,470,7,7,0.00245,0.00267,False
+1,foreign body,P0,False,stomach,False,79,81,495,505,3,3,0.00285,0.00292,False
+1,foreign body,P0,False,stomach,False,146,147,830,835,2,2,0.00527,0.0053,False
+1,hematin,P2,True,stomach,False,153,158,865,890,6,5,0.00552,0.0057,False
+1,hematin,P2,True,stomach,False,260,267,1400,1435,8,6,0.00938,0.00964,False
+1,lymphangioectasis,P0,False,small intestine,False,973,974,4965,4970,2,2,0.03511,0.03515,False

@@ -1,0 +1,48 @@
+{
+ "video": 30,
+ "sections": [
+  {
+   "section": "stomach",
+   "repo_segments": [
+    "stomach"
+   ],
+   "lines": [
+    "Erosion in 2 episodes (frames 730-875; 13 positive frames; Saurin P1).",
+    "Erythema in 1 episode (frames 2,365-2,375; 3 positive frames; Saurin P1)."
+   ]
+  },
+  {
+   "section": "small intestine",
+   "repo_segments": [
+    "duodenum",
+    "jejunum",
+    "ileum"
+   ],
+   "lines": [
+    "Luminal blood in 37 episodes (frames 13,560-49,090; 4121 positive frames; Saurin P2).",
+    "Active bleeding in 26 episodes (frames 14,000-49,090; 1234 positive frames; Saurin P2).",
+    "Angiectasia in 1 episode (frames 23,040-23,045; 2 positive frames; Saurin P2).",
+    "Mass lesion suspicious for neoplasia in 1 episode (frames 30,410-30,420; 3 positive frames; Saurin P2).",
+    "Polypoid lesion in 1 episode (frame 47,725; 1 positive frames; Saurin P2).",
+    "Hematin (digested blood) in 1 episode (frames 50,705-84,760; 6812 positive frames; Saurin P2).",
+    "Erosion in 3 episodes (frames 24,355-25,195; 7 positive frames; Saurin P1).",
+    "Erythema in 1 episode (frames 4,480-4,490; 3 positive frames; Saurin P1).",
+    "Lymphangiectasia in 1 episode (frames 0-30,405; 6082 positive frames; Saurin P0)."
+   ]
+  }
+ ],
+ "impression": "Findings by bleeding potential - P2: active bleeding (small intestine), angiectasia (small intestine), blood (small intestine), cancer (small intestine), hematin (small intestine), polyp (small intestine); P1: erosion (small intestine), erosion (stomach), erythema (small intestine), erythema (stomach); P0: lymphangioectasis (small intestine). Incomplete study: capsule did not reach the colon. Gastric transit 889 frames (5.2% of recording).",
+ "recommendation": "",
+ "study_labels": [
+  "active bleeding",
+  "angiectasia",
+  "blood",
+  "cancer",
+  "erosion",
+  "erythema",
+  "hematin",
+  "lymphangioectasis",
+  "polyp"
+ ],
+ "study_saurin_max": "P2"
+}

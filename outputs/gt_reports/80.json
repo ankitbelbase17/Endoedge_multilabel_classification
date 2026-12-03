@@ -1,0 +1,50 @@
+{
+ "video": 80,
+ "sections": [
+  {
+   "section": "stomach",
+   "repo_segments": [
+    "stomach"
+   ],
+   "lines": [
+    "Polypoid lesion in 9 episodes (frames 400-1,770; 67 positive frames; Saurin P2)."
+   ]
+  },
+  {
+   "section": "small intestine",
+   "repo_segments": [
+    "duodenum",
+    "jejunum",
+    "ileum"
+   ],
+   "lines": [
+    "Angiectasia in 16 episodes (frames 4,150-56,155; 98 positive frames; Saurin P2).",
+    "Hematin (digested blood) in 1 episode (frames 46,200-46,230; 7 positive frames; Saurin P2).",
+    "Lymphangiectasia in 1 episode (frames 18,275-18,295; 5 positive frames; Saurin P0)."
+   ]
+  },
+  {
+   "section": "colon",
+   "repo_segments": [
+    "cecum",
+    "ascending_colon",
+    "transverse_colon",
+    "descending_colon",
+    "sigmoid_colon",
+    "rectum"
+   ],
+   "lines": [
+    "Angiectasia in 2 episodes (frames 61,545-61,685; 23 positive frames; Saurin P2)."
+   ]
+  }
+ ],
+ "impression": "Findings by bleeding potential - P2: angiectasia (colon), angiectasia (small intestine), hematin (small intestine), polyp (stomach); P0: lymphangioectasis (small intestine). Complete study: capsule reached the colon. Gastric transit 783 frames (5.7% of recording); small-bowel transit 11,379 frames (83.2%).",
+ "recommendation": "",
+ "study_labels": [
+  "angiectasia",
+  "hematin",
+  "lymphangioectasis",
+  "polyp"
+ ],
+ "study_saurin_max": "P2"
+}

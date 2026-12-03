@@ -1,0 +1,66 @@
+{
+ "video": 25,
+ "sections": [
+  {
+   "section": "mouth",
+   "repo_segments": [
+    "oropharynx"
+   ],
+   "lines": [
+    "Luminal blood in 1 episode (frames 125-155; 4 positive frames; Saurin P2)."
+   ]
+  },
+  {
+   "section": "stomach",
+   "repo_segments": [
+    "stomach"
+   ],
+   "lines": [
+    "Luminal blood in 2 episodes (frames 280-490; 14 positive frames; Saurin P2)."
+   ]
+  },
+  {
+   "section": "small intestine",
+   "repo_segments": [
+    "duodenum",
+    "jejunum",
+    "ileum"
+   ],
+   "lines": [
+    "Luminal blood in 42 episodes (frames 6,865-109,785; 251 positive frames; Saurin P2).",
+    "Angiectasia in 12 episodes (frames 14,930-96,120; 70 positive frames; Saurin P2).",
+    "Hematin (digested blood) in 4 episodes (frames 15,035-25,640; 34 positive frames; Saurin P2).",
+    "Ulceration in 1 episode (frames 65,045-65,065; 5 positive frames; Saurin P2).",
+    "Active bleeding in 1 episode (frames 69,595-69,615; 5 positive frames; Saurin P2).",
+    "Erosion in 47 episodes (frames 1,130-109,625; 1312 positive frames; Saurin P1).",
+    "Erythema in 4 episodes (frames 12,290-64,600; 17 positive frames; Saurin P1)."
+   ]
+  },
+  {
+   "section": "colon",
+   "repo_segments": [
+    "cecum",
+    "ascending_colon",
+    "transverse_colon",
+    "descending_colon",
+    "sigmoid_colon",
+    "rectum"
+   ],
+   "lines": [
+    "Luminal blood in 1 episode (frames 109,820-112,445; 526 positive frames; Saurin P2)."
+   ]
+  }
+ ],
+ "impression": "Findings by bleeding potential - P2: active bleeding (small intestine), angiectasia (small intestine), blood (colon), blood (mouth), blood (small intestine), blood (stomach), hematin (small intestine), ulcer (small intestine); P1: erosion (small intestine), erythema (small intestine). Complete study: capsule reached the colon. Gastric transit 82 frames (0.4% of recording); small-bowel transit 21,815 frames (97.1%).",
+ "recommendation": "",
+ "study_labels": [
+  "active bleeding",
+  "angiectasia",
+  "blood",
+  "erosion",
+  "erythema",
+  "hematin",
+  "ulcer"
+ ],
+ "study_saurin_max": "P2"
+}

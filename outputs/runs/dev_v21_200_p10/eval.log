@@ -1,0 +1,2 @@
+2026-11-19 09:16:00,571 INFO    eval: R2 study: {'precision': 0.125, 'recall': 1.0, 'f1': 0.2222222222222222}
+2026-11-19 09:16:00,571 INFO    eval: R4 event recall: {'kept': 1.0, 'kept_or_represented': 1.0, 'flagged_any': 1.0, 'flagged_type': 0.0, 'flagged_via_rep': 1.0, 'observed': 1.0, 'cited': 0.6666666666666666, 'n_events': 3}

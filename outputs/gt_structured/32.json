@@ -1,0 +1,65 @@
+{
+ "video": 32,
+ "system": "PillCam SB2",
+ "split": "trainval",
+ "n_frames": 23421,
+ "event_gap_rows": 3,
+ "sections_visited": [
+  "mouth",
+  "esophagus",
+  "stomach",
+  "small intestine",
+  "colon"
+ ],
+ "reached_colon": true,
+ "transit_rows": {
+  "gastric": 162,
+  "small_bowel": 16262
+ },
+ "landmarks_first_frame": {
+  "z-line": 115,
+  "pylorus": 875,
+  "ampulla of vater": null,
+  "ileocecal valve": 82220
+ },
+ "findings_by_section": {
+  "small intestine": [
+   {
+    "label": "lymphangioectasis",
+    "saurin": "P0",
+    "repo_finding_type": "other",
+    "n_events": 2,
+    "n_pos_frames": 7,
+    "frames": [
+     [
+      1545,
+      1570
+     ],
+     [
+      2195,
+      2195
+     ]
+    ]
+   }
+  ],
+  "colon": [
+   {
+    "label": "lymphangioectasis",
+    "saurin": "P0",
+    "repo_finding_type": "other",
+    "n_events": 1,
+    "n_pos_frames": 1,
+    "frames": [
+     [
+      95155,
+      95155
+     ]
+    ]
+   }
+  ]
+ },
+ "study_labels": [
+  "lymphangioectasis"
+ ],
+ "study_saurin_max": "P0"
+}

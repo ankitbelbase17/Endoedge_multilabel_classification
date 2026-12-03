@@ -1,0 +1,321 @@
+{
+ "video": 21,
+ "model": "gpt-4.1-mini",
+ "vocab": "galar",
+ "blur": "repo",
+ "n_frames": 200,
+ "n_kept": 12,
+ "preprocess": {
+  "sampled": 200,
+  "blurry": 184,
+  "redundant": 4,
+  "kept": 12,
+  "blur_threshold": 60.0,
+  "blur_mode": "repo"
+ },
+ "R1_anatomy": {
+  "frame_section_accuracy": 0.4166666666666667,
+  "section_macro_f1_gt_sections": 0.19607843137254902,
+  "per_section": {
+   "mouth": {
+    "tp": 0,
+    "fp": 0,
+    "fn": 4,
+    "precision": null,
+    "recall": 0.0,
+    "f1": null,
+    "gt_kept_frames": 4
+   },
+   "esophagus": {
+    "tp": 0,
+    "fp": 0,
+    "fn": 3,
+    "precision": null,
+    "recall": 0.0,
+    "f1": null,
+    "gt_kept_frames": 3
+   },
+   "stomach": {
+    "tp": 5,
+    "fp": 7,
+    "fn": 0,
+    "precision": 0.4166666666666667,
+    "recall": 1.0,
+    "f1": 0.5882352941176471,
+    "gt_kept_frames": 5
+   }
+  },
+  "sections_visited": {
+   "gt": [
+    "mouth",
+    "esophagus",
+    "stomach"
+   ],
+   "pred": [
+    "stomach"
+   ],
+   "tp": 1,
+   "fp": 0,
+   "fn": 2,
+   "precision": 1.0,
+   "recall": 0.3333333333333333,
+   "f1": 0.5
+  },
+  "segment_runs_pred": 1,
+  "segment_sequence_pred": [
+   "stomach"
+  ],
+  "transitions": {
+   "stomach": {
+    "gt_row": 15,
+    "pred_row": 2,
+    "abs_err_rows": 13,
+    "abs_err_frac": 0.065
+   },
+   "small intestine": {
+    "gt_row": null,
+    "pred_row": null,
+    "abs_err_rows": null,
+    "abs_err_frac": null
+   },
+   "colon": {
+    "gt_row": null,
+    "pred_row": null,
+    "abs_err_rows": null,
+    "abs_err_frac": null
+   }
+  },
+  "gtt_rows": {
+   "gt": null,
+   "pred": null
+  },
+  "sbtt_rows": {
+   "gt": null,
+   "pred": null
+  },
+  "completeness_reached_colon": {
+   "gt": false,
+   "pred": false
+  },
+  "landmark_counts_pred": {
+   "stomach": 12
+  }
+ },
+ "R2_findings": {
+  "gt_study_categories": [
+   "erosion"
+  ],
+  "study_level_text": {
+   "tp": 1,
+   "fp": 1,
+   "fn": 0,
+   "precision": 0.5,
+   "recall": 1.0,
+   "f1": 0.6666666666666666,
+   "missed": [],
+   "hallucinated": [
+    "ulcer"
+   ]
+  },
+  "section_level_text": {
+   "tp": 1,
+   "fp": 1,
+   "fn": 0,
+   "precision": 0.5,
+   "recall": 1.0,
+   "f1": 0.6666666666666666,
+   "missed": [],
+   "hallucinated": [
+    "('stomach', 'ulcer')"
+   ]
+  },
+  "section_level_structured_citations": {
+   "tp": 1,
+   "fp": 2,
+   "fn": 0,
+   "precision": 0.3333333333333333,
+   "recall": 1.0,
+   "f1": 0.5,
+   "missed": [],
+   "hallucinated": [
+    "('stomach', 'foreign body')",
+    "('stomach', 'ulcer')"
+   ]
+  },
+  "p2_study_recall": null,
+  "per_category": {
+   "erosion": {
+    "gt": true,
+    "reported": true,
+    "tier": "P1"
+   },
+   "ulcer": {
+    "gt": false,
+    "reported": true,
+    "tier": "P2"
+   }
+  },
+  "lines": [
+   {
+    "landmark": "stomach",
+    "section": "stomach",
+    "text": "There is visible peeling and sloughing of the gastric mucosal layer.",
+    "categories": [],
+    "negated": [],
+    "cited_frames": [
+     35
+    ]
+   },
+   {
+    "landmark": "stomach",
+    "section": "stomach",
+    "text": "Mucosal erosion with irregularity and loss of surface integrity is present in the stomach.",
+    "categories": [
+     "erosion"
+    ],
+    "negated": [],
+    "cited_frames": [
+     45
+    ]
+   },
+   {
+    "landmark": "stomach",
+    "section": "stomach",
+    "text": "Clusters of white, shiny foreign material and a round mucosal defect with white exudate consistent with an ulcer are noted.",
+    "categories": [
+     "ulcer"
+    ],
+    "negated": [],
+    "cited_frames": [
+     100,
+     835
+    ]
+   }
+  ]
+ },
+ "R3_impression": {
+  "categories": [
+   "erosion",
+   "ulcer"
+  ],
+  "tp": 1,
+  "fp": 1,
+  "fn": 0,
+  "precision": 0.5,
+  "recall": 1.0,
+  "f1": 0.6666666666666666,
+  "missed": [],
+  "hallucinated": [
+   "ulcer"
+  ],
+  "p2_recall": null,
+  "text": "The capsule endoscopy reveals gastric mucosal sloughing, erosions, and an ulcer with exudate in the stomach, consistent with active gastric mucosal injury and ulceration.",
+  "recommendation": "Recommend upper endoscopy with biopsy to assess the etiology of the gastric mucosal injury and ulceration, including evaluation for Helicobacter pylori infection and malignancy. Initiate acid suppression therapy and monitor clinical response. Early review is warranted if symptoms worsen or bleeding occurs."
+ },
+ "R4_evidence": {
+  "event_recall": {
+   "all": {
+    "kept": 0.0,
+    "kept_or_represented": 0.0,
+    "flagged_any": 0.0,
+    "flagged_type": 0.0,
+    "flagged_via_rep": 0.0,
+    "observed": 0.0,
+    "cited": 0.0,
+    "n_events": 3
+   },
+   "P0": {
+    "kept": null,
+    "kept_or_represented": null,
+    "flagged_any": null,
+    "flagged_type": null,
+    "flagged_via_rep": null,
+    "observed": null,
+    "cited": null,
+    "n_events": 0
+   },
+   "P1": {
+    "kept": 0.0,
+    "kept_or_represented": 0.0,
+    "flagged_any": 0.0,
+    "flagged_type": 0.0,
+    "flagged_via_rep": 0.0,
+    "observed": 0.0,
+    "cited": 0.0,
+    "n_events": 3
+   },
+   "P2": {
+    "kept": null,
+    "kept_or_represented": null,
+    "flagged_any": null,
+    "flagged_type": null,
+    "flagged_via_rep": null,
+    "observed": null,
+    "cited": null,
+    "n_events": 0
+   },
+   "P2_lesion_only": {
+    "kept": null,
+    "kept_or_represented": null,
+    "flagged_any": null,
+    "flagged_type": null,
+    "flagged_via_rep": null,
+    "observed": null,
+    "cited": null,
+    "n_events": 0
+   },
+   "label:erosion": {
+    "kept": 0.0,
+    "kept_or_represented": 0.0,
+    "flagged_any": 0.0,
+    "flagged_type": 0.0,
+    "flagged_via_rep": 0.0,
+    "observed": 0.0,
+    "cited": 0.0,
+    "n_events": 3
+   }
+  },
+  "flagged_frames": 5,
+  "flag_precision_any": 0.0,
+  "flag_precision_type": 0.0,
+  "flag_recall_frames": null,
+  "kept_gt_positive_frames": 0,
+  "false_alarm_frames": 5,
+  "false_alarm_events": 3,
+  "false_alarm_frames_per_1000_kept": 416.6666666666667,
+  "review_reduction_vs_kept": 0.5833333333333333,
+  "review_reduction_vs_all": 0.975,
+  "observations_passed_to_writer": 5,
+  "flagged_dropped_by_max_observations": 0,
+  "cited_frames": 4,
+  "citation_precision_any": 0.0,
+  "citation_precision_type": 0.0,
+  "median_first_flag_offset_rows": null,
+  "predicted_finding_types": {
+   "foreign_body": 3,
+   "ulcer": 1,
+   "erosion": 1
+  }
+ },
+ "R5_cost": {
+  "schema_valid_rate": {
+   "analyse": 1.0,
+   "report": 1.0,
+   "segment": 1.0,
+   "summary": 1.0
+  },
+  "calls": 17,
+  "prompt_tokens": 10122,
+  "completion_tokens": 691,
+  "cost_usd": 0.00476,
+  "stage_wall_s": {
+   "extract": 5.43,
+   "preprocess": 0.004,
+   "segment": 130.826,
+   "analyse": 3.776,
+   "report": 2.172,
+   "summary": 1.786
+  },
+  "errors": {}
+ }
+}

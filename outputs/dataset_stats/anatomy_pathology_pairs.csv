@@ -1,0 +1,39 @@
+section,label,events,videos,frames,saurin
+colon,blood,2492,33,234619,P2
+colon,erosion,366,17,11184,P1
+colon,IBD,125,4,2523,P1
+colon,ulcer,120,4,2857,P2
+colon,angiectasia,62,11,1768,P2
+colon,erythema,51,7,1323,P1
+colon,polyp,32,9,2438,P2
+colon,hematin,29,6,14211,P2
+colon,lymphangioectasis,6,3,20,P0
+esophagus,blood,2,2,3,P2
+esophagus,erosion,2,2,13,P1
+esophagus,erythema,1,1,1,P1
+esophagus,hematin,1,1,56,P2
+mouth,blood,5,2,17,P2
+mouth,erosion,3,1,5,P1
+mouth,ulcer,1,1,3,P2
+small intestine,blood,1220,47,114832,P2
+small intestine,erosion,1037,40,23762,P1
+small intestine,lymphangioectasis,647,36,15433,P0
+small intestine,polyp,543,28,10784,P2
+small intestine,angiectasia,373,37,14829,P2
+small intestine,ulcer,214,14,8455,P2
+small intestine,erythema,139,21,4144,P1
+small intestine,hematin,114,17,16749,P2
+small intestine,IBD,104,4,2397,P1
+small intestine,cancer,77,3,11681,P2
+small intestine,active bleeding,74,12,5052,P2
+small intestine,foreign body,7,4,94,P0
+stomach,blood,1298,26,42244,P2
+stomach,erosion,425,22,4141,P1
+stomach,polyp,290,7,5193,P2
+stomach,active bleeding,73,1,273,P2
+stomach,erythema,53,11,760,P1
+stomach,angiectasia,35,6,206,P2
+stomach,hematin,30,6,757,P2
+stomach,lymphangioectasis,12,1,2207,P0
+stomach,ulcer,4,2,113,P2
+stomach,IBD,1,1,9,P1

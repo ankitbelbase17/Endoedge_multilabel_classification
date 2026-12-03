@@ -1,0 +1,4 @@
+2026-11-19 16:19:18,544 INFO    anatomy_window: v1p1200_anatw8s4: 717 kept frames, 179 windows (w=8, s=4)
+2026-11-19 16:19:43,220 INFO    vlm: anatomy_window: 100/179 online calls done
+2026-11-19 16:20:02,749 INFO    vlm: anatomy_window: 179 calls, 0 failed, 668744+10509 tokens, $0.2843
+2026-11-19 16:20:02,766 INFO    anatomy_window: done: 179 windows, 0 failed; {'cached_tokens_anatomy_window': 0.0, 'calls_anatomy_window': 179.0, 'failed_anatomy_window': 0.0, 'prompt_tokens_anatomy_window': 668744.0, 'completion_tokens_anatomy_window': 10509.0, 'cost_usd_anatomy_window': 0.28431, 'cost_usd_total': 0.28431}

@@ -1,0 +1,67 @@
+[
+ {
+  "video": 31,
+  "row": 715,
+  "jpeg": "C:/Users/acer/galar_data/jpeg/31/003640.jpg",
+  "answer": {
+   "view": "partly_obscured",
+   "visible_evidence": "dark greenish fluid; at the upper left a mucosal break with a yellow fibrin base and red rim",
+   "section": "stomach",
+   "findings": [
+    {
+     "finding": "ulcer",
+     "confidence": 0.9
+    }
+   ]
+  }
+ },
+ {
+  "video": 31,
+  "row": 1049,
+  "jpeg": "C:/Users/acer/galar_data/jpeg/31/005310.jpg",
+  "answer": {
+   "view": "partly_obscured",
+   "visible_evidence": "yellow debris on a fold at the top; a small flat superficial red mucosal break below it",
+   "section": "stomach",
+   "findings": [
+    {
+     "finding": "erosion",
+     "confidence": 0.9
+    }
+   ]
+  }
+ },
+ {
+  "video": 31,
+  "row": 9,
+  "jpeg": "C:/Users/acer/galar_data/jpeg/31/000110.jpg",
+  "answer": {
+   "view": "clear",
+   "visible_evidence": "red gastric mucosa with fine white mucus streaks; no mucosal break",
+   "section": "stomach",
+   "findings": []
+  }
+ },
+ {
+  "video": 31,
+  "row": 19,
+  "jpeg": "C:/Users/acer/galar_data/jpeg/31/000160.jpg",
+  "answer": {
+   "view": "clear",
+   "visible_evidence": "red gastric mucosa with a white mucus strand and a few bubbles; no lesion",
+   "section": "stomach",
+   "findings": []
+  }
+ },
+ {
+  "video": 31,
+  "row": 201,
+  "jpeg": "C:/Users/acer/galar_data/jpeg/31/001070.jpg",
+  "answer": {
+   "view": "partly_obscured",
+   "visible_evidence": "red gastric mucosa with foam and bubbles over the lower right; no lesion",
+   "section": "stomach",
+   "findings": []
+  }
+ }
+]

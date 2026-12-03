@@ -1,0 +1,5 @@
+{"stage": "galar_read", "custom_id": "gml-4", "ok": true, "error": null, "raw": "{\"section\":\"small_intestine\",\"findings\":[]}", "prompt_tokens": 1039, "completion_tokens": 12, "latency_s": 2.061}
+{"stage": "galar_read", "custom_id": "gml-1", "ok": true, "error": null, "raw": "{\"section\":\"small_intestine\",\"findings\":[]}", "prompt_tokens": 1039, "completion_tokens": 12, "latency_s": 2.115}
+{"stage": "galar_read", "custom_id": "gml-0", "ok": true, "error": null, "raw": "{\"section\":\"esophagus\",\"findings\":[]}", "prompt_tokens": 1039, "completion_tokens": 10, "latency_s": 2.168}
+{"stage": "galar_read", "custom_id": "gml-3", "ok": true, "error": null, "raw": "{\"section\":\"small_intestine\",\"findings\":[{\"finding\":\"foreign_body\",\"confidence\":0.9}]}", "prompt_tokens": 1039, "completion_tokens": 24, "latency_s": 2.182}
+{"stage": "galar_read", "custom_id": "gml-6", "ok": true, "error": null, "raw": "{\"section\":\"stomach\",\"findings\":[]}", "prompt_tokens": 1039, "completion_tokens": 10, "latency_s": 2.277}

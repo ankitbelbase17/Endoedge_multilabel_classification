@@ -1,0 +1,6 @@
+[{"name":"vid31|v2+cp+plaus","run":"v31p1200_galarml_v2","post":{"anatomy":"colour_cp","section_plausible":true}},
+ {"name":"vid31|win5","run":"v31p1200_galarml_win5"},
+ {"name":"vid31|win5+cp+plaus","run":"v31p1200_galarml_win5","post":{"anatomy":"colour_cp","section_plausible":true}},
+ {"name":"vid1|v2+cp+plaus","run":"v1p1200_galarml_v2","post":{"anatomy":"colour_cp","section_plausible":true}},
+ {"name":"vid1|win5","run":"v1p1200_galarml_win5"},
+ {"name":"vid1|win5+cp+plaus","run":"v1p1200_galarml_win5","post":{"anatomy":"colour_cp","section_plausible":true}}]

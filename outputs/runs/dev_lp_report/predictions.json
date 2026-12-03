@@ -1,0 +1,101 @@
+[
+{
+"order": 0,
+"row": 0,
+"galar_frame": 25,
+"jpeg": "C:\\Users\\acer\\galar_data\\jpeg\\21\\000025.jpg",
+"status": "success",
+"section": "small intestine",
+"findings": [
+{
+"label": "foreign body",
+"confidence": 1.0
+}
+],
+"view": "clear",
+"obscured_by": [],
+"anatomy_cues": {
+"villi_visible": true,
+"gastric_rugae": false,
+"colonic_haustra": false,
+"faecal_content": false,
+"squamous_esophageal_lining": false
+},
+"landmark": "none",
+"mucosa": "abnormal",
+"p_any": 1.0,
+"section_probs": {
+"mouth": 2.020683905923191e-11,
+"esophagus": 0.0,
+"stomach": 4.5990553715989657e-10,
+"small intestine": 0.9999999985462675,
+"colon": 9.736200298077621e-10
+},
+"first_label_probs": {
+"erosion": 1.2150038056029274e-05,
+"erythema": 9.46245915238297e-06,
+"polyp": 0.499993924980972,
+"foreign body": 0.4999844625218196
+}
+},
+{
+"order": 1,
+"row": 1,
+"galar_frame": 30,
+"jpeg": "C:\\Users\\acer\\galar_data\\jpeg\\21\\000030.jpg",
+"status": "success",
+"section": "stomach",
+"findings": [],
+"view": "clear",
+"obscured_by": [],
+"anatomy_cues": {
+"villi_visible": false,
+"gastric_rugae": true,
+"colonic_haustra": false,
+"faecal_content": false,
+"squamous_esophageal_lining": false
+},
+"landmark": "pylorus",
+"mucosa": "normal",
+"p_any": 0.0,
+"section_probs": {
+"mouth": 0.0,
+"esophagus": 2.413362771500285e-12,
+"stomach": 0.9999999998623934,
+"small intestine": 5.527360350726872e-11,
+"colon": 7.991959891851423e-11
+},
+"first_label_probs": null
+},
+{
+"order": 3,
+"row": 3,
+"galar_frame": 40,
+"jpeg": "C:\\Users\\acer\\galar_data\\jpeg\\21\\000040.jpg",
+"status": "success",
+"section": "small intestine",
+"findings": [],
+"view": "partly_obscured",
+"obscured_by": [
+"darkness"
+],
+"anatomy_cues": {
+"villi_visible": false,
+"gastric_rugae": false,
+"colonic_haustra": false,
+"faecal_content": false,
+"squamous_esophageal_lining": false
+},
+"landmark": "none",
+"mucosa": "normal",
+"p_any": 0.0,
+"section_probs": {
+"mouth": 0.017626875083005547,
+"esophagus": 0.06971564333862396,
+"stomach": 0.14758801810603023,
+"small intestine": 0.7495138008093424,
+"colon": 0.015555662662997979
+},
+"first_label_probs": null
+}
+]

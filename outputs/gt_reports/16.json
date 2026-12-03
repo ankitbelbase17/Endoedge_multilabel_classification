@@ -1,0 +1,39 @@
+{
+ "video": 16,
+ "sections": [
+  {
+   "section": "small intestine",
+   "repo_segments": [
+    "duodenum",
+    "jejunum",
+    "ileum"
+   ],
+   "lines": [
+    "Lymphangiectasia in 24 episodes (frames 3,440-34,390; 150 positive frames; Saurin P0)."
+   ]
+  },
+  {
+   "section": "colon",
+   "repo_segments": [
+    "cecum",
+    "ascending_colon",
+    "transverse_colon",
+    "descending_colon",
+    "sigmoid_colon",
+    "rectum"
+   ],
+   "lines": [
+    "Angiectasia in 3 episodes (frames 76,530-85,470; 964 positive frames; Saurin P2).",
+    "Erythema in 8 episodes (frames 76,515-85,465; 247 positive frames; Saurin P1)."
+   ]
+  }
+ ],
+ "impression": "Findings by bleeding potential - P2: angiectasia (colon); P1: erythema (colon); P0: lymphangioectasis (small intestine). Complete study: capsule reached the colon. Gastric transit 433 frames (2.5% of recording); small-bowel transit 13,994 frames (80.2%).",
+ "recommendation": "",
+ "study_labels": [
+  "angiectasia",
+  "erythema",
+  "lymphangioectasis"
+ ],
+ "study_saurin_max": "P2"
+}

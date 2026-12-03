@@ -1,0 +1,11 @@
+label,tier,gt_events,gt_pos_frames,gt_pos_frames_kept,gt_sections,gpt_frames_kept,gpt_episodes,gpt_sections,frame_tp,frame_fp,frame_fn,frame_precision,frame_recall,gt_events_seen,gt_events_detected,event_recall,gpt_episodes_matching_gt,gpt_false_episodes,episode_precision
+ulcer,P2,1,7,1,stomach,100,45,"small intestine, stomach",1,99,0,0.01,1.0,1,1,1.0,1,44,0.022222222222222223
+polyp,P2,1,3,0,stomach,1,1,colon,0,1,0,0.0,,1,0,0.0,0,1,0.0
+erythema,P1,0,0,0,,73,39,stomach,0,73,0,0.0,,0,0,,0,39,0.0
+erosion,P1,8,53,9,stomach,5,5,stomach,0,5,9,0.0,0.0,8,0,0.0,0,5,0.0
+foreign body,P0,0,0,0,,7,6,"esophagus, small intestine, stomach",0,7,0,0.0,,0,0,,0,6,0.0
+esophagitis,P1,0,0,0,,4,4,esophagus,0,4,0,0.0,,0,0,,0,4,0.0
+hematin,P2,0,0,0,,8,8,"small intestine, stomach",0,8,0,0.0,,0,0,,0,8,0.0
+lymphangioectasis,P0,0,0,0,,3,3,small intestine,0,3,0,0.0,,0,0,,0,3,0.0
+bleeding sign,P2,0,0,0,,8,8,"small intestine, stomach",0,8,0,0.0,,0,0,,0,8,0.0
+_any,-,9,63,10,stomach,201,44,"esophagus, small intestine, stomach",9,192,1,0.04477611940298507,0.9,9,8,0.8888888888888888,8,36,0.18181818181818182

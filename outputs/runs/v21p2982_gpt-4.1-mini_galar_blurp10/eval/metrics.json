@@ -1,0 +1,658 @@
+{
+ "video": 21,
+ "model": "gpt-4.1-mini",
+ "vocab": "galar",
+ "blur": "p10",
+ "n_frames": 2982,
+ "n_kept": 1594,
+ "preprocess": {
+  "sampled": 2982,
+  "blurry": 299,
+  "redundant": 1089,
+  "kept": 1594,
+  "blur_mode": "p10",
+  "blur_threshold": 21.21601619720459
+ },
+ "R1_anatomy": {
+  "frame_section_accuracy": 0.26411543287327477,
+  "section_macro_f1_gt_sections": 0.1343727586881398,
+  "per_section": {
+   "mouth": {
+    "tp": 0,
+    "fp": 0,
+    "fn": 6,
+    "precision": null,
+    "recall": 0.0,
+    "f1": null,
+    "gt_kept_frames": 6
+   },
+   "esophagus": {
+    "tp": 0,
+    "fp": 12,
+    "fn": 3,
+    "precision": 0.0,
+    "recall": 0.0,
+    "f1": 0.0,
+    "gt_kept_frames": 3
+   },
+   "stomach": {
+    "tp": 205,
+    "fp": 1115,
+    "fn": 40,
+    "precision": 0.1553030303030303,
+    "recall": 0.8367346938775511,
+    "f1": 0.26198083067092653,
+    "gt_kept_frames": 245
+   },
+   "small intestine": {
+    "tp": 216,
+    "fp": 12,
+    "fn": 1124,
+    "precision": 0.9473684210526315,
+    "recall": 0.16119402985074627,
+    "f1": 0.2755102040816326,
+    "gt_kept_frames": 1340
+   },
+   "colon": {
+    "tp": 0,
+    "fp": 34,
+    "fn": 0,
+    "precision": 0.0,
+    "recall": null,
+    "f1": null,
+    "gt_kept_frames": 0
+   }
+  },
+  "sections_visited": {
+   "gt": [
+    "mouth",
+    "esophagus",
+    "stomach",
+    "small intestine"
+   ],
+   "pred": [
+    "esophagus",
+    "stomach",
+    "small intestine",
+    "colon"
+   ],
+   "tp": 3,
+   "fp": 1,
+   "fn": 1,
+   "precision": 0.75,
+   "recall": 0.75,
+   "f1": 0.75
+  },
+  "segment_runs_pred": 35,
+  "segment_sequence_pred": [
+   "colon",
+   "stomach",
+   "colon",
+   "stomach",
+   "colon",
+   "small intestine",
+   "stomach",
+   "small intestine",
+   "esophagus",
+   "stomach",
+   "small intestine",
+   "esophagus",
+   "stomach",
+   "small intestine",
+   "stomach",
+   "small intestine",
+   "stomach",
+   "small intestine",
+   "stomach",
+   "small intestine",
+   "stomach",
+   "small intestine",
+   "stomach",
+   "small intestine",
+   "stomach",
+   "small intestine",
+   "stomach",
+   "small intestine",
+   "small intestine",
+   "stomach",
+   "small intestine",
+   "stomach",
+   "small intestine",
+   "colon",
+   "stomach"
+  ],
+  "transitions": {
+   "stomach": {
+    "gt_row": 15,
+    "pred_row": 6,
+    "abs_err_rows": 9,
+    "abs_err_frac": 0.0030181086519114686
+   },
+   "small intestine": {
+    "gt_row": 758,
+    "pred_row": 338,
+    "abs_err_rows": 420,
+    "abs_err_frac": 0.14084507042253522
+   },
+   "colon": {
+    "gt_row": null,
+    "pred_row": 0,
+    "abs_err_rows": null,
+    "abs_err_frac": null
+   }
+  },
+  "gtt_rows": {
+   "gt": 743,
+   "pred": 332
+  },
+  "sbtt_rows": {
+   "gt": null,
+   "pred": -338
+  },
+  "completeness_reached_colon": {
+   "gt": false,
+   "pred": true
+  },
+  "landmark_counts_pred": {
+   "stomach": 1320,
+   "duodenum": 222,
+   "cecum": 34,
+   "esophagus": 12,
+   "ileum": 6
+  }
+ },
+ "R2_findings": {
+  "gt_study_categories": [
+   "bleeding sign",
+   "erosion",
+   "lymphangiectasia"
+  ],
+  "study_level_text": {
+   "tp": 1,
+   "fp": 7,
+   "fn": 2,
+   "precision": 0.125,
+   "recall": 0.3333333333333333,
+   "f1": 0.18181818181818182,
+   "missed": [
+    "bleeding sign",
+    "lymphangiectasia"
+   ],
+   "hallucinated": [
+    "celiac",
+    "erythema",
+    "esophagitis",
+    "foreign body",
+    "inflammation",
+    "polyp",
+    "ulcer"
+   ]
+  },
+  "section_level_text": {
+   "tp": 1,
+   "fp": 13,
+   "fn": 2,
+   "precision": 0.07142857142857142,
+   "recall": 0.3333333333333333,
+   "f1": 0.11764705882352941,
+   "missed": [
+    "small intestine: bleeding sign",
+    "small intestine: lymphangiectasia"
+   ],
+   "hallucinated": [
+    "colon: erythema",
+    "colon: foreign body",
+    "esophagus: erythema",
+    "esophagus: esophagitis",
+    "esophagus: foreign body",
+    "esophagus: inflammation",
+    "small intestine: celiac",
+    "small intestine: erosion",
+    "small intestine: erythema",
+    "small intestine: polyp",
+    "stomach: erythema",
+    "stomach: inflammation",
+    "stomach: ulcer"
+   ]
+  },
+  "section_level_structured_citations": {
+   "tp": 1,
+   "fp": 13,
+   "fn": 2,
+   "precision": 0.07142857142857142,
+   "recall": 0.3333333333333333,
+   "f1": 0.11764705882352941,
+   "missed": [
+    "small intestine: bleeding sign",
+    "small intestine: lymphangiectasia"
+   ],
+   "hallucinated": [
+    "colon: erythema",
+    "colon: foreign body",
+    "esophagus: erythema",
+    "esophagus: esophagitis",
+    "esophagus: foreign body",
+    "small intestine: celiac",
+    "small intestine: erosion",
+    "small intestine: erythema",
+    "small intestine: foreign body",
+    "small intestine: polyp",
+    "stomach: erythema",
+    "stomach: foreign body",
+    "stomach: ulcer"
+   ]
+  },
+  "p2_study_recall": 0.0,
+  "per_category": {
+   "bleeding sign": {
+    "gt": true,
+    "reported": false,
+    "tier": "P2"
+   },
+   "celiac": {
+    "gt": false,
+    "reported": true,
+    "tier": "P0"
+   },
+   "erosion": {
+    "gt": true,
+    "reported": true,
+    "tier": "P1"
+   },
+   "erythema": {
+    "gt": false,
+    "reported": true,
+    "tier": "P1"
+   },
+   "esophagitis": {
+    "gt": false,
+    "reported": true,
+    "tier": "P1"
+   },
+   "foreign body": {
+    "gt": false,
+    "reported": true,
+    "tier": "P0"
+   },
+   "inflammation": {
+    "gt": false,
+    "reported": true,
+    "tier": "P1"
+   },
+   "lymphangiectasia": {
+    "gt": true,
+    "reported": false,
+    "tier": "P0"
+   },
+   "polyp": {
+    "gt": false,
+    "reported": true,
+    "tier": "P2"
+   },
+   "ulcer": {
+    "gt": false,
+    "reported": true,
+    "tier": "P2"
+   }
+  },
+  "lines": [
+   {
+    "landmark": "esophagus",
+    "section": "esophagus",
+    "text": "A white foreign body is lodged in the esophageal lumen with surrounding mucosa appearing slightly inflamed.",
+    "categories": [
+     "foreign body"
+    ],
+    "negated": [],
+    "cited_frames": [
+     3745,
+     3815
+    ]
+   },
+   {
+    "landmark": "esophagus",
+    "section": "esophagus",
+    "text": "There is a patch of erythematous mucosa with some bubbles or foam on the right side of the esophageal lumen.",
+    "categories": [
+     "erythema"
+    ],
+    "negated": [],
+    "cited_frames": [
+     3810
+    ]
+   },
+   {
+    "landmark": "esophagus",
+    "section": "esophagus",
+    "text": "The mucosa shows erythema and irregularity consistent with inflammation, and a white exudate patch suggestive of esophagitis is present.",
+    "categories": [
+     "erythema",
+     "esophagitis",
+     "inflammation"
+    ],
+    "negated": [],
+    "cited_frames": [
+     3820,
+     4335
+    ]
+   },
+   {
+    "landmark": "stomach",
+    "section": "stomach",
+    "text": "The gastric mucosa exhibits multiple ulcers and erosions, many of which are covered with white exudate or have a whitish base.",
+    "categories": [
+     "erosion",
+     "ulcer"
+    ],
+    "negated": [],
+    "cited_frames": [
+     150,
+     170,
+     290
+    ]
+   },
+   {
+    "landmark": "stomach",
+    "section": "stomach",
+    "text": "There is diffuse erythema and patchy areas of redness throughout the gastric mucosa, indicating inflammation.",
+    "categories": [
+     "erythema",
+     "inflammation"
+    ],
+    "negated": [],
+    "cited_frames": [
+     225,
+     265
+    ]
+   },
+   {
+    "landmark": "stomach",
+    "section": "stomach",
+    "text": "White, stringy foreign material or residue is adherent to the gastric mucosa in several locations.",
+    "categories": [],
+    "negated": [],
+    "cited_frames": [
+     100,
+     110
+    ]
+   },
+   {
+    "landmark": "duodenum",
+    "section": "small intestine",
+    "text": "Multiple white, irregular foreign material deposits are adherent to the duodenal mucosa.",
+    "categories": [],
+    "negated": [],
+    "cited_frames": [
+     1715,
+     1720,
+     1730,
+     1750,
+     1760,
+     1765
+    ]
+   },
+   {
+    "landmark": "duodenum",
+    "section": "small intestine",
+    "text": "There are areas of patchy erythema with mucosal irregularity and discoloration on the duodenal mucosa.",
+    "categories": [
+     "erythema"
+    ],
+    "negated": [],
+    "cited_frames": [
+     3685,
+     4145,
+     4150,
+     4165,
+     4180,
+     5060,
+     5645
+    ]
+   },
+   {
+    "landmark": "duodenum",
+    "section": "small intestine",
+    "text": "The mucosa exhibits a scalloped and mosaic pattern consistent with celiac disease changes, and a small, rounded polypoid lesion is present.",
+    "categories": [
+     "celiac",
+     "polyp"
+    ],
+    "negated": [],
+    "cited_frames": [
+     4265,
+     4975
+    ]
+   },
+   {
+    "landmark": "ileum",
+    "section": "small intestine",
+    "text": "The ileum shows a patchy area of erythematous mucosa.",
+    "categories": [
+     "erythema"
+    ],
+    "negated": [],
+    "cited_frames": [
+     9100
+    ]
+   },
+   {
+    "landmark": "ileum",
+    "section": "small intestine",
+    "text": "A small, dark mucosal erosion is also present near the center-left.",
+    "categories": [
+     "erosion"
+    ],
+    "negated": [],
+    "cited_frames": [
+     9105
+    ]
+   },
+   {
+    "landmark": "cecum",
+    "section": "colon",
+    "text": "A needle-like foreign body is embedded in the cecal mucosa, and a dark elongated foreign body is lodged between mucosal folds.",
+    "categories": [
+     "foreign body"
+    ],
+    "negated": [],
+    "cited_frames": [
+     25,
+     40
+    ]
+   },
+   {
+    "landmark": "cecum",
+    "section": "colon",
+    "text": "Multiple white, irregularly shaped foreign materials and plaque-like lesions are adherent to the mucosal surface, suggestive of debris or pseudomembranes.",
+    "categories": [],
+    "negated": [],
+    "cited_frames": [
+     330,
+     340
+    ]
+   },
+   {
+    "landmark": "cecum",
+    "section": "colon",
+    "text": "There is a small localized area of erythema and visible fecal material within the cecal lumen, along with a patch of erythematous mucosa.",
+    "categories": [
+     "erythema"
+    ],
+    "negated": [],
+    "cited_frames": [
+     360,
+     375,
+     1545
+    ]
+   }
+  ]
+ },
+ "R3_impression": {
+  "categories": [
+   "celiac",
+   "erosion",
+   "erythema",
+   "esophagitis",
+   "foreign body",
+   "inflammation",
+   "polyp",
+   "ulcer"
+  ],
+  "tp": 1,
+  "fp": 7,
+  "fn": 2,
+  "precision": 0.125,
+  "recall": 0.3333333333333333,
+  "f1": 0.18181818181818182,
+  "missed": [
+   "bleeding sign",
+   "lymphangiectasia"
+  ],
+  "hallucinated": [
+   "celiac",
+   "erythema",
+   "esophagitis",
+   "foreign body",
+   "inflammation",
+   "polyp",
+   "ulcer"
+  ],
+  "p2_recall": 0.0,
+  "text": "Findings are consistent with esophagitis with a lodged foreign body in the esophagus, multifocal gastric ulcers and erosions with inflammation, duodenal mucosal changes suggestive of celiac disease along with foreign material and a small polypoid lesion, patchy ileal erythema with erosion, and foreign bodies with inflammatory changes and debris in the cecum.",
+  "recommendation": "Endoscopic removal of the esophageal and cecal foreign bodies is recommended to prevent further mucosal injury. Biopsies should be obtained from the esophageal mucosa, gastric ulcers, duodenal mucosa including the polypoid lesion, and ileal erythematous areas to confirm esophagitis, characterize gastric ulcers, assess for celiac disease, and evaluate ileal inflammation. Histologic evaluation will guide specific treatment. Initiation of acid suppression therapy and consideration of gluten-free diet pending duodenal biopsy results are advised. Close clinical follow-up is warranted, with earlier review if symptoms worsen or complications such as bleeding or obstruction develop."
+ },
+ "R4_evidence": {
+  "event_recall": {
+   "all": {
+    "kept": 1.0,
+    "kept_or_represented": 1.0,
+    "flagged_any": 0.8571428571428571,
+    "flagged_type": 0.0,
+    "flagged_via_rep": 0.8571428571428571,
+    "observed": 0.2857142857142857,
+    "cited": 0.2857142857142857,
+    "n_events": 7
+   },
+   "P0": {
+    "kept": 1.0,
+    "kept_or_represented": 1.0,
+    "flagged_any": 1.0,
+    "flagged_type": 0.0,
+    "flagged_via_rep": 1.0,
+    "observed": 0.0,
+    "cited": 0.0,
+    "n_events": 1
+   },
+   "P1": {
+    "kept": 1.0,
+    "kept_or_represented": 1.0,
+    "flagged_any": 1.0,
+    "flagged_type": 0.0,
+    "flagged_via_rep": 1.0,
+    "observed": 0.6666666666666666,
+    "cited": 0.6666666666666666,
+    "n_events": 3
+   },
+   "P2": {
+    "kept": 1.0,
+    "kept_or_represented": 1.0,
+    "flagged_any": 0.6666666666666666,
+    "flagged_type": 0.0,
+    "flagged_via_rep": 0.6666666666666666,
+    "observed": 0.0,
+    "cited": 0.0,
+    "n_events": 3
+   },
+   "P2_lesion_only": {
+    "kept": null,
+    "kept_or_represented": null,
+    "flagged_any": null,
+    "flagged_type": null,
+    "flagged_via_rep": null,
+    "observed": null,
+    "cited": null,
+    "n_events": 0
+   },
+   "label:blood": {
+    "kept": 1.0,
+    "kept_or_represented": 1.0,
+    "flagged_any": 0.6666666666666666,
+    "flagged_type": 0.0,
+    "flagged_via_rep": 0.6666666666666666,
+    "observed": 0.0,
+    "cited": 0.0,
+    "n_events": 3
+   },
+   "label:erosion": {
+    "kept": 1.0,
+    "kept_or_represented": 1.0,
+    "flagged_any": 1.0,
+    "flagged_type": 0.0,
+    "flagged_via_rep": 1.0,
+    "observed": 0.6666666666666666,
+    "cited": 0.6666666666666666,
+    "n_events": 3
+   },
+   "label:lymphangioectasis": {
+    "kept": 1.0,
+    "kept_or_represented": 1.0,
+    "flagged_any": 1.0,
+    "flagged_type": 0.0,
+    "flagged_via_rep": 1.0,
+    "observed": 0.0,
+    "cited": 0.0,
+    "n_events": 1
+   }
+  },
+  "flagged_frames": 587,
+  "flag_precision_any": 0.010221465076660987,
+  "flag_precision_type": 0.0,
+  "flag_recall_frames": 0.5454545454545454,
+  "kept_gt_positive_frames": 11,
+  "false_alarm_frames": 581,
+  "false_alarm_events": 191,
+  "false_alarm_frames_per_1000_kept": 364.4918444165621,
+  "review_reduction_vs_kept": 0.6317440401505646,
+  "review_reduction_vs_all": 0.8031522468142187,
+  "observations_passed_to_writer": 54,
+  "flagged_dropped_by_max_observations": 533,
+  "cited_frames": 36,
+  "citation_precision_any": 0.05555555555555555,
+  "citation_precision_type": 0.0,
+  "median_first_flag_offset_rows": 0.5,
+  "predicted_finding_types": {
+   "erythema": 257,
+   "foreign_body": 162,
+   "erosion": 75,
+   "ulcer": 43,
+   "blood": 22,
+   "mass": 9,
+   "other": 5,
+   "lymphangiectasia": 4,
+   "polyp": 4,
+   "hematin": 3,
+   "esophagitis": 2,
+   "celiac_pattern": 1
+  }
+ },
+ "R5_cost": {
+  "schema_valid_rate": {
+   "analyse": 1.0,
+   "report": 1.0,
+   "segment": 1.0,
+   "summary": 1.0
+  },
+  "calls": 1867,
+  "prompt_tokens": 1188852,
+  "completion_tokens": 56045,
+  "cost_usd": 0.5309400000000001,
+  "stage_wall_s": {
+   "extract": 47.593,
+   "segment": 2.91,
+   "analyse": 230.094,
+   "report": 3.943,
+   "summary": 3.154
+  },
+  "errors": {}
+ }
+}

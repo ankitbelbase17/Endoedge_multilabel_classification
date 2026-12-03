@@ -1,0 +1,38 @@
+{
+ "video": 43,
+ "sections": [
+  {
+   "section": "small intestine",
+   "repo_segments": [
+    "duodenum",
+    "jejunum",
+    "ileum"
+   ],
+   "lines": [
+    "Luminal blood in 4 episodes (frames 1,975-30,889; 39 positive frames; Saurin P2).",
+    "Erosion in 222 episodes (frames 1,371-42,951; 2851 positive frames; Saurin P1)."
+   ]
+  },
+  {
+   "section": "colon",
+   "repo_segments": [
+    "cecum",
+    "ascending_colon",
+    "transverse_colon",
+    "descending_colon",
+    "sigmoid_colon",
+    "rectum"
+   ],
+   "lines": [
+    "Erosion in 1 episode (frame 43,045; 1 positive frames; Saurin P1)."
+   ]
+  }
+ ],
+ "impression": "Findings by bleeding potential - P2: blood (small intestine); P1: erosion (colon), erosion (small intestine). Complete study: capsule reached the colon. Gastric transit 1,319 frames (1.1% of recording); small-bowel transit 41,592 frames (34.7%).",
+ "recommendation": "",
+ "study_labels": [
+  "blood",
+  "erosion"
+ ],
+ "study_saurin_max": "P2"
+}

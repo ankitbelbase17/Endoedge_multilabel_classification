@@ -1,0 +1,57 @@
+{
+ "video": 13,
+ "sections": [
+  {
+   "section": "stomach",
+   "repo_segments": [
+    "stomach"
+   ],
+   "lines": [
+    "Polypoid lesion in 1 episode (frames 645-655; 3 positive frames; Saurin P2)."
+   ]
+  },
+  {
+   "section": "small intestine",
+   "repo_segments": [
+    "duodenum",
+    "jejunum",
+    "ileum"
+   ],
+   "lines": [
+    "Polypoid lesion in 5 episodes (frames 1,900-4,720; 107 positive frames; Saurin P2).",
+    "Ulceration in 1 episode (frames 5,745-5,830; 12 positive frames; Saurin P2).",
+    "Angiectasia in 1 episode (frames 10,200-10,235; 8 positive frames; Saurin P2).",
+    "Erosion in 6 episodes (frames 2,360-6,385; 24 positive frames; Saurin P1).",
+    "Erythema in 5 episodes (frames 4,280-9,850; 28 positive frames; Saurin P1).",
+    "Lymphangiectasia in 10 episodes (frames 3,020-8,965; 36 positive frames; Saurin P0).",
+    "Foreign body in 1 episode (frame 4,450; 1 positive frames; Saurin P0)."
+   ]
+  },
+  {
+   "section": "colon",
+   "repo_segments": [
+    "cecum",
+    "ascending_colon",
+    "transverse_colon",
+    "descending_colon",
+    "sigmoid_colon",
+    "rectum"
+   ],
+   "lines": [
+    "Erythema in 1 episode (frames 20,425-20,620; 40 positive frames; Saurin P1)."
+   ]
+  }
+ ],
+ "impression": "Findings by bleeding potential - P2: angiectasia (small intestine), polyp (small intestine), polyp (stomach), ulcer (small intestine); P1: erosion (small intestine), erythema (colon), erythema (small intestine); P0: foreign body (small intestine), lymphangioectasis (small intestine). Complete study: capsule reached the colon. Gastric transit 74 frames (1.8% of recording); small-bowel transit 2,201 frames (54.3%).",
+ "recommendation": "",
+ "study_labels": [
+  "angiectasia",
+  "erosion",
+  "erythema",
+  "foreign body",
+  "lymphangioectasis",
+  "polyp",
+  "ulcer"
+ ],
+ "study_saurin_max": "P2"
+}

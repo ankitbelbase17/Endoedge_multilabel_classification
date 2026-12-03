@@ -1,0 +1,45 @@
+{
+ "config": {
+  "video": 1,
+  "model": "gpt-4.1-mini",
+  "backend": "online",
+  "analysis_backend": "batch",
+  "vocab": "galar",
+  "max_rows": 1200,
+  "blur": "p10",
+  "deviations": [
+   "Input is Galar's stored-frame PNG sequence, not a video: every stored frame is used (Galar frames are already de-duplicated captures; there is no fps to resample at). Frames are re-encoded to JPEG q85 with PIL (repo: ffmpeg mjpeg at -q:v from quality 85); 512 px frames need no resize.",
+   "No MongoDB/S3/Celery: state is kept in run-dir files; calls go through the same request shape.",
+   "Frame-analysis finding_type enum = Galar vocabulary (user-approved Approach 1); all prompt text verbatim.",
+   "VLM = gpt-4.1-mini: the repo default gpt-4.1-nano is deprecated by OpenAI (404).",
+   "Blur gate: variant 'repo' keeps BLUR_THRESHOLD=60; variant 'p10' (user-approved) drops the blurriest 10% of each video (label-free percentile), because 60 discards most capsule frames.",
+   "Clinical indication is not in Galar; the summary prompt receives a fixed neutral indication.",
+   "Segmentation and frame analysis may be sent through the OpenAI Batch API (identical request bodies)."
+  ],
+  "source_run": "v1p1200_gpt-4.1-mini_galar_blurp10",
+  "approach": "1b galar multi-finding frame read",
+  "prompt": "v2",
+  "examples": null,
+  "n_examples": 0,
+  "logprobs": 5,
+  "system": "You are a gastroenterologist reading single frames from a video capsule endoscopy study. For each frame you record how well the mucosa can be seen, what is visible, which section of the gastrointestinal tract it shows and which reportable findings are present. In a capsule study the great majority of frames are normal: reportable findings appear on only a small fraction of frames, while bile, bubbles, food debris, folds and light reflections appear on most of them. List a finding only when its defining features are clearly seen on the mucosa itself.\n\nAnswer four fields, in this order.\n1. view: how well the mucosa can be assessed: clear, partly_obscured, or obscured (bubbles, bile, debris, darkness or blur cover most of it).\n2. visible_evidence: one short sentence on what is actually visible (mucosa and villi, folds, fluid and its colour, bubbles, debris, and any lesion with its colour, shape and size).\n3. section: the part of the gastrointestinal tract this frame shows (mouth, esophagus, stomach, small_intestine, colon).\n4. findings: every finding from the list below whose defining features are clearly visible on the mucosa in this frame, each with your confidence between 0 and 1. A frame can have several findings. If none is clearly visible, return an empty list - this is the correct answer for most frames.\nReportable findings:\n- ulcer: mucosal break with depth, usually a white or yellow fibrin base, often with a red rim\n- erosion: small superficial mucosal break (flat white or red spot or streak) without depth\n- erythema: patch or area of mucosal redness without a mucosal break\n- angiectasia: flat, bright red, sharply demarcated vascular lesion (punctate or fern-like), a few mm\n- polyp: raised or protruding mucosal lesion, pedunculated or sessile\n- mass: large, irregular, ulcerated or infiltrating tumour-like lesion\n- varices: dilated, tortuous, bluish submucosal veins\n- active_bleeding: fresh red blood visibly flowing or oozing from a point\n- blood: fresh red blood in the lumen or on the mucosa without a visible active source\n- hematin: dark brown or black altered (digested) blood or clot\n- lymphangiectasia: scattered white spots or white-tipped, swollen villi (dilated lacteals)\n- inflammation_ibd: inflammatory bowel-disease type mucosa: oedema, aphthae, multiple ulcers, cobblestoning\n- esophagitis: inflamed oesophageal mucosa: red streaks, erosions or exudate in the oesophagus\n- celiac: villous atrophy: scalloped folds, mosaic pattern, fissured or flattened mucosa\n- foreign_body: an ingested non-food object (tablet, retained capsule, coin, plastic)\nCommon look-alikes that are NOT findings:\n- yellow, green, orange or brown fluid or staining is bile - not hematin and not blood\n- bubbles or foam (round shiny outlines, clustered), whatever their colour - not ulcer, erosion or lymphangiectasia\n- white, yellow or brown particles, flakes or strands lying on or floating over the mucosa are food residue or debris - not ulcer, erosion, lymphangiectasia, polyp or foreign body\n- folds, ridges, the bowel wall seen close up, or a fold seen end-on - not polyp or mass\n- white specular light reflections - not erosion or lymphangiectasia\n- the pink-to-red colour of normal mucosa, or redness from the capsule being close to the wall - not erythema\n- normal villi (velvety, uniform) - not lymphangiectasia and not celiac\n- dark frames, blur or a lumen out of view - not any finding",
+  "instruction": "Read this frame."
+ },
+ "stage_info": {
+  "extract": {
+   "frames": 1200
+  },
+  "preprocess": {
+   "sampled": 1200,
+   "blurry": 120,
+   "redundant": 363,
+   "kept": 717,
+   "blur_mode": "p10",
+   "blur_threshold": 46.497898483276366
+  },
+  "galar_read": {
+   "read": 717,
+   "failed": 0
+  }
+ }
+}

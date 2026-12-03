@@ -1,0 +1,26 @@
+{
+ "video": 63,
+ "sections": [
+  {
+   "section": "small intestine",
+   "repo_segments": [
+    "duodenum",
+    "jejunum",
+    "ileum"
+   ],
+   "lines": [
+    "Polypoid lesion in 1 episode (frames 23,465-23,470; 2 positive frames; Saurin P2).",
+    "Erythema in 9 episodes (frames 3,760-30,905; 65 positive frames; Saurin P1).",
+    "Lymphangiectasia in 3 episodes (frames 4,775-14,000; 35 positive frames; Saurin P0)."
+   ]
+  }
+ ],
+ "impression": "Findings by bleeding potential - P2: polyp (small intestine); P1: erythema (small intestine); P0: lymphangioectasis (small intestine). Complete study: capsule reached the colon. Gastric transit 395 frames (4.6% of recording); small-bowel transit 7,589 frames (88.2%).",
+ "recommendation": "",
+ "study_labels": [
+  "erythema",
+  "lymphangioectasis",
+  "polyp"
+ ],
+ "study_saurin_max": "P2"
+}

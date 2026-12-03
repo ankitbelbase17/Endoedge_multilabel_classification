@@ -1,0 +1,50 @@
+{
+ "video": 71,
+ "sections": [
+  {
+   "section": "stomach",
+   "repo_segments": [
+    "stomach"
+   ],
+   "lines": [
+    "Angiectasia in 9 episodes (frames 555-4,085; 60 positive frames; Saurin P2).",
+    "Hematin (digested blood) in 6 episodes (frames 410-4,140; 44 positive frames; Saurin P2).",
+    "Erythema in 16 episodes (frames 1,310-4,200; 166 positive frames; Saurin P1)."
+   ]
+  },
+  {
+   "section": "small intestine",
+   "repo_segments": [
+    "duodenum",
+    "jejunum",
+    "ileum"
+   ],
+   "lines": [
+    "Angiectasia in 4 episodes (frames 8,875-37,905; 45 positive frames; Saurin P2).",
+    "Hematin (digested blood) in 1 episode (frames 4,230-4,255; 6 positive frames; Saurin P2)."
+   ]
+  },
+  {
+   "section": "colon",
+   "repo_segments": [
+    "cecum",
+    "ascending_colon",
+    "transverse_colon",
+    "descending_colon",
+    "sigmoid_colon",
+    "rectum"
+   ],
+   "lines": [
+    "Hematin (digested blood) in 3 episodes (frames 39,690-44,935; 889 positive frames; Saurin P2)."
+   ]
+  }
+ ],
+ "impression": "Findings by bleeding potential - P2: angiectasia (small intestine), angiectasia (stomach), hematin (colon), hematin (small intestine), hematin (stomach); P1: erythema (stomach). Complete study: capsule reached the colon. Gastric transit 815 frames (9.0% of recording); small-bowel transit 7,099 frames (78.2%).",
+ "recommendation": "",
+ "study_labels": [
+  "angiectasia",
+  "erythema",
+  "hematin"
+ ],
+ "study_saurin_max": "P2"
+}

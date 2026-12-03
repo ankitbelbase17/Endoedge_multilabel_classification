@@ -1,0 +1,326 @@
+[
+ {
+  "file": "esophagus_003745.jpg",
+  "landmark": "esophagus",
+  "galar_frame": 3745,
+  "finding_type": "foreign_body",
+  "label": "Esophageal foreign body",
+  "description": "A white foreign body is visible lodged in the esophageal lumen.",
+  "confidence": 0.95
+ },
+ {
+  "file": "esophagus_003815.jpg",
+  "landmark": "esophagus",
+  "galar_frame": 3815,
+  "finding_type": "foreign_body",
+  "label": "Esophageal foreign body",
+  "description": "A foreign body is visible lodged in the esophageal lumen with surrounding mucosa appearing slightly inflamed.",
+  "confidence": 0.95
+ },
+ {
+  "file": "esophagus_003810.jpg",
+  "landmark": "esophagus",
+  "galar_frame": 3810,
+  "finding_type": "erythema",
+  "label": "Localized esophageal erythema",
+  "description": "There is a patch of erythematous mucosa with some bubbles or foam on the right side of the esophageal lumen.",
+  "confidence": 0.85
+ },
+ {
+  "file": "esophagus_003820.jpg",
+  "landmark": "esophagus",
+  "galar_frame": 3820,
+  "finding_type": "esophagitis",
+  "label": "White exudate patch",
+  "description": "There is a visible white exudate patch on the esophageal mucosa, suggestive of inflammation or esophagitis.",
+  "confidence": 0.85
+ },
+ {
+  "file": "esophagus_004335.jpg",
+  "landmark": "esophagus",
+  "galar_frame": 4335,
+  "finding_type": "esophagitis",
+  "label": "Esophageal mucosal inflammation",
+  "description": "The mucosa shows erythema and irregularity consistent with inflammation in the esophagus.",
+  "confidence": 0.85
+ },
+ {
+  "file": "stomach_000150.jpg",
+  "landmark": "stomach",
+  "galar_frame": 150,
+  "finding_type": "ulcer",
+  "label": "Gastric ulcers with exudate",
+  "description": "Multiple ulcers with white exudate are visible on the gastric mucosa.",
+  "confidence": 0.95
+ },
+ {
+  "file": "stomach_000170.jpg",
+  "landmark": "stomach",
+  "galar_frame": 170,
+  "finding_type": "ulcer",
+  "label": "Gastric ulcer with exudate",
+  "description": "There is a visible ulcer with a white exudate on the gastric mucosa.",
+  "confidence": 0.9
+ },
+ {
+  "file": "stomach_000290.jpg",
+  "landmark": "stomach",
+  "galar_frame": 290,
+  "finding_type": "erosion",
+  "label": "Gastric mucosal erosion",
+  "description": "There is a visible small mucosal erosion with a whitish base on the gastric mucosa.",
+  "confidence": 0.85
+ },
+ {
+  "file": "stomach_000225.jpg",
+  "landmark": "stomach",
+  "galar_frame": 225,
+  "finding_type": "erythema",
+  "label": "Diffuse mucosal erythema",
+  "description": "The gastric mucosa shows diffuse erythema with a reddish appearance, indicating inflammation.",
+  "confidence": 0.85
+ },
+ {
+  "file": "stomach_000265.jpg",
+  "landmark": "stomach",
+  "galar_frame": 265,
+  "finding_type": "erythema",
+  "label": "Patchy mucosal erythema",
+  "description": "There are multiple small areas of patchy erythema scattered on the gastric mucosa.",
+  "confidence": 0.85
+ },
+ {
+  "file": "stomach_000100.jpg",
+  "landmark": "stomach",
+  "galar_frame": 100,
+  "finding_type": "foreign_body",
+  "label": "White foreign material",
+  "description": "There is a presence of white, stringy foreign material adherent to the gastric mucosa.",
+  "confidence": 0.9
+ },
+ {
+  "file": "stomach_000110.jpg",
+  "landmark": "stomach",
+  "galar_frame": 110,
+  "finding_type": "foreign_body",
+  "label": "White foreign material",
+  "description": "There is a cluster of white material adherent to the gastric mucosa, likely foreign material or residue.",
+  "confidence": 0.85
+ },
+ {
+  "file": "duodenum_001715.jpg",
+  "landmark": "duodenum",
+  "galar_frame": 1715,
+  "finding_type": "foreign_body",
+  "label": "White foreign material deposits",
+  "description": "There are multiple white, irregular deposits adherent to the mucosa in the duodenum.",
+  "confidence": 0.85
+ },
+ {
+  "file": "duodenum_001720.jpg",
+  "landmark": "duodenum",
+  "galar_frame": 1720,
+  "finding_type": "foreign_body",
+  "label": "White foreign material deposits",
+  "description": "There are multiple white, irregularly shaped foreign material deposits adherent to the duodenal mucosa.",
+  "confidence": 0.9
+ },
+ {
+  "file": "duodenum_001730.jpg",
+  "landmark": "duodenum",
+  "galar_frame": 1730,
+  "finding_type": "foreign_body",
+  "label": "White foreign material present",
+  "description": "There are white, irregular foreign materials adherent to the duodenal mucosa.",
+  "confidence": 0.9
+ },
+ {
+  "file": "duodenum_001750.jpg",
+  "landmark": "duodenum",
+  "galar_frame": 1750,
+  "finding_type": "foreign_body",
+  "label": "White foreign material present",
+  "description": "There is visible white foreign material adherent to the mucosa in the duodenal lumen.",
+  "confidence": 0.85
+ },
+ {
+  "file": "duodenum_001760.jpg",
+  "landmark": "duodenum",
+  "galar_frame": 1760,
+  "finding_type": "foreign_body",
+  "label": "White foreign body in lumen",
+  "description": "There is a white foreign body visible on the left side of the duodenal lumen.",
+  "confidence": 0.95
+ },
+ {
+  "file": "duodenum_001765.jpg",
+  "landmark": "duodenum",
+  "galar_frame": 1765,
+  "finding_type": "foreign_body",
+  "label": "White foreign material present",
+  "description": "There is a white foreign material visible on the mucosal surface in the lower left quadrant of the image.",
+  "confidence": 0.9
+ },
+ {
+  "file": "duodenum_003685.jpg",
+  "landmark": "duodenum",
+  "galar_frame": 3685,
+  "finding_type": "erythema",
+  "label": "Patchy erythematous mucosa",
+  "description": "There is a patch of erythematous mucosa with irregular texture visible in the duodenal frame.",
+  "confidence": 0.85
+ },
+ {
+  "file": "duodenum_004145.jpg",
+  "landmark": "duodenum",
+  "galar_frame": 4145,
+  "finding_type": "erythema",
+  "label": "Patchy erythema in duodenum",
+  "description": "There are areas of patchy erythema visible on the duodenal mucosa with some irregularity in texture.",
+  "confidence": 0.85
+ },
+ {
+  "file": "duodenum_004150.jpg",
+  "landmark": "duodenum",
+  "galar_frame": 4150,
+  "finding_type": "erythema",
+  "label": "Patchy erythema in duodenum",
+  "description": "There is a visible area of patchy erythema with slight mucosal discoloration in the duodenal mucosa.",
+  "confidence": 0.85
+ },
+ {
+  "file": "duodenum_004165.jpg",
+  "landmark": "duodenum",
+  "galar_frame": 4165,
+  "finding_type": "erythema",
+  "label": "Patchy erythema in duodenum",
+  "description": "There is a patchy area of erythema visible on the mucosal surface in the duodenum.",
+  "confidence": 0.85
+ },
+ {
+  "file": "duodenum_004180.jpg",
+  "landmark": "duodenum",
+  "galar_frame": 4180,
+  "finding_type": "erythema",
+  "label": "Patchy erythematous mucosa",
+  "description": "There are areas of patchy erythema visible on the duodenal mucosa.",
+  "confidence": 0.85
+ },
+ {
+  "file": "duodenum_005060.jpg",
+  "landmark": "duodenum",
+  "galar_frame": 5060,
+  "finding_type": "erythema",
+  "label": "Patchy erythematous mucosa",
+  "description": "There is a patchy area of erythematous mucosa visible on the duodenal wall.",
+  "confidence": 0.85
+ },
+ {
+  "file": "duodenum_005645.jpg",
+  "landmark": "duodenum",
+  "galar_frame": 5645,
+  "finding_type": "erythema",
+  "label": "Patchy mucosal erythema",
+  "description": "There is patchy erythema visible on the duodenal mucosa with areas of redness and irregularity.",
+  "confidence": 0.85
+ },
+ {
+  "file": "duodenum_004265.jpg",
+  "landmark": "duodenum",
+  "galar_frame": 4265,
+  "finding_type": "celiac_pattern",
+  "label": "Celiac pattern mucosal changes",
+  "description": "The mucosa shows a scalloped and mosaic pattern consistent with celiac disease changes.",
+  "confidence": 0.9
+ },
+ {
+  "file": "duodenum_004975.jpg",
+  "landmark": "duodenum",
+  "galar_frame": 4975,
+  "finding_type": "polyp",
+  "label": "Small duodenal polyp",
+  "description": "A small, rounded polypoid lesion is visible on the duodenal mucosa.",
+  "confidence": 0.85
+ },
+ {
+  "file": "ileum_009100.jpg",
+  "landmark": "ileum",
+  "galar_frame": 9100,
+  "finding_type": "erythema",
+  "label": "Patchy erythematous mucosa",
+  "description": "There is a patchy area of erythematous mucosa visible in the ileum.",
+  "confidence": 0.85
+ },
+ {
+  "file": "ileum_009105.jpg",
+  "landmark": "ileum",
+  "galar_frame": 9105,
+  "finding_type": "erosion",
+  "label": "Small mucosal erosion",
+  "description": "There is a small, dark mucosal erosion visible near the center-left of the frame.",
+  "confidence": 0.85
+ },
+ {
+  "file": "cecum_000025.jpg",
+  "landmark": "cecum",
+  "galar_frame": 25,
+  "finding_type": "foreign_body",
+  "label": "Needle-like foreign body",
+  "description": "A needle-like foreign body is visible embedded in the mucosa.",
+  "confidence": 0.95
+ },
+ {
+  "file": "cecum_000040.jpg",
+  "landmark": "cecum",
+  "galar_frame": 40,
+  "finding_type": "foreign_body",
+  "label": "Foreign body in cecum",
+  "description": "A dark elongated foreign body is visible lodged between mucosal folds in the cecum.",
+  "confidence": 0.95
+ },
+ {
+  "file": "cecum_000330.jpg",
+  "landmark": "cecum",
+  "galar_frame": 330,
+  "finding_type": "foreign_body",
+  "label": "White foreign material in cecum",
+  "description": "There are multiple white, irregularly shaped foreign materials adherent to the mucosa in the cecum.",
+  "confidence": 0.95
+ },
+ {
+  "file": "cecum_000340.jpg",
+  "landmark": "cecum",
+  "galar_frame": 340,
+  "finding_type": "other",
+  "label": "White plaque-like lesions",
+  "description": "Multiple white plaque-like lesions are visible on the mucosa, suggestive of adherent material or possible pseudomembranes.",
+  "confidence": 0.85
+ },
+ {
+  "file": "cecum_000360.jpg",
+  "landmark": "cecum",
+  "galar_frame": 360,
+  "finding_type": "erythema",
+  "label": "Focal erythematous area",
+  "description": "There is a small, localized area of erythema visible on the mucosa in the cecum.",
+  "confidence": 0.85
+ },
+ {
+  "file": "cecum_000375.jpg",
+  "landmark": "cecum",
+  "galar_frame": 375,
+  "finding_type": "foreign_body",
+  "label": "Fecal material presence",
+  "description": "There is visible fecal material within the cecal lumen.",
+  "confidence": 0.95
+ },
+ {
+  "file": "cecum_001545.jpg",
+  "landmark": "cecum",
+  "galar_frame": 1545,
+  "finding_type": "erythema",
+  "label": "Patchy erythematous mucosa",
+  "description": "There is a patch of erythematous mucosa visible in the upper right quadrant of the frame.",
+  "confidence": 0.85
+ }
+]

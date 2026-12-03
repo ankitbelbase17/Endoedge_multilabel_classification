@@ -1,0 +1,408 @@
+{
+ "video": 15,
+ "system": "PillCam COLON2",
+ "split": "trainval",
+ "n_frames": 11510,
+ "event_gap_rows": 3,
+ "sections_visited": [
+  "mouth",
+  "esophagus",
+  "stomach",
+  "small intestine",
+  "colon"
+ ],
+ "reached_colon": true,
+ "transit_rows": {
+  "gastric": 135,
+  "small_bowel": 2020
+ },
+ "landmarks_first_frame": {
+  "z-line": null,
+  "pylorus": null,
+  "ampulla of vater": null,
+  "ileocecal valve": null
+ },
+ "findings_by_section": {
+  "small intestine": [
+   {
+    "label": "blood",
+    "saurin": "P2",
+    "repo_finding_type": "bleeding",
+    "n_events": 4,
+    "n_pos_frames": 9,
+    "frames": [
+     [
+      4750,
+      4760
+     ],
+     [
+      4815,
+      4815
+     ],
+     [
+      9355,
+      9360
+     ],
+     [
+      9385,
+      9395
+     ]
+    ]
+   },
+   {
+    "label": "erythema",
+    "saurin": "P1",
+    "repo_finding_type": "erythema",
+    "n_events": 2,
+    "n_pos_frames": 1196,
+    "frames": [
+     [
+      4750,
+      4760
+     ],
+     [
+      4890,
+      10850
+     ]
+    ]
+   },
+   {
+    "label": "polyp",
+    "saurin": "P2",
+    "repo_finding_type": "polyp",
+    "n_events": 17,
+    "n_pos_frames": 674,
+    "frames": [
+     [
+      4770,
+      6880
+     ],
+     [
+      6935,
+      6945
+     ],
+     [
+      7055,
+      7480
+     ],
+     [
+      7740,
+      7810
+     ],
+     [
+      7955,
+      7990
+     ],
+     [
+      8015,
+      8040
+     ],
+     [
+      8290,
+      8315
+     ],
+     [
+      8415,
+      8505
+     ],
+     [
+      8715,
+      8745
+     ],
+     [
+      9010,
+      9075
+     ],
+     [
+      9250,
+      9280
+     ],
+     [
+      9390,
+      9395
+     ],
+     [
+      10305,
+      10450
+     ],
+     [
+      10510,
+      10625
+     ],
+     [
+      10700,
+      10855
+     ],
+     [
+      10900,
+      10905
+     ],
+     [
+      10935,
+      10940
+     ]
+    ]
+   },
+   {
+    "label": "IBD",
+    "saurin": "P1",
+    "repo_finding_type": "other",
+    "n_events": 2,
+    "n_pos_frames": 1051,
+    "frames": [
+     [
+      5235,
+      5290
+     ],
+     [
+      5665,
+      10855
+     ]
+    ]
+   }
+  ],
+  "colon": [
+   {
+    "label": "polyp",
+    "saurin": "P2",
+    "repo_finding_type": "polyp",
+    "n_events": 17,
+    "n_pos_frames": 196,
+    "frames": [
+     [
+      11295,
+      11310
+     ],
+     [
+      11460,
+      11485
+     ],
+     [
+      11870,
+      11935
+     ],
+     [
+      12005,
+      12115
+     ],
+     [
+      12215,
+      12225
+     ],
+     [
+      12490,
+      12600
+     ],
+     [
+      12670,
+      12775
+     ],
+     [
+      12905,
+      12930
+     ],
+     [
+      13045,
+      13100
+     ],
+     [
+      15870,
+      15895
+     ],
+     [
+      16255,
+      16340
+     ],
+     [
+      16365,
+      16415
+     ],
+     [
+      19000,
+      19025
+     ],
+     [
+      19210,
+      19255
+     ],
+     [
+      20430,
+      20440
+     ],
+     [
+      20475,
+      20500
+     ],
+     [
+      21640,
+      21785
+     ]
+    ]
+   },
+   {
+    "label": "erythema",
+    "saurin": "P1",
+    "repo_finding_type": "erythema",
+    "n_events": 15,
+    "n_pos_frames": 818,
+    "frames": [
+     [
+      11340,
+      12775
+     ],
+     [
+      12810,
+      14040
+     ],
+     [
+      14685,
+      14745
+     ],
+     [
+      15175,
+      15185
+     ],
+     [
+      15420,
+      15445
+     ],
+     [
+      15515,
+      15530
+     ],
+     [
+      15555,
+      15585
+     ],
+     [
+      16305,
+      16345
+     ],
+     [
+      16390,
+      16415
+     ],
+     [
+      19000,
+      19025
+     ],
+     [
+      19210,
+      19255
+     ],
+     [
+      20430,
+      20500
+     ],
+     [
+      35500,
+      36110
+     ],
+     [
+      50075,
+      50120
+     ],
+     [
+      57355,
+      57705
+     ]
+    ]
+   },
+   {
+    "label": "IBD",
+    "saurin": "P1",
+    "repo_finding_type": "other",
+    "n_events": 10,
+    "n_pos_frames": 792,
+    "frames": [
+     [
+      11340,
+      12775
+     ],
+     [
+      12810,
+      14040
+     ],
+     [
+      14685,
+      14745
+     ],
+     [
+      16400,
+      16415
+     ],
+     [
+      19000,
+      19025
+     ],
+     [
+      19210,
+      19255
+     ],
+     [
+      20430,
+      20500
+     ],
+     [
+      35475,
+      36110
+     ],
+     [
+      50075,
+      50120
+     ],
+     [
+      57355,
+      57705
+     ]
+    ]
+   },
+   {
+    "label": "blood",
+    "saurin": "P2",
+    "repo_finding_type": "bleeding",
+    "n_events": 3,
+    "n_pos_frames": 187,
+    "frames": [
+     [
+      11345,
+      11365
+     ],
+     [
+      35505,
+      36110
+     ],
+     [
+      57410,
+      57705
+     ]
+    ]
+   },
+   {
+    "label": "hematin",
+    "saurin": "P2",
+    "repo_finding_type": "bleeding",
+    "n_events": 2,
+    "n_pos_frames": 126,
+    "frames": [
+     [
+      34805,
+      34820
+     ],
+     [
+      35505,
+      36110
+     ]
+    ]
+   }
+  ]
+ },
+ "study_labels": [
+  "IBD",
+  "blood",
+  "erythema",
+  "hematin",
+  "polyp"
+ ],
+ "study_saurin_max": "P2"
+}

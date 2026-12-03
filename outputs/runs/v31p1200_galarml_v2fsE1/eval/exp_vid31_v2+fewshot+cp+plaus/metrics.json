@@ -1,0 +1,536 @@
+{
+ "run": "v31p1200_galarml_v2fsE1",
+ "video": 31,
+ "model": "gpt-4.1-mini",
+ "source_run": "v31p1200_gpt-4.1-mini_galar_blurp10",
+ "max_rows": 1200,
+ "blur": "p10",
+ "coverage": {
+  "frames": 1200,
+  "kept": 345,
+  "represented": 735,
+  "blurry": 120
+ },
+ "per_label": [
+  {
+   "label": "ulcer",
+   "tier": "P2",
+   "gt_events": 1,
+   "gt_pos_frames": 7,
+   "gt_pos_frames_kept": 1,
+   "gt_sections": "stomach",
+   "gpt_frames_kept": 11,
+   "gpt_episodes": 9,
+   "gpt_sections": "stomach",
+   "frame_tp": 0,
+   "frame_fp": 11,
+   "frame_fn": 1,
+   "frame_precision": 0.0,
+   "frame_recall": 0.0,
+   "gt_events_seen": 1,
+   "gt_events_detected": 0,
+   "event_recall": 0.0,
+   "gpt_episodes_matching_gt": 0,
+   "gpt_false_episodes": 9,
+   "episode_precision": 0.0
+  },
+  {
+   "label": "polyp",
+   "tier": "P2",
+   "gt_events": 1,
+   "gt_pos_frames": 3,
+   "gt_pos_frames_kept": 0,
+   "gt_sections": "stomach",
+   "gpt_frames_kept": 2,
+   "gpt_episodes": 2,
+   "gpt_sections": "stomach",
+   "frame_tp": 0,
+   "frame_fp": 2,
+   "frame_fn": 0,
+   "frame_precision": 0.0,
+   "frame_recall": null,
+   "gt_events_seen": 1,
+   "gt_events_detected": 0,
+   "event_recall": 0.0,
+   "gpt_episodes_matching_gt": 0,
+   "gpt_false_episodes": 2,
+   "episode_precision": 0.0
+  },
+  {
+   "label": "erythema",
+   "tier": "P1",
+   "gt_events": 0,
+   "gt_pos_frames": 0,
+   "gt_pos_frames_kept": 0,
+   "gt_sections": "",
+   "gpt_frames_kept": 139,
+   "gpt_episodes": 51,
+   "gpt_sections": "stomach",
+   "frame_tp": 0,
+   "frame_fp": 139,
+   "frame_fn": 0,
+   "frame_precision": 0.0,
+   "frame_recall": null,
+   "gt_events_seen": 0,
+   "gt_events_detected": 0,
+   "event_recall": null,
+   "gpt_episodes_matching_gt": 0,
+   "gpt_false_episodes": 51,
+   "episode_precision": 0.0
+  },
+  {
+   "label": "erosion",
+   "tier": "P1",
+   "gt_events": 8,
+   "gt_pos_frames": 53,
+   "gt_pos_frames_kept": 9,
+   "gt_sections": "stomach",
+   "gpt_frames_kept": 7,
+   "gpt_episodes": 7,
+   "gpt_sections": "stomach",
+   "frame_tp": 0,
+   "frame_fp": 7,
+   "frame_fn": 9,
+   "frame_precision": 0.0,
+   "frame_recall": 0.0,
+   "gt_events_seen": 8,
+   "gt_events_detected": 0,
+   "event_recall": 0.0,
+   "gpt_episodes_matching_gt": 0,
+   "gpt_false_episodes": 7,
+   "episode_precision": 0.0
+  },
+  {
+   "label": "foreign body",
+   "tier": "P0",
+   "gt_events": 0,
+   "gt_pos_frames": 0,
+   "gt_pos_frames_kept": 0,
+   "gt_sections": "",
+   "gpt_frames_kept": 4,
+   "gpt_episodes": 4,
+   "gpt_sections": "stomach",
+   "frame_tp": 0,
+   "frame_fp": 4,
+   "frame_fn": 0,
+   "frame_precision": 0.0,
+   "frame_recall": null,
+   "gt_events_seen": 0,
+   "gt_events_detected": 0,
+   "event_recall": null,
+   "gpt_episodes_matching_gt": 0,
+   "gpt_false_episodes": 4,
+   "episode_precision": 0.0
+  },
+  {
+   "label": "cancer",
+   "tier": "P2",
+   "gt_events": 0,
+   "gt_pos_frames": 0,
+   "gt_pos_frames_kept": 0,
+   "gt_sections": "",
+   "gpt_frames_kept": 4,
+   "gpt_episodes": 5,
+   "gpt_sections": "stomach",
+   "frame_tp": 0,
+   "frame_fp": 4,
+   "frame_fn": 0,
+   "frame_precision": 0.0,
+   "frame_recall": null,
+   "gt_events_seen": 0,
+   "gt_events_detected": 0,
+   "event_recall": null,
+   "gpt_episodes_matching_gt": 0,
+   "gpt_false_episodes": 5,
+   "episode_precision": 0.0
+  },
+  {
+   "label": "_any",
+   "tier": "-",
+   "gt_events": 9,
+   "gt_pos_frames": 63,
+   "gt_pos_frames_kept": 10,
+   "gt_sections": "stomach",
+   "gpt_frames_kept": 162,
+   "gpt_episodes": 52,
+   "gpt_sections": "stomach",
+   "frame_tp": 7,
+   "frame_fp": 155,
+   "frame_fn": 3,
+   "frame_precision": 0.043209876543209874,
+   "frame_recall": 0.7,
+   "gt_events_seen": 9,
+   "gt_events_detected": 5,
+   "event_recall": 0.5555555555555556,
+   "gpt_episodes_matching_gt": 8,
+   "gpt_false_episodes": 44,
+   "episode_precision": 0.15384615384615385
+  }
+ ],
+ "any_frame": {
+  "kept_frames": 345,
+  "tp": 7,
+  "fp": 155,
+  "fn": 3,
+  "tn": 180,
+  "sensitivity": 0.7,
+  "specificity": 0.5373134328358209,
+  "ppv": 0.043209876543209874,
+  "npv": 0.9836065573770492,
+  "accuracy": 0.5420289855072464,
+  "all_normal_baseline_accuracy": 0.9710144927536232,
+  "gt_abnormal_frames_kept": 10,
+  "gpt_abnormal_frames_kept": 162,
+  "false_positive_frames_per_1000_kept": 449.27536231884056
+ },
+ "tiers": {
+  "P0": {
+   "gt_events": 0,
+   "detected": 0,
+   "event_recall": null,
+   "gpt_episodes": 4,
+   "gpt_false_episodes": 4
+  },
+  "P1": {
+   "gt_events": 8,
+   "detected": 0,
+   "event_recall": 0.0,
+   "gpt_episodes": 58,
+   "gpt_false_episodes": 58
+  },
+  "P2": {
+   "gt_events": 2,
+   "detected": 0,
+   "event_recall": 0.0,
+   "gpt_episodes": 16,
+   "gpt_false_episodes": 16
+  }
+ },
+ "study": {
+  "any_frame": {
+   "tp": 3,
+   "fp": 3,
+   "fn": 0,
+   "precision": 0.5,
+   "recall": 1.0,
+   "f1": 0.6666666666666666,
+   "gt": [
+    "erosion",
+    "polyp",
+    "ulcer"
+   ],
+   "gpt": [
+    "cancer",
+    "erosion",
+    "erythema",
+    "foreign body",
+    "polyp",
+    "ulcer"
+   ],
+   "missed": [],
+   "not_in_gt": [
+    "cancer",
+    "erythema",
+    "foreign body"
+   ]
+  },
+  "min_3_frames": {
+   "tp": 2,
+   "fp": 3,
+   "fn": 1,
+   "precision": 0.4,
+   "recall": 0.6666666666666666,
+   "f1": 0.5,
+   "gt": [
+    "erosion",
+    "polyp",
+    "ulcer"
+   ],
+   "gpt": [
+    "cancer",
+    "erosion",
+    "erythema",
+    "foreign body",
+    "ulcer"
+   ],
+   "missed": [
+    "polyp"
+   ],
+   "not_in_gt": [
+    "cancer",
+    "erythema",
+    "foreign body"
+   ]
+  }
+ },
+ "pairs": {
+  "gpt_section": {
+   "tp": 3,
+   "fp": 3,
+   "fn": 0,
+   "precision": 0.5,
+   "recall": 1.0,
+   "f1": 0.6666666666666666,
+   "gt": [
+    "stomach: erosion",
+    "stomach: polyp",
+    "stomach: ulcer"
+   ],
+   "gpt": [
+    "stomach: cancer",
+    "stomach: erosion",
+    "stomach: erythema",
+    "stomach: foreign body",
+    "stomach: polyp",
+    "stomach: ulcer"
+   ],
+   "missed": [],
+   "not_in_gt": [
+    "stomach: cancer",
+    "stomach: erythema",
+    "stomach: foreign body"
+   ]
+  },
+  "gt_section": {
+   "tp": 3,
+   "fp": 6,
+   "fn": 0,
+   "precision": 0.3333333333333333,
+   "recall": 1.0,
+   "f1": 0.5,
+   "gt": [
+    "stomach: erosion",
+    "stomach: polyp",
+    "stomach: ulcer"
+   ],
+   "gpt": [
+    "esophagus: foreign body",
+    "mouth: erosion",
+    "mouth: polyp",
+    "stomach: cancer",
+    "stomach: erosion",
+    "stomach: erythema",
+    "stomach: foreign body",
+    "stomach: polyp",
+    "stomach: ulcer"
+   ],
+   "missed": [],
+   "not_in_gt": [
+    "esophagus: foreign body",
+    "mouth: erosion",
+    "mouth: polyp",
+    "stomach: cancer",
+    "stomach: erythema",
+    "stomach: foreign body"
+   ]
+  }
+ },
+ "anatomy": {
+  "frame_accuracy": 0.9768115942028985,
+  "per_section": {
+   "mouth": {
+    "tp": 0,
+    "fp": 0,
+    "fn": 6,
+    "precision": null,
+    "recall": 0.0,
+    "f1": null,
+    "gt_kept_frames": 6,
+    "gpt_kept_frames": 0
+   },
+   "esophagus": {
+    "tp": 1,
+    "fp": 0,
+    "fn": 2,
+    "precision": 1.0,
+    "recall": 0.3333333333333333,
+    "f1": 0.5,
+    "gt_kept_frames": 3,
+    "gpt_kept_frames": 1
+   },
+   "stomach": {
+    "tp": 336,
+    "fp": 8,
+    "fn": 0,
+    "precision": 0.9767441860465116,
+    "recall": 1.0,
+    "f1": 0.988235294117647,
+    "gt_kept_frames": 336,
+    "gpt_kept_frames": 344
+   },
+   "small intestine": {
+    "tp": 0,
+    "fp": 0,
+    "fn": 0,
+    "precision": null,
+    "recall": null,
+    "f1": null,
+    "gt_kept_frames": 0,
+    "gpt_kept_frames": 0
+   },
+   "colon": {
+    "tp": 0,
+    "fp": 0,
+    "fn": 0,
+    "precision": null,
+    "recall": null,
+    "f1": null,
+    "gt_kept_frames": 0,
+    "gpt_kept_frames": 0
+   }
+  },
+  "confusion": {
+   "mouth": {
+    "mouth": 0,
+    "esophagus": 0,
+    "stomach": 6,
+    "small intestine": 0,
+    "colon": 0
+   },
+   "esophagus": {
+    "mouth": 0,
+    "esophagus": 1,
+    "stomach": 2,
+    "small intestine": 0,
+    "colon": 0
+   },
+   "stomach": {
+    "mouth": 0,
+    "esophagus": 0,
+    "stomach": 336,
+    "small intestine": 0,
+    "colon": 0
+   },
+   "small intestine": {
+    "mouth": 0,
+    "esophagus": 0,
+    "stomach": 0,
+    "small intestine": 0,
+    "colon": 0
+   },
+   "colon": {
+    "mouth": 0,
+    "esophagus": 0,
+    "stomach": 0,
+    "small intestine": 0,
+    "colon": 0
+   }
+  },
+  "entry_row_gt": {
+   "mouth": 0,
+   "esophagus": 6,
+   "stomach": 9,
+   "small intestine": null,
+   "colon": null
+  },
+  "entry_row_gpt": {
+   "mouth": null,
+   "esophagus": null,
+   "stomach": 0,
+   "small intestine": null,
+   "colon": null
+  },
+  "entry_abs_err": {
+   "mouth": null,
+   "esophagus": null,
+   "stomach": 9,
+   "small intestine": null,
+   "colon": null
+  },
+  "sections_visited_gt": [
+   "mouth",
+   "esophagus",
+   "stomach"
+  ],
+  "sections_visited_gpt": [
+   "esophagus",
+   "stomach"
+  ]
+ },
+ "reports": {
+  "gt": {
+   "video": 31,
+   "sections": [
+    {
+     "section": "stomach",
+     "repo_segments": [
+      "stomach"
+     ],
+     "lines": [
+      "Ulceration in 1 episode (frames 3,620-3,650; 7 positive frames; Saurin P2).",
+      "Polypoid lesion in 1 episode (frames 5,295-5,305; 3 positive frames; Saurin P2).",
+      "Erosion in 8 episodes (frames 2,795-5,320; 53 positive frames; Saurin P1)."
+     ]
+    }
+   ],
+   "impression": "Findings by bleeding potential - P2: polyp (stomach), ulcer (stomach); P1: erosion (stomach). Partial recording: first 1,200 stored frames only.",
+   "recommendation": "",
+   "study_labels": [
+    "erosion",
+    "polyp",
+    "ulcer"
+   ],
+   "study_saurin_max": "P2"
+  },
+  "gpt": {
+   "video": 31,
+   "sections": [
+    {
+     "section": "stomach",
+     "repo_segments": [
+      "stomach"
+     ],
+     "lines": [
+      "Ulceration in 9 episodes (frames 175-3,590; 16 positive frames; Saurin P2).",
+      "Mass lesion suspicious for neoplasia in 5 episodes (frames 2,085-5,415; 18 positive frames; Saurin P2).",
+      "Polypoid lesion in 2 episodes (frames 85-5,100; 4 positive frames; Saurin P2).",
+      "Erythema in 51 episodes (frames 90-6,025; 421 positive frames; Saurin P1).",
+      "Erosion in 7 episodes (frames 70-5,720; 10 positive frames; Saurin P1).",
+      "Foreign body in 4 episodes (frames 105-2,920; 8 positive frames; Saurin P0)."
+     ]
+    }
+   ],
+   "impression": "Findings by bleeding potential - P2: cancer (stomach), polyp (stomach), ulcer (stomach); P1: erosion (stomach), erythema (stomach); P0: foreign body (stomach). Partial recording: first 1,200 stored frames only.",
+   "recommendation": "",
+   "study_labels": [
+    "cancer",
+    "erosion",
+    "erythema",
+    "foreign body",
+    "polyp",
+    "ulcer"
+   ],
+   "study_saurin_max": "P2"
+  }
+ },
+ "cost": {
+  "calls": 345,
+  "failed": 0,
+  "prompt_tokens": 1306170,
+  "completion_tokens": 16564,
+  "cost_usd": 0.30839
+ },
+ "post": {
+  "anatomy": "colour_cp",
+  "section_plausible": true
+ },
+ "headline": {
+  "gt_events": 10,
+  "events_found_right_label": 0,
+  "event_recall": 0.0,
+  "gpt_episodes": 78,
+  "gpt_episodes_matching": 0,
+  "episode_precision": 0.0,
+  "event_f1": 0.0,
+  "any_sens": 0.7,
+  "any_spec": 0.5373134328358209,
+  "any_ppv": 0.043209876543209874,
+  "flagged_frames": 162,
+  "gt_abnormal_frames": 10,
+  "study_precision": 0.5,
+  "study_recall": 1.0,
+  "pair_f1_gtsec": 0.5,
+  "anatomy_acc": 0.9768115942028985,
+  "cost_usd": 0.30839
+ }
+}

@@ -1,0 +1,47 @@
+{
+ "video": 59,
+ "sections": [
+  {
+   "section": "stomach",
+   "repo_segments": [
+    "stomach"
+   ],
+   "lines": [
+    "Luminal blood in 1 episode (frames 1,848-1,853; 6 positive frames; Saurin P2)."
+   ]
+  },
+  {
+   "section": "small intestine",
+   "repo_segments": [
+    "duodenum",
+    "jejunum",
+    "ileum"
+   ],
+   "lines": [
+    "Luminal blood in 92 episodes (frames 8,559-24,584; 10412 positive frames; Saurin P2)."
+   ]
+  },
+  {
+   "section": "colon",
+   "repo_segments": [
+    "cecum",
+    "ascending_colon",
+    "transverse_colon",
+    "descending_colon",
+    "sigmoid_colon",
+    "rectum"
+   ],
+   "lines": [
+    "Luminal blood in 82 episodes (frames 26,242-130,287; 40896 positive frames; Saurin P2).",
+    "Hematin (digested blood) in 21 episodes (frames 91,509-111,376; 10700 positive frames; Saurin P2)."
+   ]
+  }
+ ],
+ "impression": "Findings by bleeding potential - P2: blood (colon), blood (small intestine), blood (stomach), hematin (colon). Complete study: capsule reached the colon. Gastric transit 8,374 frames (6.4% of recording); small-bowel transit 17,199 frames (13.2%).",
+ "recommendation": "",
+ "study_labels": [
+  "blood",
+  "hematin"
+ ],
+ "study_saurin_max": "P2"
+}

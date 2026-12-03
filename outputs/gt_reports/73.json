@@ -1,0 +1,36 @@
+{
+ "video": 73,
+ "sections": [
+  {
+   "section": "stomach",
+   "repo_segments": [
+    "stomach"
+   ],
+   "lines": [
+    "Polypoid lesion in 4 episodes (frames 18,185-18,515; 17 positive frames; Saurin P2).",
+    "Erosion in 32 episodes (frames 955-18,740; 576 positive frames; Saurin P1)."
+   ]
+  },
+  {
+   "section": "small intestine",
+   "repo_segments": [
+    "duodenum",
+    "jejunum",
+    "ileum"
+   ],
+   "lines": [
+    "Polypoid lesion in 1 episode (frame 27,200; 1 positive frames; Saurin P2).",
+    "Erosion in 22 episodes (frames 21,550-26,630; 320 positive frames; Saurin P1).",
+    "Erythema in 6 episodes (frames 26,250-27,195; 40 positive frames; Saurin P1)."
+   ]
+  }
+ ],
+ "impression": "Findings by bleeding potential - P2: polyp (small intestine), polyp (stomach); P1: erosion (small intestine), erosion (stomach), erythema (small intestine). Incomplete study: capsule did not reach the colon. Gastric transit 3,743 frames (68.6% of recording).",
+ "recommendation": "",
+ "study_labels": [
+  "erosion",
+  "erythema",
+  "polyp"
+ ],
+ "study_saurin_max": "P2"
+}

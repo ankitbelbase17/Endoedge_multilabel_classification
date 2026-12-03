@@ -1,0 +1,93 @@
+{
+ "video": 72,
+ "system": "PillCam SB3",
+ "split": "test",
+ "n_frames": 13286,
+ "event_gap_rows": 3,
+ "sections_visited": [
+  "mouth",
+  "esophagus",
+  "stomach",
+  "small intestine",
+  "colon"
+ ],
+ "reached_colon": true,
+ "transit_rows": {
+  "gastric": 261,
+  "small_bowel": 9095
+ },
+ "landmarks_first_frame": {
+  "z-line": null,
+  "pylorus": null,
+  "ampulla of vater": null,
+  "ileocecal valve": 47005
+ },
+ "findings_by_section": {
+  "stomach": [
+   {
+    "label": "erythema",
+    "saurin": "P1",
+    "repo_finding_type": "erythema",
+    "n_events": 2,
+    "n_pos_frames": 9,
+    "frames": [
+     [
+      1065,
+      1070
+     ],
+     [
+      1130,
+      1175
+     ]
+    ]
+   }
+  ],
+  "small intestine": [
+   {
+    "label": "erythema",
+    "saurin": "P1",
+    "repo_finding_type": "erythema",
+    "n_events": 8,
+    "n_pos_frames": 43,
+    "frames": [
+     [
+      2585,
+      2700
+     ],
+     [
+      4550,
+      4555
+     ],
+     [
+      4760,
+      4760
+     ],
+     [
+      5385,
+      5390
+     ],
+     [
+      5455,
+      5455
+     ],
+     [
+      8825,
+      8835
+     ],
+     [
+      34590,
+      34610
+     ],
+     [
+      36505,
+      36530
+     ]
+    ]
+   }
+  ]
+ },
+ "study_labels": [
+  "erythema"
+ ],
+ "study_saurin_max": "P1"
+}

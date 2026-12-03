@@ -1,0 +1,13 @@
+[{"name":"v1","run":"v1p1200_galarml_v1"},
+ {"name":"names","run":"v1p1200_galarml_names"},
+ {"name":"report","run":"v1p1200_galarml_report"},
+ {"name":"v2","run":"v1p1200_galarml_v2"},
+ {"name":"v1|anat:window15","run":"v1p1200_galarml_v1","post":{"anatomy":"window","anatomy_window":15}},
+ {"name":"v1|anat:monotone(probs)","run":"v1p1200_galarml_v1","post":{"anatomy":"monotone"}},
+ {"name":"names|anat:monotone(probs)","run":"v1p1200_galarml_names","post":{"anatomy":"monotone"}},
+ {"name":"report|anat:cues","run":"v1p1200_galarml_report","post":{"anatomy":"cues"}},
+ {"name":"report|anat:cues+window15","run":"v1p1200_galarml_report","post":{"anatomy":"cues+window","anatomy_window":15}},
+ {"name":"report|anat:cues+monotone","run":"v1p1200_galarml_report","post":{"anatomy":"cues+monotone"}},
+ {"name":"v1|anat:wincall","run":"v1p1200_galarml_v1","post":{"anatomy_source":"v1p1200_anatw8s4"},"extra_runs":["v1p1200_anatw8s4"]},
+ {"name":"v1|anat:wincall+monotone","run":"v1p1200_galarml_v1","post":{"anatomy_source":"v1p1200_anatw8s4","anatomy":"monotone"},"extra_runs":["v1p1200_anatw8s4"]},
+ {"name":"v1|anat:wincall+window15","run":"v1p1200_galarml_v1","post":{"anatomy_source":"v1p1200_anatw8s4","anatomy":"window","anatomy_window":15},"extra_runs":["v1p1200_anatw8s4"]}]

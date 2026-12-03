@@ -1,0 +1,133 @@
+{
+ "video": 14,
+ "system": "PillCam COLON2",
+ "split": "trainval",
+ "n_frames": 5375,
+ "event_gap_rows": 3,
+ "sections_visited": [
+  "mouth",
+  "esophagus",
+  "stomach",
+  "small intestine",
+  "colon"
+ ],
+ "reached_colon": true,
+ "transit_rows": {
+  "gastric": 149,
+  "small_bowel": 1758
+ },
+ "landmarks_first_frame": {
+  "z-line": null,
+  "pylorus": 470,
+  "ampulla of vater": null,
+  "ileocecal valve": 9680
+ },
+ "findings_by_section": {
+  "small intestine": [
+   {
+    "label": "angiectasia",
+    "saurin": "P2",
+    "repo_finding_type": "other",
+    "n_events": 10,
+    "n_pos_frames": 43,
+    "frames": [
+     [
+      2165,
+      2180
+     ],
+     [
+      3265,
+      3270
+     ],
+     [
+      3905,
+      3905
+     ],
+     [
+      4870,
+      4885
+     ],
+     [
+      5095,
+      5110
+     ],
+     [
+      5180,
+      5180
+     ],
+     [
+      5425,
+      5495
+     ],
+     [
+      5520,
+      5560
+     ],
+     [
+      5610,
+      5615
+     ],
+     [
+      9665,
+      9695
+     ]
+    ]
+   },
+   {
+    "label": "ulcer",
+    "saurin": "P2",
+    "repo_finding_type": "ulcer",
+    "n_events": 3,
+    "n_pos_frames": 58,
+    "frames": [
+     [
+      9230,
+      9320
+     ],
+     [
+      9435,
+      9605
+     ],
+     [
+      9650,
+      9670
+     ]
+    ]
+   }
+  ],
+  "colon": [
+   {
+    "label": "angiectasia",
+    "saurin": "P2",
+    "repo_finding_type": "other",
+    "n_events": 1,
+    "n_pos_frames": 18,
+    "frames": [
+     [
+      9750,
+      9835
+     ]
+    ]
+   },
+   {
+    "label": "polyp",
+    "saurin": "P2",
+    "repo_finding_type": "polyp",
+    "n_events": 1,
+    "n_pos_frames": 75,
+    "frames": [
+     [
+      16685,
+      17060
+     ]
+    ]
+   }
+  ]
+ },
+ "study_labels": [
+  "angiectasia",
+  "polyp",
+  "ulcer"
+ ],
+ "study_saurin_max": "P2"
+}

@@ -1,0 +1,6 @@
+section,videos_present,frames_total,frames_per_video_median,frames_per_video_q1,frames_per_video_q3,videos_le_6_frames,first_visit_median_len
+mouth,65,2009,13.0,5.0,23.0,23,13.0
+esophagus,65,2257,13.0,5.0,22.0,22,12.0
+stomach,75,254994,917.0,350.0,2471.0,1,815.0
+small intestine,80,1375918,10784.0,6517.75,21603.0,0,9251.0
+colon,71,1878361,4099.0,1506.0,50162.5,0,4099.0

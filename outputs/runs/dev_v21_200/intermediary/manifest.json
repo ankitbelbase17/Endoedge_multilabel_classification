@@ -1,0 +1,38 @@
+[
+ {
+  "file": "stomach_000035.jpg",
+  "landmark": "stomach",
+  "galar_frame": 35,
+  "finding_type": "foreign_body",
+  "label": "Peeling mucosal layer",
+  "description": "There is a visible peeling or sloughing of the mucosal layer in the stomach.",
+  "confidence": 0.85
+ },
+ {
+  "file": "stomach_000045.jpg",
+  "landmark": "stomach",
+  "galar_frame": 45,
+  "finding_type": "erosion",
+  "label": "Gastric mucosal erosion",
+  "description": "There is a visible mucosal erosion with irregularity and loss of surface integrity in the gastric mucosa.",
+  "confidence": 0.85
+ },
+ {
+  "file": "stomach_000100.jpg",
+  "landmark": "stomach",
+  "galar_frame": 100,
+  "finding_type": "foreign_body",
+  "label": "White foreign material",
+  "description": "There is a presence of white, shiny foreign material adherent to the gastric mucosa.",
+  "confidence": 0.95
+ },
+ {
+  "file": "stomach_000835.jpg",
+  "landmark": "stomach",
+  "galar_frame": 835,
+  "finding_type": "ulcer",
+  "label": "Gastric ulcer with white exudate",
+  "description": "There is a round mucosal defect with a white exudate covering, consistent with an ulcer in the stomach.",
+  "confidence": 0.95
+ }
+]

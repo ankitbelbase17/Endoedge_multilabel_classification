@@ -1,0 +1,8 @@
+label,category,tier,section,start_frame,end_frame,n_pos,kept,kept_or_represented,flagged_any,flagged_type,flagged_via_rep,observed,cited,first_flag_offset
+blood,bleeding sign,P2,small intestine,4055,4075,5,True,True,False,False,False,False,False,
+blood,bleeding sign,P2,small intestine,7970,7995,6,True,True,True,False,True,False,False,5.0
+blood,bleeding sign,P2,small intestine,8940,8945,2,True,True,True,False,True,False,False,0.0
+erosion,erosion,P1,stomach,325,330,2,True,True,True,False,True,True,True,1.0
+erosion,erosion,P1,stomach,360,360,1,True,True,True,False,True,True,True,0.0
+erosion,erosion,P1,stomach,855,865,3,True,True,True,False,True,False,False,1.0
+lymphangioectasis,lymphangiectasia,P0,small intestine,8940,8945,2,True,True,True,False,True,False,False,0.0

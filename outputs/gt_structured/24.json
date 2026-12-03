@@ -1,0 +1,174 @@
+{
+ "video": 24,
+ "system": "PillCam SB3",
+ "split": "trainval",
+ "n_frames": 13418,
+ "event_gap_rows": 3,
+ "sections_visited": [
+  "mouth",
+  "esophagus",
+  "stomach",
+  "small intestine",
+  "colon"
+ ],
+ "reached_colon": true,
+ "transit_rows": {
+  "gastric": 642,
+  "small_bowel": 11730
+ },
+ "landmarks_first_frame": {
+  "z-line": null,
+  "pylorus": null,
+  "ampulla of vater": null,
+  "ileocecal valve": 62310
+ },
+ "findings_by_section": {
+  "small intestine": [
+   {
+    "label": "angiectasia",
+    "saurin": "P2",
+    "repo_finding_type": "other",
+    "n_events": 33,
+    "n_pos_frames": 214,
+    "frames": [
+     [
+      3780,
+      3780
+     ],
+     [
+      6485,
+      6500
+     ],
+     [
+      6690,
+      6690
+     ],
+     [
+      6810,
+      6815
+     ],
+     [
+      6990,
+      7000
+     ],
+     [
+      7365,
+      7400
+     ],
+     [
+      8035,
+      8115
+     ],
+     [
+      8165,
+      8165
+     ],
+     [
+      8865,
+      8900
+     ],
+     [
+      11635,
+      11680
+     ],
+     [
+      12720,
+      12780
+     ],
+     [
+      13085,
+      13095
+     ],
+     [
+      14250,
+      14265
+     ],
+     [
+      15530,
+      15545
+     ],
+     [
+      27060,
+      27085
+     ],
+     [
+      27555,
+      27640
+     ],
+     [
+      27670,
+      27670
+     ],
+     [
+      27835,
+      27860
+     ],
+     [
+      27995,
+      28010
+     ],
+     [
+      28055,
+      28060
+     ],
+     [
+      28100,
+      28110
+     ],
+     [
+      28140,
+      28235
+     ],
+     [
+      28455,
+      28475
+     ],
+     [
+      30305,
+      30355
+     ],
+     [
+      32175,
+      32200
+     ],
+     [
+      32230,
+      32265
+     ],
+     [
+      36015,
+      36065
+     ],
+     [
+      37960,
+      37985
+     ],
+     [
+      38010,
+      38040
+     ],
+     [
+      38065,
+      38080
+     ],
+     [
+      43500,
+      43515
+     ],
+     [
+      46505,
+      46565
+     ],
+     [
+      51630,
+      51645
+     ]
+    ]
+   }
+  ]
+ },
+ "study_labels": [
+  "angiectasia"
+ ],
+ "study_saurin_max": "P2"
+}

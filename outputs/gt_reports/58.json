@@ -1,0 +1,54 @@
+{
+ "video": 58,
+ "sections": [
+  {
+   "section": "stomach",
+   "repo_segments": [
+    "stomach"
+   ],
+   "lines": [
+    "Luminal blood in 2 episodes (frames 1,285-1,331; 39 positive frames; Saurin P2).",
+    "Erosion in 17 episodes (frames 90-1,405; 403 positive frames; Saurin P1).",
+    "Erythema in 7 episodes (frames 143-564; 37 positive frames; Saurin P1)."
+   ]
+  },
+  {
+   "section": "small intestine",
+   "repo_segments": [
+    "duodenum",
+    "jejunum",
+    "ileum"
+   ],
+   "lines": [
+    "Luminal blood in 126 episodes (frames 2,488-26,681; 1165 positive frames; Saurin P2).",
+    "Angiectasia in 27 episodes (frames 2,768-26,359; 160 positive frames; Saurin P2).",
+    "Erosion in 5 episodes (frames 1,508-1,705; 28 positive frames; Saurin P1)."
+   ]
+  },
+  {
+   "section": "colon",
+   "repo_segments": [
+    "cecum",
+    "ascending_colon",
+    "transverse_colon",
+    "descending_colon",
+    "sigmoid_colon",
+    "rectum"
+   ],
+   "lines": [
+    "Luminal blood in 21 episodes (frames 45,331-128,703; 1697 positive frames; Saurin P2).",
+    "Angiectasia in 1 episode (frames 35,352-35,355; 4 positive frames; Saurin P2).",
+    "Erosion in 13 episodes (frames 48,602-49,229; 376 positive frames; Saurin P1)."
+   ]
+  }
+ ],
+ "impression": "Findings by bleeding potential - P2: angiectasia (colon), angiectasia (small intestine), blood (colon), blood (small intestine), blood (stomach); P1: erosion (colon), erosion (small intestine), erosion (stomach), erythema (stomach). Complete study: capsule reached the colon. Gastric transit 1,451 frames (1.1% of recording); small-bowel transit 28,138 frames (21.5%).",
+ "recommendation": "",
+ "study_labels": [
+  "angiectasia",
+  "blood",
+  "erosion",
+  "erythema"
+ ],
+ "study_saurin_max": "P2"
+}

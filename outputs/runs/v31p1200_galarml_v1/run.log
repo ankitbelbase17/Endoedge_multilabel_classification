@@ -1,0 +1,6 @@
+2026-11-19 16:02:42,865 INFO    galar_ml: v31p1200_galarml_v1: 345 kept frames from v31p1200_gpt-4.1-mini_galar_blurp10
+2026-11-19 16:02:58,370 INFO    vlm: galar_read: 100/345 online calls done
+2026-11-19 16:03:12,198 INFO    vlm: galar_read: 200/345 online calls done
+2026-11-19 16:03:25,198 INFO    vlm: galar_read: 300/345 online calls done
+2026-11-19 16:03:31,793 INFO    vlm: galar_read: 345 calls, 0 failed, 358455+6977 tokens, $0.1545
+2026-11-19 16:03:31,830 INFO    galar_ml: done {'read': 345, 'failed': 0}; {'timings': {'vlm_call_online': {'calls': 345, 'total_s': 384.926, 'mean_s': 1.1157, 'max_s': 2.386}, 'read': {'calls': 1, 'total_s': 48.825, 'mean_s': 48.8251, 'max_s': 48.825}}, 'counters': {'cached_tokens_galar_read': 0.0, 'calls_galar_read': 345.0, 'failed_galar_read': 0.0, 'prompt_tokens_galar_read': 358455.0, 'completion_tokens_galar_read': 6977.0, 'cost_usd_galar_read': 0.15455, 'cost_usd_total': 0.15455}}

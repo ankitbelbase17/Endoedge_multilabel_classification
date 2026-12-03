@@ -1,0 +1,56 @@
+[
+{
+"order": 0,
+"row": 0,
+"galar_frame": 25,
+"jpeg": "C:\\Users\\acer\\galar_data\\jpeg\\21\\000025.jpg",
+"status": "success",
+"section": "esophagus",
+"findings": [],
+"p_any": 0.0,
+"section_probs": {
+"mouth": 0.002447723851598429,
+"esophagus": 0.678685984214461,
+"stomach": 0.13364119408927674,
+"small intestine": 0.15143531234826743,
+"colon": 0.033789785496396406
+},
+"first_label_probs": null
+},
+{
+"order": 1,
+"row": 1,
+"galar_frame": 30,
+"jpeg": "C:\\Users\\acer\\galar_data\\jpeg\\21\\000030.jpg",
+"status": "success",
+"section": "small intestine",
+"findings": [],
+"p_any": 0.0,
+"section_probs": {
+"mouth": 0.0,
+"esophagus": 0.023168777015248943,
+"stomach": 0.09163429067154838,
+"small intestine": 0.7672445221901311,
+"colon": 0.11795241012307173
+},
+"first_label_probs": null
+},
+{
+"order": 3,
+"row": 3,
+"galar_frame": 40,
+"jpeg": "C:\\Users\\acer\\galar_data\\jpeg\\21\\000040.jpg",
+"status": "success",
+"section": "small intestine",
+"findings": [],
+"p_any": 0.0,
+"section_probs": {
+"mouth": 0.0005222857937301717,
+"esophagus": 0.08783496505752444,
+"stomach": 0.03231267786067526,
+"small intestine": 0.5727559195806327,
+"colon": 0.30657415170743735
+},
+"first_label_probs": null
+}
+]

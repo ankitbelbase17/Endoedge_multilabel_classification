@@ -1,0 +1,585 @@
+{
+ "run": "v31p1200_galarml_v1",
+ "video": 31,
+ "model": "gpt-4.1-mini",
+ "source_run": "v31p1200_gpt-4.1-mini_galar_blurp10",
+ "max_rows": 1200,
+ "blur": "p10",
+ "coverage": {
+  "frames": 1200,
+  "kept": 345,
+  "represented": 735,
+  "blurry": 120
+ },
+ "per_label": [
+  {
+   "label": "ulcer",
+   "tier": "P2",
+   "gt_events": 1,
+   "gt_pos_frames": 7,
+   "gt_pos_frames_kept": 1,
+   "gt_sections": "stomach",
+   "gpt_frames_kept": 103,
+   "gpt_episodes": 46,
+   "gpt_sections": "stomach",
+   "frame_tp": 1,
+   "frame_fp": 102,
+   "frame_fn": 0,
+   "frame_precision": 0.009708737864077669,
+   "frame_recall": 1.0,
+   "gt_events_seen": 1,
+   "gt_events_detected": 1,
+   "event_recall": 1.0,
+   "gpt_episodes_matching_gt": 1,
+   "gpt_false_episodes": 45,
+   "episode_precision": 0.021739130434782608
+  },
+  {
+   "label": "polyp",
+   "tier": "P2",
+   "gt_events": 1,
+   "gt_pos_frames": 3,
+   "gt_pos_frames_kept": 0,
+   "gt_sections": "stomach",
+   "gpt_frames_kept": 1,
+   "gpt_episodes": 1,
+   "gpt_sections": "stomach",
+   "frame_tp": 0,
+   "frame_fp": 1,
+   "frame_fn": 0,
+   "frame_precision": 0.0,
+   "frame_recall": null,
+   "gt_events_seen": 1,
+   "gt_events_detected": 0,
+   "event_recall": 0.0,
+   "gpt_episodes_matching_gt": 0,
+   "gpt_false_episodes": 1,
+   "episode_precision": 0.0
+  },
+  {
+   "label": "blood",
+   "tier": "P2",
+   "gt_events": 0,
+   "gt_pos_frames": 0,
+   "gt_pos_frames_kept": 0,
+   "gt_sections": "",
+   "gpt_frames_kept": 1,
+   "gpt_episodes": 1,
+   "gpt_sections": "stomach",
+   "frame_tp": 0,
+   "frame_fp": 1,
+   "frame_fn": 0,
+   "frame_precision": 0.0,
+   "frame_recall": null,
+   "gt_events_seen": 0,
+   "gt_events_detected": 0,
+   "event_recall": null,
+   "gpt_episodes_matching_gt": 0,
+   "gpt_false_episodes": 1,
+   "episode_precision": 0.0
+  },
+  {
+   "label": "erythema",
+   "tier": "P1",
+   "gt_events": 0,
+   "gt_pos_frames": 0,
+   "gt_pos_frames_kept": 0,
+   "gt_sections": "",
+   "gpt_frames_kept": 139,
+   "gpt_episodes": 52,
+   "gpt_sections": "stomach",
+   "frame_tp": 0,
+   "frame_fp": 139,
+   "frame_fn": 0,
+   "frame_precision": 0.0,
+   "frame_recall": null,
+   "gt_events_seen": 0,
+   "gt_events_detected": 0,
+   "event_recall": null,
+   "gpt_episodes_matching_gt": 0,
+   "gpt_false_episodes": 52,
+   "episode_precision": 0.0
+  },
+  {
+   "label": "erosion",
+   "tier": "P1",
+   "gt_events": 8,
+   "gt_pos_frames": 53,
+   "gt_pos_frames_kept": 9,
+   "gt_sections": "stomach",
+   "gpt_frames_kept": 9,
+   "gpt_episodes": 9,
+   "gpt_sections": "stomach",
+   "frame_tp": 0,
+   "frame_fp": 9,
+   "frame_fn": 9,
+   "frame_precision": 0.0,
+   "frame_recall": 0.0,
+   "gt_events_seen": 8,
+   "gt_events_detected": 0,
+   "event_recall": 0.0,
+   "gpt_episodes_matching_gt": 0,
+   "gpt_false_episodes": 9,
+   "episode_precision": 0.0
+  },
+  {
+   "label": "foreign body",
+   "tier": "P0",
+   "gt_events": 0,
+   "gt_pos_frames": 0,
+   "gt_pos_frames_kept": 0,
+   "gt_sections": "",
+   "gpt_frames_kept": 7,
+   "gpt_episodes": 6,
+   "gpt_sections": "stomach",
+   "frame_tp": 0,
+   "frame_fp": 7,
+   "frame_fn": 0,
+   "frame_precision": 0.0,
+   "frame_recall": null,
+   "gt_events_seen": 0,
+   "gt_events_detected": 0,
+   "event_recall": null,
+   "gpt_episodes_matching_gt": 0,
+   "gpt_false_episodes": 6,
+   "episode_precision": 0.0
+  },
+  {
+   "label": "hematin",
+   "tier": "P2",
+   "gt_events": 0,
+   "gt_pos_frames": 0,
+   "gt_pos_frames_kept": 0,
+   "gt_sections": "",
+   "gpt_frames_kept": 8,
+   "gpt_episodes": 8,
+   "gpt_sections": "stomach",
+   "frame_tp": 0,
+   "frame_fp": 8,
+   "frame_fn": 0,
+   "frame_precision": 0.0,
+   "frame_recall": null,
+   "gt_events_seen": 0,
+   "gt_events_detected": 0,
+   "event_recall": null,
+   "gpt_episodes_matching_gt": 0,
+   "gpt_false_episodes": 8,
+   "episode_precision": 0.0
+  },
+  {
+   "label": "bleeding sign",
+   "tier": "P2",
+   "gt_events": 0,
+   "gt_pos_frames": 0,
+   "gt_pos_frames_kept": 0,
+   "gt_sections": "",
+   "gpt_frames_kept": 9,
+   "gpt_episodes": 9,
+   "gpt_sections": "stomach",
+   "frame_tp": 0,
+   "frame_fp": 9,
+   "frame_fn": 0,
+   "frame_precision": 0.0,
+   "frame_recall": null,
+   "gt_events_seen": 0,
+   "gt_events_detected": 0,
+   "event_recall": null,
+   "gpt_episodes_matching_gt": 0,
+   "gpt_false_episodes": 9,
+   "episode_precision": 0.0
+  },
+  {
+   "label": "_any",
+   "tier": "-",
+   "gt_events": 9,
+   "gt_pos_frames": 63,
+   "gt_pos_frames_kept": 10,
+   "gt_sections": "stomach",
+   "gpt_frames_kept": 256,
+   "gpt_episodes": 37,
+   "gpt_sections": "stomach",
+   "frame_tp": 9,
+   "frame_fp": 247,
+   "frame_fn": 1,
+   "frame_precision": 0.03515625,
+   "frame_recall": 0.9,
+   "gt_events_seen": 9,
+   "gt_events_detected": 9,
+   "event_recall": 1.0,
+   "gpt_episodes_matching_gt": 5,
+   "gpt_false_episodes": 32,
+   "episode_precision": 0.13513513513513514
+  }
+ ],
+ "any_frame": {
+  "kept_frames": 345,
+  "tp": 9,
+  "fp": 247,
+  "fn": 1,
+  "tn": 88,
+  "sensitivity": 0.9,
+  "specificity": 0.2626865671641791,
+  "ppv": 0.03515625,
+  "npv": 0.9887640449438202,
+  "accuracy": 0.2811594202898551,
+  "all_normal_baseline_accuracy": 0.9710144927536232,
+  "gt_abnormal_frames_kept": 10,
+  "gpt_abnormal_frames_kept": 256,
+  "false_positive_frames_per_1000_kept": 715.9420289855072
+ },
+ "tiers": {
+  "P0": {
+   "gt_events": 0,
+   "detected": 0,
+   "event_recall": null,
+   "gpt_episodes": 6,
+   "gpt_false_episodes": 6
+  },
+  "P1": {
+   "gt_events": 8,
+   "detected": 0,
+   "event_recall": 0.0,
+   "gpt_episodes": 61,
+   "gpt_false_episodes": 61
+  },
+  "P2": {
+   "gt_events": 2,
+   "detected": 1,
+   "event_recall": 0.5,
+   "gpt_episodes": 56,
+   "gpt_false_episodes": 55
+  }
+ },
+ "study": {
+  "any_frame": {
+   "tp": 3,
+   "fp": 4,
+   "fn": 0,
+   "precision": 0.42857142857142855,
+   "recall": 1.0,
+   "f1": 0.6,
+   "gt": [
+    "erosion",
+    "polyp",
+    "ulcer"
+   ],
+   "gpt": [
+    "blood",
+    "erosion",
+    "erythema",
+    "foreign body",
+    "hematin",
+    "polyp",
+    "ulcer"
+   ],
+   "missed": [],
+   "not_in_gt": [
+    "blood",
+    "erythema",
+    "foreign body",
+    "hematin"
+   ]
+  },
+  "min_3_frames": {
+   "tp": 2,
+   "fp": 3,
+   "fn": 1,
+   "precision": 0.4,
+   "recall": 0.6666666666666666,
+   "f1": 0.5,
+   "gt": [
+    "erosion",
+    "polyp",
+    "ulcer"
+   ],
+   "gpt": [
+    "erosion",
+    "erythema",
+    "foreign body",
+    "hematin",
+    "ulcer"
+   ],
+   "missed": [
+    "polyp"
+   ],
+   "not_in_gt": [
+    "erythema",
+    "foreign body",
+    "hematin"
+   ]
+  }
+ },
+ "pairs": {
+  "gpt_section": {
+   "tp": 3,
+   "fp": 4,
+   "fn": 0,
+   "precision": 0.42857142857142855,
+   "recall": 1.0,
+   "f1": 0.6,
+   "gt": [
+    "stomach: erosion",
+    "stomach: polyp",
+    "stomach: ulcer"
+   ],
+   "gpt": [
+    "stomach: blood",
+    "stomach: erosion",
+    "stomach: erythema",
+    "stomach: foreign body",
+    "stomach: hematin",
+    "stomach: polyp",
+    "stomach: ulcer"
+   ],
+   "missed": [],
+   "not_in_gt": [
+    "stomach: blood",
+    "stomach: erythema",
+    "stomach: foreign body",
+    "stomach: hematin"
+   ]
+  },
+  "gt_section": {
+   "tp": 3,
+   "fp": 6,
+   "fn": 0,
+   "precision": 0.3333333333333333,
+   "recall": 1.0,
+   "f1": 0.5,
+   "gt": [
+    "stomach: erosion",
+    "stomach: polyp",
+    "stomach: ulcer"
+   ],
+   "gpt": [
+    "esophagus: foreign body",
+    "mouth: erythema",
+    "stomach: blood",
+    "stomach: erosion",
+    "stomach: erythema",
+    "stomach: foreign body",
+    "stomach: hematin",
+    "stomach: polyp",
+    "stomach: ulcer"
+   ],
+   "missed": [],
+   "not_in_gt": [
+    "esophagus: foreign body",
+    "mouth: erythema",
+    "stomach: blood",
+    "stomach: erythema",
+    "stomach: foreign body",
+    "stomach: hematin"
+   ]
+  }
+ },
+ "anatomy": {
+  "frame_accuracy": 0.9739130434782609,
+  "per_section": {
+   "mouth": {
+    "tp": 0,
+    "fp": 0,
+    "fn": 6,
+    "precision": null,
+    "recall": 0.0,
+    "f1": null,
+    "gt_kept_frames": 6,
+    "gpt_kept_frames": 0
+   },
+   "esophagus": {
+    "tp": 0,
+    "fp": 0,
+    "fn": 3,
+    "precision": null,
+    "recall": 0.0,
+    "f1": null,
+    "gt_kept_frames": 3,
+    "gpt_kept_frames": 0
+   },
+   "stomach": {
+    "tp": 336,
+    "fp": 9,
+    "fn": 0,
+    "precision": 0.9739130434782609,
+    "recall": 1.0,
+    "f1": 0.986784140969163,
+    "gt_kept_frames": 336,
+    "gpt_kept_frames": 345
+   },
+   "small intestine": {
+    "tp": 0,
+    "fp": 0,
+    "fn": 0,
+    "precision": null,
+    "recall": null,
+    "f1": null,
+    "gt_kept_frames": 0,
+    "gpt_kept_frames": 0
+   },
+   "colon": {
+    "tp": 0,
+    "fp": 0,
+    "fn": 0,
+    "precision": null,
+    "recall": null,
+    "f1": null,
+    "gt_kept_frames": 0,
+    "gpt_kept_frames": 0
+   }
+  },
+  "confusion": {
+   "mouth": {
+    "mouth": 0,
+    "esophagus": 0,
+    "stomach": 6,
+    "small intestine": 0,
+    "colon": 0
+   },
+   "esophagus": {
+    "mouth": 0,
+    "esophagus": 0,
+    "stomach": 3,
+    "small intestine": 0,
+    "colon": 0
+   },
+   "stomach": {
+    "mouth": 0,
+    "esophagus": 0,
+    "stomach": 336,
+    "small intestine": 0,
+    "colon": 0
+   },
+   "small intestine": {
+    "mouth": 0,
+    "esophagus": 0,
+    "stomach": 0,
+    "small intestine": 0,
+    "colon": 0
+   },
+   "colon": {
+    "mouth": 0,
+    "esophagus": 0,
+    "stomach": 0,
+    "small intestine": 0,
+    "colon": 0
+   }
+  },
+  "entry_row_gt": {
+   "mouth": 0,
+   "esophagus": 6,
+   "stomach": 9,
+   "small intestine": null,
+   "colon": null
+  },
+  "entry_row_gpt": {
+   "mouth": null,
+   "esophagus": null,
+   "stomach": 0,
+   "small intestine": null,
+   "colon": null
+  },
+  "entry_abs_err": {
+   "mouth": null,
+   "esophagus": null,
+   "stomach": 9,
+   "small intestine": null,
+   "colon": null
+  },
+  "sections_visited_gt": [
+   "mouth",
+   "esophagus",
+   "stomach"
+  ],
+  "sections_visited_gpt": [
+   "stomach"
+  ]
+ },
+ "reports": {
+  "gt": {
+   "video": 31,
+   "sections": [
+    {
+     "section": "stomach",
+     "repo_segments": [
+      "stomach"
+     ],
+     "lines": [
+      "Ulceration in 1 episode (frames 3,620-3,650; 7 positive frames; Saurin P2).",
+      "Polypoid lesion in 1 episode (frames 5,295-5,305; 3 positive frames; Saurin P2).",
+      "Erosion in 8 episodes (frames 2,795-5,320; 53 positive frames; Saurin P1)."
+     ]
+    }
+   ],
+   "impression": "Findings by bleeding potential - P2: polyp (stomach), ulcer (stomach); P1: erosion (stomach). Partial recording: first 1,200 stored frames only.",
+   "recommendation": "",
+   "study_labels": [
+    "erosion",
+    "polyp",
+    "ulcer"
+   ],
+   "study_saurin_max": "P2"
+  },
+  "gpt": {
+   "video": 31,
+   "sections": [
+    {
+     "section": "stomach",
+     "repo_segments": [
+      "stomach"
+     ],
+     "lines": [
+      "Ulceration in 46 episodes (frames 110-6,050; 281 positive frames; Saurin P2).",
+      "Hematin (digested blood) in 8 episodes (frames 2,165-5,540; 32 positive frames; Saurin P2).",
+      "Polypoid lesion in 1 episode (frames 5,400-5,415; 4 positive frames; Saurin P2).",
+      "Luminal blood in 1 episode (frames 3,675-3,680; 2 positive frames; Saurin P2).",
+      "Erythema in 52 episodes (frames 90-6,010; 439 positive frames; Saurin P1).",
+      "Erosion in 9 episodes (frames 175-5,470; 54 positive frames; Saurin P1).",
+      "Foreign body in 6 episodes (frames 105-5,535; 10 positive frames; Saurin P0)."
+     ]
+    }
+   ],
+   "impression": "Findings by bleeding potential - P2: blood (stomach), hematin (stomach), polyp (stomach), ulcer (stomach); P1: erosion (stomach), erythema (stomach); P0: foreign body (stomach). Partial recording: first 1,200 stored frames only.",
+   "recommendation": "",
+   "study_labels": [
+    "blood",
+    "erosion",
+    "erythema",
+    "foreign body",
+    "hematin",
+    "polyp",
+    "ulcer"
+   ],
+   "study_saurin_max": "P2"
+  }
+ },
+ "cost": {
+  "calls": 345,
+  "failed": 0,
+  "prompt_tokens": 358455,
+  "completion_tokens": 6977,
+  "cost_usd": 0.15455
+ },
+ "post": {
+  "anatomy": "colour_cp",
+  "section_plausible": true
+ },
+ "headline": {
+  "gt_events": 10,
+  "events_found_right_label": 1,
+  "event_recall": 0.1,
+  "gpt_episodes": 123,
+  "gpt_episodes_matching": 1,
+  "episode_precision": 0.008130081300813009,
+  "event_f1": 0.015037593984962407,
+  "any_sens": 0.9,
+  "any_spec": 0.2626865671641791,
+  "any_ppv": 0.03515625,
+  "flagged_frames": 256,
+  "gt_abnormal_frames": 10,
+  "study_precision": 0.42857142857142855,
+  "study_recall": 1.0,
+  "pair_f1_gtsec": 0.5,
+  "anatomy_acc": 0.9739130434782609,
+  "cost_usd": 0.15455
+ }
+}

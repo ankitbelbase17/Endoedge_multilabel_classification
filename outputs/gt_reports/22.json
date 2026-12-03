@@ -1,0 +1,26 @@
+{
+ "video": 22,
+ "sections": [
+  {
+   "section": "small intestine",
+   "repo_segments": [
+    "duodenum",
+    "jejunum",
+    "ileum"
+   ],
+   "lines": [
+    "Hematin (digested blood) in 3 episodes (frames 33,580-36,630; 16 positive frames; Saurin P2).",
+    "Angiectasia in 1 episode (frames 8,310-8,325; 4 positive frames; Saurin P2).",
+    "Lymphangiectasia in 1 episode (frames 29,950-29,995; 10 positive frames; Saurin P0)."
+   ]
+  }
+ ],
+ "impression": "Findings by bleeding potential - P2: angiectasia (small intestine), hematin (small intestine); P0: lymphangioectasis (small intestine). Incomplete study: capsule did not reach the colon. Gastric transit 6 frames (0.1% of recording).",
+ "recommendation": "",
+ "study_labels": [
+  "angiectasia",
+  "hematin",
+  "lymphangioectasis"
+ ],
+ "study_saurin_max": "P2"
+}

@@ -1,0 +1,44 @@
+{
+ "video": 31,
+ "sections": [
+  {
+   "section": "stomach",
+   "repo_segments": [
+    "stomach"
+   ],
+   "lines": [
+    "Polypoid lesion in 10 episodes (frames 5,295-15,540; 69 positive frames; Saurin P2).",
+    "Ulceration in 1 episode (frames 3,620-3,650; 7 positive frames; Saurin P2).",
+    "Erosion in 11 episodes (frames 2,795-10,570; 59 positive frames; Saurin P1)."
+   ]
+  },
+  {
+   "section": "small intestine",
+   "repo_segments": [
+    "duodenum",
+    "jejunum",
+    "ileum"
+   ],
+   "lines": [
+    "Ulceration in 104 episodes (frames 87,690-124,645; 4782 positive frames; Saurin P2).",
+    "Luminal blood in 84 episodes (frames 87,310-124,645; 3310 positive frames; Saurin P2).",
+    "Active bleeding in 5 episodes (frames 110,785-118,635; 25 positive frames; Saurin P2).",
+    "Erosion in 1 episode (frame 44,260; 1 positive frames; Saurin P1).",
+    "Lymphangiectasia in 9 episodes (frames 30,685-99,975; 371 positive frames; Saurin P0).",
+    "Foreign body in 2 episodes (frames 16,685-16,890; 31 positive frames; Saurin P0)."
+   ]
+  }
+ ],
+ "impression": "Findings by bleeding potential - P2: active bleeding (small intestine), blood (small intestine), polyp (stomach), ulcer (small intestine), ulcer (stomach); P1: erosion (small intestine), erosion (stomach); P0: foreign body (small intestine), lymphangioectasis (small intestine). Incomplete study: capsule did not reach the colon. Gastric transit 3,220 frames (12.9% of recording).",
+ "recommendation": "",
+ "study_labels": [
+  "active bleeding",
+  "blood",
+  "erosion",
+  "foreign body",
+  "lymphangioectasis",
+  "polyp",
+  "ulcer"
+ ],
+ "study_saurin_max": "P2"
+}

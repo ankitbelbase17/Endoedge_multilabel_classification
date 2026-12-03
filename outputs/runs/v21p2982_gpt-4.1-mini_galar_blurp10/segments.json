@@ -1,0 +1,282 @@
+[
+ {
+  "landmark": "cecum",
+  "start_order": 0,
+  "end_order": 4,
+  "start_row": 0,
+  "end_row": 4,
+  "confidence": 0.8507490636704083
+ },
+ {
+  "landmark": "stomach",
+  "start_order": 6,
+  "end_order": 58,
+  "start_row": 6,
+  "end_row": 58,
+  "confidence": 0.8507490636704083
+ },
+ {
+  "landmark": "cecum",
+  "start_order": 59,
+  "end_order": 73,
+  "start_row": 59,
+  "end_row": 73,
+  "confidence": 0.8507490636704083
+ },
+ {
+  "landmark": "stomach",
+  "start_order": 74,
+  "end_order": 297,
+  "start_row": 74,
+  "end_row": 297,
+  "confidence": 0.8507490636704083
+ },
+ {
+  "landmark": "cecum",
+  "start_order": 298,
+  "end_order": 337,
+  "start_row": 298,
+  "end_row": 337,
+  "confidence": 0.8507490636704083
+ },
+ {
+  "landmark": "duodenum",
+  "start_order": 338,
+  "end_order": 348,
+  "start_row": 338,
+  "end_row": 348,
+  "confidence": 0.8507490636704083
+ },
+ {
+  "landmark": "stomach",
+  "start_order": 350,
+  "end_order": 726,
+  "start_row": 350,
+  "end_row": 726,
+  "confidence": 0.8507490636704083
+ },
+ {
+  "landmark": "duodenum",
+  "start_order": 728,
+  "end_order": 742,
+  "start_row": 728,
+  "end_row": 742,
+  "confidence": 0.8507490636704083
+ },
+ {
+  "landmark": "esophagus",
+  "start_order": 743,
+  "end_order": 759,
+  "start_row": 743,
+  "end_row": 759,
+  "confidence": 0.8507490636704083
+ },
+ {
+  "landmark": "stomach",
+  "start_order": 760,
+  "end_order": 823,
+  "start_row": 760,
+  "end_row": 823,
+  "confidence": 0.8507490636704083
+ },
+ {
+  "landmark": "duodenum",
+  "start_order": 824,
+  "end_order": 850,
+  "start_row": 824,
+  "end_row": 850,
+  "confidence": 0.8507490636704083
+ },
+ {
+  "landmark": "esophagus",
+  "start_order": 855,
+  "end_order": 863,
+  "start_row": 855,
+  "end_row": 863,
+  "confidence": 0.8507490636704083
+ },
+ {
+  "landmark": "stomach",
+  "start_order": 864,
+  "end_order": 963,
+  "start_row": 864,
+  "end_row": 963,
+  "confidence": 0.8507490636704083
+ },
+ {
+  "landmark": "duodenum",
+  "start_order": 964,
+  "end_order": 1011,
+  "start_row": 964,
+  "end_row": 1011,
+  "confidence": 0.8507490636704083
+ },
+ {
+  "landmark": "stomach",
+  "start_order": 1013,
+  "end_order": 1047,
+  "start_row": 1013,
+  "end_row": 1047,
+  "confidence": 0.8507490636704083
+ },
+ {
+  "landmark": "duodenum",
+  "start_order": 1048,
+  "end_order": 1058,
+  "start_row": 1048,
+  "end_row": 1058,
+  "confidence": 0.8507490636704083
+ },
+ {
+  "landmark": "stomach",
+  "start_order": 1059,
+  "end_order": 1123,
+  "start_row": 1059,
+  "end_row": 1123,
+  "confidence": 0.8507490636704083
+ },
+ {
+  "landmark": "duodenum",
+  "start_order": 1124,
+  "end_order": 1138,
+  "start_row": 1124,
+  "end_row": 1138,
+  "confidence": 0.8507490636704083
+ },
+ {
+  "landmark": "stomach",
+  "start_order": 1139,
+  "end_order": 1174,
+  "start_row": 1139,
+  "end_row": 1174,
+  "confidence": 0.8507490636704083
+ },
+ {
+  "landmark": "duodenum",
+  "start_order": 1176,
+  "end_order": 1188,
+  "start_row": 1176,
+  "end_row": 1188,
+  "confidence": 0.8507490636704083
+ },
+ {
+  "landmark": "stomach",
+  "start_order": 1189,
+  "end_order": 1617,
+  "start_row": 1189,
+  "end_row": 1617,
+  "confidence": 0.8507490636704083
+ },
+ {
+  "landmark": "duodenum",
+  "start_order": 1619,
+  "end_order": 1639,
+  "start_row": 1619,
+  "end_row": 1639,
+  "confidence": 0.8507490636704083
+ },
+ {
+  "landmark": "stomach",
+  "start_order": 1640,
+  "end_order": 1669,
+  "start_row": 1640,
+  "end_row": 1669,
+  "confidence": 0.8507490636704083
+ },
+ {
+  "landmark": "duodenum",
+  "start_order": 1670,
+  "end_order": 1708,
+  "start_row": 1670,
+  "end_row": 1708,
+  "confidence": 0.8507490636704083
+ },
+ {
+  "landmark": "stomach",
+  "start_order": 1709,
+  "end_order": 1724,
+  "start_row": 1709,
+  "end_row": 1724,
+  "confidence": 0.8507490636704083
+ },
+ {
+  "landmark": "duodenum",
+  "start_order": 1725,
+  "end_order": 1801,
+  "start_row": 1725,
+  "end_row": 1801,
+  "confidence": 0.8507490636704083
+ },
+ {
+  "landmark": "stomach",
+  "start_order": 1802,
+  "end_order": 1808,
+  "start_row": 1802,
+  "end_row": 1808,
+  "confidence": 0.8507490636704083
+ },
+ {
+  "landmark": "ileum",
+  "start_order": 1809,
+  "end_order": 1816,
+  "start_row": 1809,
+  "end_row": 1816,
+  "confidence": 0.8507490636704083
+ },
+ {
+  "landmark": "duodenum",
+  "start_order": 1817,
+  "end_order": 1848,
+  "start_row": 1817,
+  "end_row": 1848,
+  "confidence": 0.8507490636704083
+ },
+ {
+  "landmark": "stomach",
+  "start_order": 1849,
+  "end_order": 1878,
+  "start_row": 1849,
+  "end_row": 1878,
+  "confidence": 0.8507490636704083
+ },
+ {
+  "landmark": "duodenum",
+  "start_order": 1879,
+  "end_order": 1887,
+  "start_row": 1879,
+  "end_row": 1887,
+  "confidence": 0.8507490636704083
+ },
+ {
+  "landmark": "stomach",
+  "start_order": 1889,
+  "end_order": 2764,
+  "start_row": 1889,
+  "end_row": 2764,
+  "confidence": 0.8507490636704083
+ },
+ {
+  "landmark": "duodenum",
+  "start_order": 2765,
+  "end_order": 2771,
+  "start_row": 2765,
+  "end_row": 2771,
+  "confidence": 0.8507490636704083
+ },
+ {
+  "landmark": "cecum",
+  "start_order": 2773,
+  "end_order": 2779,
+  "start_row": 2773,
+  "end_row": 2779,
+  "confidence": 0.8507490636704083
+ },
+ {
+  "landmark": "stomach",
+  "start_order": 2781,
+  "end_order": 2980,
+  "start_row": 2781,
+  "end_row": 2980,
+  "confidence": 0.8507490636704083
+ }
+]

@@ -1,0 +1,10 @@
+label,tier,gt_events,gt_pos_frames,gt_pos_frames_kept,gt_sections,gpt_frames_kept,gpt_episodes,gpt_sections,frame_tp,frame_fp,frame_fn,frame_precision,frame_recall,gt_events_seen,gt_events_detected,event_recall,gpt_episodes_matching_gt,gpt_false_episodes,episode_precision
+ulcer,P2,1,7,1,stomach,52,31,stomach,1,51,0,0.019230769230769232,1.0,1,1,1.0,1,30,0.03225806451612903
+polyp,P2,1,3,0,stomach,3,3,stomach,0,3,0,0.0,,1,0,0.0,0,3,0.0
+erythema,P1,0,0,0,,171,53,stomach,0,171,0,0.0,,0,0,,0,53,0.0
+erosion,P1,8,53,9,stomach,20,15,stomach,0,20,9,0.0,0.0,8,0,0.0,2,13,0.13333333333333333
+foreign body,P0,0,0,0,,2,2,stomach,0,2,0,0.0,,0,0,,0,2,0.0
+hematin,P2,0,0,0,,1,1,stomach,0,1,0,0.0,,0,0,,0,1,0.0
+cancer,P2,0,0,0,,4,4,stomach,0,4,0,0.0,,0,0,,0,4,0.0
+bleeding sign,P2,0,0,0,,1,1,stomach,0,1,0,0.0,,0,0,,0,1,0.0
+_any,-,9,63,10,stomach,237,36,stomach,9,228,1,0.0379746835443038,0.9,9,9,1.0,5,31,0.1388888888888889

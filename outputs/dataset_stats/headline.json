@@ -1,0 +1,44 @@
+{
+  "videos": 80,
+  "frames": 3513539,
+  "frames_pillcam": 763025,
+  "frames_olympus": 2750514,
+  "systems": {
+    "PillCam SB3": 51,
+    "Olympus": 22,
+    "PillCam COLON2": 5,
+    "PillCam SB2": 2
+  },
+  "videos_reached_colon": 71,
+  "videos_with_backward_transitions": 10,
+  "events_total": 10068,
+  "events_by_saurin": {
+    "P2": 7089,
+    "P1": 2307,
+    "P0": 672
+  },
+  "events_P2_lesion_only": 1751,
+  "events_any_pathology_union": 8495,
+  "events_test_split": 874,
+  "pathologies_with_positives": 12,
+  "pathologies_zero": [
+    "esophagitis",
+    "varices",
+    "celiac"
+  ],
+  "anatomy_pathology_pairs_populated": 38,
+  "events_repo_vocab_other": 1372,
+  "events_finetune_reachable": 6935,
+  "events_finetune_partial": 454,
+  "floors": {
+    "frame_any_pathology_prevalence": 0.14993230472182037,
+    "all_normal_frame_accuracy": 0.8500676952781796,
+    "section_always_small_intestine_accuracy": 0.3916045901297808,
+    "section_always_small_intestine_macro_f1": 0.11256202887150864,
+    "section_per_video_majority_accuracy_mean": 0.7236292376587284,
+    "flag_every_frame_event_recall": 1.0,
+    "flag_every_frame_review_reduction": 0.0,
+    "review_reduction_if_only_positive_frames_shown": 0.8500676952781796
+  },
+  "event_gap_rows": 3
+}

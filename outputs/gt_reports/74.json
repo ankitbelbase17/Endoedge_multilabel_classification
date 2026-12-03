@@ -1,0 +1,45 @@
+{
+ "video": 74,
+ "sections": [
+  {
+   "section": "stomach",
+   "repo_segments": [
+    "stomach"
+   ],
+   "lines": [
+    "Hematin (digested blood) in 12 episodes (frames 1,690-4,090; 364 positive frames; Saurin P2).",
+    "Luminal blood in 3 episodes (frames 2,765-3,345; 32 positive frames; Saurin P2).",
+    "Erosion in 2 episodes (frames 1,690-4,030; 15 positive frames; Saurin P1)."
+   ]
+  },
+  {
+   "section": "small intestine",
+   "repo_segments": [
+    "duodenum",
+    "jejunum",
+    "ileum"
+   ],
+   "lines": [
+    "Mass lesion suspicious for neoplasia in 70 episodes (frames 12,145-99,835; 11629 positive frames; Saurin P2).",
+    "Luminal blood in 39 episodes (frames 4,455-100,085; 808 positive frames; Saurin P2).",
+    "Hematin (digested blood) in 16 episodes (frames 4,155-62,040; 243 positive frames; Saurin P2).",
+    "Active bleeding in 13 episodes (frames 61,750-78,290; 173 positive frames; Saurin P2).",
+    "Angiectasia in 2 episodes (frames 7,830-29,720; 24 positive frames; Saurin P2).",
+    "Ulceration in 1 episode (frames 74,390-74,405; 4 positive frames; Saurin P2).",
+    "Erosion in 1 episode (frames 4,195-4,205; 3 positive frames; Saurin P1)."
+   ]
+  }
+ ],
+ "impression": "Findings by bleeding potential - P2: active bleeding (small intestine), angiectasia (small intestine), blood (small intestine), blood (stomach), cancer (small intestine), hematin (small intestine), hematin (stomach), ulcer (small intestine); P1: erosion (small intestine), erosion (stomach). Incomplete study: capsule did not reach the colon. Gastric transit 789 frames (3.9% of recording).",
+ "recommendation": "",
+ "study_labels": [
+  "active bleeding",
+  "angiectasia",
+  "blood",
+  "cancer",
+  "erosion",
+  "hematin",
+  "ulcer"
+ ],
+ "study_saurin_max": "P2"
+}

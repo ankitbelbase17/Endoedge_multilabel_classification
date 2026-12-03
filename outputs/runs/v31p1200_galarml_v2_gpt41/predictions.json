@@ -1,0 +1,4101 @@
+[
+{
+"order": 0,
+"row": 0,
+"galar_frame": 65,
+"jpeg": "C:\\Users\\acer\\galar_data\\jpeg\\31\\000065.jpg",
+"status": "success",
+"section": "small intestine",
+"findings": [],
+"view": "obscured",
+"visible_evidence": "Most of the frame is covered by bright light reflection, obscuring the mucosa."
+},
+{
+"order": 1,
+"row": 1,
+"galar_frame": 70,
+"jpeg": "C:\\Users\\acer\\galar_data\\jpeg\\31\\000070.jpg",
+"status": "success",
+"section": "small intestine",
+"findings": [],
+"view": "partly_obscured",
+"visible_evidence": "Pink mucosa with overlying bubbles and some fluid partially obscuring the view."
+},
+{
+"order": 2,
+"row": 2,
+"galar_frame": 75,
+"jpeg": "C:\\Users\\acer\\galar_data\\jpeg\\31\\000075.jpg",
+"status": "success",
+"section": "mouth",
+"findings": [],
+"view": "partly_obscured",
+"visible_evidence": "Pink mucosa with papillae, partially obscured by food debris and saliva."
+},
+{
+"order": 3,
+"row": 3,
+"galar_frame": 80,
+"jpeg": "C:\\Users\\acer\\galar_data\\jpeg\\31\\000080.jpg",
+"status": "success",
+"section": "small intestine",
+"findings": [],
+"view": "obscured",
+"visible_evidence": "Large bubble and fluid obscure most of the mucosa."
+},
+{
+"order": 4,
+"row": 4,
+"galar_frame": 85,
+"jpeg": "C:\\Users\\acer\\galar_data\\jpeg\\31\\000085.jpg",
+"status": "success",
+"section": "small intestine",
+"findings": [],
+"view": "obscured",
+"visible_evidence": "Blurred mucosa with indistinct features, most of the frame is not assessable."
+},
+{
+"order": 5,
+"row": 5,
+"galar_frame": 90,
+"jpeg": "C:\\Users\\acer\\galar_data\\jpeg\\31\\000090.jpg",
+"status": "success",
+"section": "small intestine",
+"findings": [],
+"view": "partly_obscured",
+"visible_evidence": "Mucosa with some overlying bubbles and mild redness, no discrete lesions."
+},
+{
+"order": 6,
+"row": 6,
+"galar_frame": 95,
+"jpeg": "C:\\Users\\acer\\galar_data\\jpeg\\31\\000095.jpg",
+"status": "success",
+"section": "small intestine",
+"findings": [],
+"view": "partly_obscured",
+"visible_evidence": "Mucosa with overlying dark fluid and some bubbles; folds are visible."
+},
+{
+"order": 7,
+"row": 7,
+"galar_frame": 100,
+"jpeg": "C:\\Users\\acer\\galar_data\\jpeg\\31\\000100.jpg",
+"status": "success",
+"section": "small intestine",
+"findings": [],
+"view": "clear",
+"visible_evidence": "Normal mucosa and folds are visible, with no debris or lesions."
+},
+{
+"order": 8,
+"row": 8,
+"galar_frame": 105,
+"jpeg": "C:\\Users\\acer\\galar_data\\jpeg\\31\\000105.jpg",
+"status": "success",
+"section": "small intestine",
+"findings": [],
+"view": "partly_obscured",
+"visible_evidence": "Mucosa is partly visible with some streaks of whitish material, likely food debris, and a curved white structure."
+},
+{
+"order": 9,
+"row": 9,
+"galar_frame": 110,
+"jpeg": "C:\\Users\\acer\\galar_data\\jpeg\\31\\000110.jpg",
+"status": "success",
+"section": "esophagus",
+"findings": [
+{
+"label": "esophagitis",
+"confidence": 0.9
+}
+],
+"view": "clear",
+"visible_evidence": "Red mucosa with patchy white exudate and irregular surface."
+},
+{
+"order": 10,
+"row": 10,
+"galar_frame": 115,
+"jpeg": "C:\\Users\\acer\\galar_data\\jpeg\\31\\000115.jpg",
+"status": "success",
+"section": "small intestine",
+"findings": [],
+"view": "partly_obscured",
+"visible_evidence": "Mucosa partly visible with overlying bubbles and some yellowish fluid."
+},
+{
+"order": 14,
+"row": 14,
+"galar_frame": 135,
+"jpeg": "C:\\Users\\acer\\galar_data\\jpeg\\31\\000135.jpg",
+"status": "success",
+"section": "small intestine",
+"findings": [],
+"view": "partly_obscured",
+"visible_evidence": "Pink mucosa with overlying bubbles and whitish debris partially obscuring the surface."
+},
+{
+"order": 17,
+"row": 17,
+"galar_frame": 150,
+"jpeg": "C:\\Users\\acer\\galar_data\\jpeg\\31\\000150.jpg",
+"status": "success",
+"section": "esophagus",
+"findings": [
+{
+"label": "esophagitis",
+"confidence": 0.95
+}
+],
+"view": "clear",
+"visible_evidence": "Red mucosa with irregular white exudate and a patch of black material."
+},
+{
+"order": 18,
+"row": 18,
+"galar_frame": 155,
+"jpeg": "C:\\Users\\acer\\galar_data\\jpeg\\31\\000155.jpg",
+"status": "success",
+"section": "small intestine",
+"findings": [],
+"view": "partly_obscured",
+"visible_evidence": "Pink mucosa with prominent folds and overlying bubbles and streaks of whitish fluid."
+},
+{
+"order": 19,
+"row": 19,
+"galar_frame": 160,
+"jpeg": "C:\\Users\\acer\\galar_data\\jpeg\\31\\000160.jpg",
+"status": "success",
+"section": "esophagus",
+"findings": [],
+"view": "clear",
+"visible_evidence": "Pink mucosa with a linear whitish exudate and some irregularity, no clear mucosal break or raised lesion."
+},
+{
+"order": 22,
+"row": 22,
+"galar_frame": 175,
+"jpeg": "C:\\Users\\acer\\galar_data\\jpeg\\31\\000175.jpg",
+"status": "success",
+"section": "small intestine",
+"findings": [],
+"view": "partly_obscured",
+"visible_evidence": "Reddish mucosa with a layer of bubbles and whitish fluid partially covering the surface."
+},
+{
+"order": 24,
+"row": 24,
+"galar_frame": 185,
+"jpeg": "C:\\Users\\acer\\galar_data\\jpeg\\31\\000185.jpg",
+"status": "success",
+"section": "small intestine",
+"findings": [
+{
+"label": "ulcer",
+"confidence": 0.8
+}
+],
+"view": "partly_obscured",
+"visible_evidence": "Reddish mucosa with a large area covered by yellow-white material and bubbles, underlying mucosa partly visible."
+},
+{
+"order": 26,
+"row": 26,
+"galar_frame": 195,
+"jpeg": "C:\\Users\\acer\\galar_data\\jpeg\\31\\000195.jpg",
+"status": "success",
+"section": "esophagus",
+"findings": [],
+"view": "partly_obscured",
+"visible_evidence": "Pink mucosa with overlying whitish debris and a dark area, mucosal details partly obscured."
+},
+{
+"order": 27,
+"row": 27,
+"galar_frame": 200,
+"jpeg": "C:\\Users\\acer\\galar_data\\jpeg\\31\\000200.jpg",
+"status": "success",
+"section": "esophagus",
+"findings": [
+{
+"label": "esophagitis",
+"confidence": 0.95
+}
+],
+"view": "clear",
+"visible_evidence": "Red mucosa with patchy white exudate and irregular surface, no visible normal villi."
+},
+{
+"order": 29,
+"row": 29,
+"galar_frame": 210,
+"jpeg": "C:\\Users\\acer\\galar_data\\jpeg\\31\\000210.jpg",
+"status": "success",
+"section": "small intestine",
+"findings": [],
+"view": "obscured",
+"visible_evidence": "Blurred reddish mucosa with overlying debris or fluid, mucosal details not visible."
+},
+{
+"order": 30,
+"row": 30,
+"galar_frame": 215,
+"jpeg": "C:\\Users\\acer\\galar_data\\jpeg\\31\\000215.jpg",
+"status": "success",
+"section": "small intestine",
+"findings": [],
+"view": "partly_obscured",
+"visible_evidence": "Mucosa partly visible with numerous bubbles covering much of the surface."
+},
+{
+"order": 31,
+"row": 31,
+"galar_frame": 220,
+"jpeg": "C:\\Users\\acer\\galar_data\\jpeg\\31\\000220.jpg",
+"status": "success",
+"section": "small intestine",
+"findings": [],
+"view": "obscured",
+"visible_evidence": "Mucosa is mostly covered by numerous bubbles, with only small areas of underlying tissue visible."
+},
+{
+"order": 32,
+"row": 32,
+"galar_frame": 225,
+"jpeg": "C:\\Users\\acer\\galar_data\\jpeg\\31\\000225.jpg",
+"status": "success",
+"section": "small intestine",
+"findings": [],
+"view": "obscured",
+"visible_evidence": "Mucosa is mostly covered by numerous bubbles and foam, with only small areas of underlying tissue visible."
+},
+{
+"order": 33,
+"row": 33,
+"galar_frame": 230,
+"jpeg": "C:\\Users\\acer\\galar_data\\jpeg\\31\\000230.jpg",
+"status": "success",
+"section": "small intestine",
+"findings": [],
+"view": "obscured",
+"visible_evidence": "Mucosa is mostly covered by bubbles and foam, underlying surface not clearly visible."
+},
+{
+"order": 35,
+"row": 35,
+"galar_frame": 240,
+"jpeg": "C:\\Users\\acer\\galar_data\\jpeg\\31\\000240.jpg",
+"status": "success",
+"section": "small intestine",
+"findings": [],
+"view": "partly_obscured",
+"visible_evidence": "Pink mucosa with overlying bubbles and foam, no clear mucosal lesions visible."
+},
+{
+"order": 40,
+"row": 40,
+"galar_frame": 265,
+"jpeg": "C:\\Users\\acer\\galar_data\\jpeg\\31\\000265.jpg",
+"status": "success",
+"section": "small intestine",
+"findings": [],
+"view": "partly_obscured",
+"visible_evidence": "Pink mucosa with overlying bubbles and some whitish streaks, normal folds visible."
+},
+{
+"order": 71,
+"row": 71,
+"galar_frame": 420,
+"jpeg": "C:\\Users\\acer\\galar_data\\jpeg\\31\\000420.jpg",
+"status": "success",
+"section": "esophagus",
+"findings": [
+{
+"label": "esophagitis",
+"confidence": 0.8
+}
+],
+"view": "clear",
+"visible_evidence": "Red mucosa with irregular white exudate and some bubbles, no clear mucosal break or raised lesion."
+},
+{
+"order": 72,
+"row": 72,
+"galar_frame": 425,
+"jpeg": "C:\\Users\\acer\\galar_data\\jpeg\\31\\000425.jpg",
+"status": "success",
+"section": "small intestine",
+"findings": [
+{
+"label": "ulcer",
+"confidence": 0.95
+}
+],
+"view": "clear",
+"visible_evidence": "Pink mucosa with a well-demarcated white lesion with depth and a red rim."
+},
+{
+"order": 73,
+"row": 73,
+"galar_frame": 430,
+"jpeg": "C:\\Users\\acer\\galar_data\\jpeg\\31\\000430.jpg",
+"status": "success",
+"section": "small intestine",
+"findings": [
+{
+"label": "celiac",
+"confidence": 0.95
+}
+],
+"view": "clear",
+"visible_evidence": "Mucosa with patchy loss of villi, scalloped folds, and mosaic pattern."
+},
+{
+"order": 74,
+"row": 74,
+"galar_frame": 435,
+"jpeg": "C:\\Users\\acer\\galar_data\\jpeg\\31\\000435.jpg",
+"status": "success",
+"section": "small intestine",
+"findings": [],
+"view": "partly_obscured",
+"visible_evidence": "Mucosa with visible folds and some overlying yellowish debris, partial view of villi."
+},
+{
+"order": 76,
+"row": 76,
+"galar_frame": 445,
+"jpeg": "C:\\Users\\acer\\galar_data\\jpeg\\31\\000445.jpg",
+"status": "success",
+"section": "small intestine",
+"findings": [],
+"view": "partly_obscured",
+"visible_evidence": "Mucosa with visible folds and some bubbles and light reflections partially obscuring the view."
+},
+{
+"order": 78,
+"row": 78,
+"galar_frame": 455,
+"jpeg": "C:\\Users\\acer\\galar_data\\jpeg\\31\\000455.jpg",
+"status": "success",
+"section": "small intestine",
+"findings": [],
+"view": "partly_obscured",
+"visible_evidence": "Mucosa with visible folds and some bubbles and fluid partially obscuring the view."
+},
+{
+"order": 80,
+"row": 80,
+"galar_frame": 465,
+"jpeg": "C:\\Users\\acer\\galar_data\\jpeg\\31\\000465.jpg",
+"status": "success",
+"section": "small intestine",
+"findings": [],
+"view": "partly_obscured",
+"visible_evidence": "Mucosa with visible villi and numerous bubbles partially obscuring the view."
+},
+{
+"order": 82,
+"row": 82,
+"galar_frame": 475,
+"jpeg": "C:\\Users\\acer\\galar_data\\jpeg\\31\\000475.jpg",
+"status": "success",
+"section": "small intestine",
+"findings": [],
+"view": "partly_obscured",
+"visible_evidence": "Pink mucosa with villi partly covered by bubbles and fluid."
+},
+{
+"order": 84,
+"row": 84,
+"galar_frame": 485,
+"jpeg": "C:\\Users\\acer\\galar_data\\jpeg\\31\\000485.jpg",
+"status": "success",
+"section": "small intestine",
+"findings": [],
+"view": "clear",
+"visible_evidence": "Normal mucosa with prominent longitudinal folds and villi visible."
+},
+{
+"order": 85,
+"row": 85,
+"galar_frame": 490,
+"jpeg": "C:\\Users\\acer\\galar_data\\jpeg\\31\\000490.jpg",
+"status": "success",
+"section": "small intestine",
+"findings": [],
+"view": "partly_obscured",
+"visible_evidence": "Mucosa with villi partly visible, covered by bubbles and some fluid."
+},
+{
+"order": 91,
+"row": 91,
+"galar_frame": 520,
+"jpeg": "C:\\Users\\acer\\galar_data\\jpeg\\31\\000520.jpg",
+"status": "success",
+"section": "small intestine",
+"findings": [],
+"view": "partly_obscured",
+"visible_evidence": "Pink mucosa with overlying bubbles and some yellowish fluid partially obscuring the view."
+},
+{
+"order": 96,
+"row": 96,
+"galar_frame": 545,
+"jpeg": "C:\\Users\\acer\\galar_data\\jpeg\\31\\000545.jpg",
+"status": "success",
+"section": "small intestine",
+"findings": [],
+"view": "partly_obscured",
+"visible_evidence": "Pink mucosa with overlying bubbles and some fluid partially obscuring the view."
+},
+{
+"order": 114,
+"row": 114,
+"galar_frame": 635,
+"jpeg": "C:\\Users\\acer\\galar_data\\jpeg\\31\\000635.jpg",
+"status": "success",
+"section": "small intestine",
+"findings": [],
+"view": "partly_obscured",
+"visible_evidence": "Pink mucosa with villi partly covered by bubbles and some whitish fluid."
+},
+{
+"order": 118,
+"row": 118,
+"galar_frame": 655,
+"jpeg": "C:\\Users\\acer\\galar_data\\jpeg\\31\\000655.jpg",
+"status": "success",
+"section": "small intestine",
+"findings": [],
+"view": "partly_obscured",
+"visible_evidence": "Pink mucosa with overlying bubbles and streaks of yellowish fluid."
+},
+{
+"order": 120,
+"row": 120,
+"galar_frame": 665,
+"jpeg": "C:\\Users\\acer\\galar_data\\jpeg\\31\\000665.jpg",
+"status": "success",
+"section": "small intestine",
+"findings": [],
+"view": "partly_obscured",
+"visible_evidence": "Mucosa with some villi visible, partly covered by bubbles and yellowish fluid."
+},
+{
+"order": 121,
+"row": 121,
+"galar_frame": 670,
+"jpeg": "C:\\Users\\acer\\galar_data\\jpeg\\31\\000670.jpg",
+"status": "success",
+"section": "small intestine",
+"findings": [
+{
+"label": "ulcer",
+"confidence": 0.95
+}
+],
+"view": "clear",
+"visible_evidence": "Pink mucosa with a long, linear, white lesion with depth and a red rim."
+},
+{
+"order": 122,
+"row": 122,
+"galar_frame": 675,
+"jpeg": "C:\\Users\\acer\\galar_data\\jpeg\\31\\000675.jpg",
+"status": "success",
+"section": "small intestine",
+"findings": [
+{
+"label": "polyp",
+"confidence": 0.9
+}
+],
+"view": "partly_obscured",
+"visible_evidence": "A large, rounded, reddish protruding lesion is visible at the edge of the frame, with some mucosa and bubbles."
+},
+{
+"order": 124,
+"row": 124,
+"galar_frame": 685,
+"jpeg": "C:\\Users\\acer\\galar_data\\jpeg\\31\\000685.jpg",
+"status": "success",
+"section": "small intestine",
+"findings": [],
+"view": "obscured",
+"visible_evidence": "Mucosa is mostly obscured by bubbles and fluid, with only a small area partially visible."
+},
+{
+"order": 128,
+"row": 128,
+"galar_frame": 705,
+"jpeg": "C:\\Users\\acer\\galar_data\\jpeg\\31\\000705.jpg",
+"status": "success",
+"section": "small intestine",
+"findings": [],
+"view": "obscured",
+"visible_evidence": "Bubbles and fluid obscure most of the mucosa; only a small area of pink mucosa is faintly visible."
+},
+{
+"order": 130,
+"row": 130,
+"galar_frame": 715,
+"jpeg": "C:\\Users\\acer\\galar_data\\jpeg\\31\\000715.jpg",
+"status": "success",
+"section": "small intestine",
+"findings": [],
+"view": "partly_obscured",
+"visible_evidence": "Mucosa with some villi visible, partly covered by bubbles and fluid."
+},
+{
+"order": 133,
+"row": 133,
+"galar_frame": 730,
+"jpeg": "C:\\Users\\acer\\galar_data\\jpeg\\31\\000730.jpg",
+"status": "success",
+"section": "small intestine",
+"findings": [],
+"view": "partly_obscured",
+"visible_evidence": "Mucosa with some bubbles and possible debris partially obscuring the view."
+},
+{
+"order": 135,
+"row": 135,
+"galar_frame": 740,
+"jpeg": "C:\\Users\\acer\\galar_data\\jpeg\\31\\000740.jpg",
+"status": "success",
+"section": "small intestine",
+"findings": [],
+"view": "partly_obscured",
+"visible_evidence": "Mucosa with folds and villi, some bubbles partially obscuring the view."
+},
+{
+"order": 136,
+"row": 136,
+"galar_frame": 745,
+"jpeg": "C:\\Users\\acer\\galar_data\\jpeg\\31\\000745.jpg",
+"status": "success",
+"section": "small intestine",
+"findings": [],
+"view": "obscured",
+"visible_evidence": "Mucosa is mostly obscured by bubbles and debris, with only a small area of pink tissue visible."
+},
+{
+"order": 138,
+"row": 138,
+"galar_frame": 755,
+"jpeg": "C:\\Users\\acer\\galar_data\\jpeg\\31\\000755.jpg",
+"status": "success",
+"section": "esophagus",
+"findings": [
+{
+"label": "ulcer",
+"confidence": 0.9
+}
+],
+"view": "partly_obscured",
+"visible_evidence": "Mucosa with areas of white and red irregular lesions, some bubbles and debris partially obscuring the view."
+},
+{
+"order": 139,
+"row": 139,
+"galar_frame": 760,
+"jpeg": "C:\\Users\\acer\\galar_data\\jpeg\\31\\000760.jpg",
+"status": "success",
+"section": "small intestine",
+"findings": [],
+"view": "obscured",
+"visible_evidence": "Mucosa is mostly obscured by bubbles and blur, with only vague outlines visible."
+},
+{
+"order": 145,
+"row": 145,
+"galar_frame": 790,
+"jpeg": "C:\\Users\\acer\\galar_data\\jpeg\\31\\000790.jpg",
+"status": "success",
+"section": "esophagus",
+"findings": [],
+"view": "partly_obscured",
+"visible_evidence": "Pink mucosa with prominent folds and overlying bubbles partially obscuring the view."
+},
+{
+"order": 153,
+"row": 153,
+"galar_frame": 830,
+"jpeg": "C:\\Users\\acer\\galar_data\\jpeg\\31\\000830.jpg",
+"status": "success",
+"section": "small intestine",
+"findings": [],
+"view": "obscured",
+"visible_evidence": "Mucosa is mostly obscured by debris and blur, with only vague outlines visible."
+},
+{
+"order": 162,
+"row": 162,
+"galar_frame": 875,
+"jpeg": "C:\\Users\\acer\\galar_data\\jpeg\\31\\000875.jpg",
+"status": "success",
+"section": "small intestine",
+"findings": [],
+"view": "obscured",
+"visible_evidence": "Bubbles and fluid obscure most of the mucosa; mucosal details are not visible."
+},
+{
+"order": 163,
+"row": 163,
+"galar_frame": 880,
+"jpeg": "C:\\Users\\acer\\galar_data\\jpeg\\31\\000880.jpg",
+"status": "success",
+"section": "small intestine",
+"findings": [],
+"view": "partly_obscured",
+"visible_evidence": "Mucosa with overlying bubbles and some yellowish debris, underlying villi partly visible."
+},
+{
+"order": 171,
+"row": 171,
+"galar_frame": 920,
+"jpeg": "C:\\Users\\acer\\galar_data\\jpeg\\31\\000920.jpg",
+"status": "success",
+"section": "small intestine",
+"findings": [],
+"view": "partly_obscured",
+"visible_evidence": "Mucosa partly visible with numerous bubbles covering much of the surface."
+},
+{
+"order": 173,
+"row": 173,
+"galar_frame": 930,
+"jpeg": "C:\\Users\\acer\\galar_data\\jpeg\\31\\000930.jpg",
+"status": "success",
+"section": "small intestine",
+"findings": [],
+"view": "obscured",
+"visible_evidence": "Mucosa is mostly covered by bubbles and foam, underlying details are not visible."
+},
+{
+"order": 175,
+"row": 175,
+"galar_frame": 940,
+"jpeg": "C:\\Users\\acer\\galar_data\\jpeg\\31\\000940.jpg",
+"status": "success",
+"section": "small intestine",
+"findings": [],
+"view": "partly_obscured",
+"visible_evidence": "Mucosa partly visible with numerous bubbles covering much of the surface."
+},
+{
+"order": 179,
+"row": 179,
+"galar_frame": 960,
+"jpeg": "C:\\Users\\acer\\galar_data\\jpeg\\31\\000960.jpg",
+"status": "success",
+"section": "small intestine",
+"findings": [],
+"view": "obscured",
+"visible_evidence": "Mucosa is mostly covered by bubbles and foam, with only small areas of underlying tissue visible."
+},
+{
+"order": 182,
+"row": 182,
+"galar_frame": 975,
+"jpeg": "C:\\Users\\acer\\galar_data\\jpeg\\31\\000975.jpg",
+"status": "success",
+"section": "small intestine",
+"findings": [],
+"view": "partly_obscured",
+"visible_evidence": "Mucosa with villi is partly visible, with bubbles and some yellowish fluid obscuring parts of the view."
+},
+{
+"order": 184,
+"row": 184,
+"galar_frame": 985,
+"jpeg": "C:\\Users\\acer\\galar_data\\jpeg\\31\\000985.jpg",
+"status": "success",
+"section": "small intestine",
+"findings": [],
+"view": "partly_obscured",
+"visible_evidence": "Mucosa with villi is partly visible, with overlying bubbles and some whitish debris."
+},
+{
+"order": 187,
+"row": 187,
+"galar_frame": 1000,
+"jpeg": "C:\\Users\\acer\\galar_data\\jpeg\\31\\001000.jpg",
+"status": "success",
+"section": "small intestine",
+"findings": [],
+"view": "obscured",
+"visible_evidence": "The view is mostly obscured by a yellowish surface, likely debris or food residue."
+},
+{
+"order": 192,
+"row": 192,
+"galar_frame": 1025,
+"jpeg": "C:\\Users\\acer\\galar_data\\jpeg\\31\\001025.jpg",
+"status": "success",
+"section": "small intestine",
+"findings": [
+{
+"label": "ulcer",
+"confidence": 0.95
+}
+],
+"view": "clear",
+"visible_evidence": "Cluster of mucosal breaks with a white base and surrounding erythema."
+},
+{
+"order": 194,
+"row": 194,
+"galar_frame": 1035,
+"jpeg": "C:\\Users\\acer\\galar_data\\jpeg\\31\\001035.jpg",
+"status": "success",
+"section": "small intestine",
+"findings": [],
+"view": "obscured",
+"visible_evidence": "Blurred, brownish surface with no clear mucosal detail visible."
+},
+{
+"order": 196,
+"row": 196,
+"galar_frame": 1045,
+"jpeg": "C:\\Users\\acer\\galar_data\\jpeg\\31\\001045.jpg",
+"status": "success",
+"section": "small intestine",
+"findings": [],
+"view": "obscured",
+"visible_evidence": "Mucosa is almost completely obscured by bubbles and fluid."
+},
+{
+"order": 197,
+"row": 197,
+"galar_frame": 1050,
+"jpeg": "C:\\Users\\acer\\galar_data\\jpeg\\31\\001050.jpg",
+"status": "success",
+"section": "small intestine",
+"findings": [],
+"view": "partly_obscured",
+"visible_evidence": "Mucosa and villi are partly visible with bubbles covering the lower part of the frame."
+},
+{
+"order": 201,
+"row": 201,
+"galar_frame": 1070,
+"jpeg": "C:\\Users\\acer\\galar_data\\jpeg\\31\\001070.jpg",
+"status": "success",
+"section": "small intestine",
+"findings": [],
+"view": "partly_obscured",
+"visible_evidence": "Mucosal folds with overlying bubbles partially obscuring the view."
+},
+{
+"order": 203,
+"row": 203,
+"galar_frame": 1080,
+"jpeg": "C:\\Users\\acer\\galar_data\\jpeg\\31\\001080.jpg",
+"status": "success",
+"section": "small intestine",
+"findings": [],
+"view": "partly_obscured",
+"visible_evidence": "Mucosa and folds are partly visible with overlying bubbles and foam."
+},
+{
+"order": 204,
+"row": 204,
+"galar_frame": 1085,
+"jpeg": "C:\\Users\\acer\\galar_data\\jpeg\\31\\001085.jpg",
+"status": "success",
+"section": "small intestine",
+"findings": [],
+"view": "partly_obscured",
+"visible_evidence": "Mucosa with visible villi, partly covered by bubbles and some debris."
+},
+{
+"order": 205,
+"row": 205,
+"galar_frame": 1090,
+"jpeg": "C:\\Users\\acer\\galar_data\\jpeg\\31\\001090.jpg",
+"status": "success",
+"section": "small intestine",
+"findings": [],
+"view": "obscured",
+"visible_evidence": "Mucosa is mostly covered by bubbles and foam, with only small areas of underlying tissue visible."
+},
+{
+"order": 210,
+"row": 210,
+"galar_frame": 1115,
+"jpeg": "C:\\Users\\acer\\galar_data\\jpeg\\31\\001115.jpg",
+"status": "success",
+"section": "small intestine",
+"findings": [],
+"view": "partly_obscured",
+"visible_evidence": "Mucosa with villi is partly visible, with numerous bubbles and some debris obscuring the view."
+},
+{
+"order": 217,
+"row": 217,
+"galar_frame": 1150,
+"jpeg": "C:\\Users\\acer\\galar_data\\jpeg\\31\\001150.jpg",
+"status": "success",
+"section": "small intestine",
+"findings": [],
+"view": "obscured",
+"visible_evidence": "Mucosa is mostly covered by numerous bubbles and foam."
+},
+{
+"order": 218,
+"row": 218,
+"galar_frame": 1155,
+"jpeg": "C:\\Users\\acer\\galar_data\\jpeg\\31\\001155.jpg",
+"status": "success",
+"section": "small intestine",
+"findings": [],
+"view": "obscured",
+"visible_evidence": "Mucosa is mostly covered by bubbles and foam, underlying details are not visible."
+},
+{
+"order": 220,
+"row": 220,
+"galar_frame": 1165,
+"jpeg": "C:\\Users\\acer\\galar_data\\jpeg\\31\\001165.jpg",
+"status": "success",
+"section": "small intestine",
+"findings": [],
+"view": "obscured",
+"visible_evidence": "Numerous bubbles covering most of the mucosa, underlying details not visible."
+},
+{
+"order": 227,
+"row": 227,
+"galar_frame": 1200,
+"jpeg": "C:\\Users\\acer\\galar_data\\jpeg\\31\\001200.jpg",
+"status": "success",
+"section": "small intestine",
+"findings": [],
+"view": "partly_obscured",
+"visible_evidence": "Mucosa partly visible with overlying bubbles and foam."
+},
+{
+"order": 232,
+"row": 232,
+"galar_frame": 1225,
+"jpeg": "C:\\Users\\acer\\galar_data\\jpeg\\31\\001225.jpg",
+"status": "success",
+"section": "small intestine",
+"findings": [
+{
+"label": "cancer",
+"confidence": 0.8
+}
+],
+"view": "partly_obscured",
+"visible_evidence": "Mucosa with bubbles and debris partially obscuring the view; irregular raised lesion with pale surface and surrounding erythema visible."
+},
+{
+"order": 236,
+"row": 236,
+"galar_frame": 1245,
+"jpeg": "C:\\Users\\acer\\galar_data\\jpeg\\31\\001245.jpg",
+"status": "success",
+"section": "small intestine",
+"findings": [],
+"view": "obscured",
+"visible_evidence": "Mucosa is mostly covered by numerous bubbles, with only a small area of mucosa visible at the top."
+},
+{
+"order": 240,
+"row": 240,
+"galar_frame": 1265,
+"jpeg": "C:\\Users\\acer\\galar_data\\jpeg\\31\\001265.jpg",
+"status": "success",
+"section": "small intestine",
+"findings": [],
+"view": "obscured",
+"visible_evidence": "Mucosa is almost completely covered by bubbles and foam."
+},
+{
+"order": 244,
+"row": 244,
+"galar_frame": 1285,
+"jpeg": "C:\\Users\\acer\\galar_data\\jpeg\\31\\001285.jpg",
+"status": "success",
+"section": "small intestine",
+"findings": [],
+"view": "obscured",
+"visible_evidence": "Mucosa is mostly covered by bubbles and foam, with only small areas of underlying tissue visible."
+},
+{
+"order": 246,
+"row": 246,
+"galar_frame": 1295,
+"jpeg": "C:\\Users\\acer\\galar_data\\jpeg\\31\\001295.jpg",
+"status": "success",
+"section": "small intestine",
+"findings": [],
+"view": "partly_obscured",
+"visible_evidence": "Mucosa partly visible through a layer of bubbles and foam."
+},
+{
+"order": 248,
+"row": 248,
+"galar_frame": 1305,
+"jpeg": "C:\\Users\\acer\\galar_data\\jpeg\\31\\001305.jpg",
+"status": "success",
+"section": "small intestine",
+"findings": [],
+"view": "partly_obscured",
+"visible_evidence": "Mucosa partly visible with overlying bubbles and foam."
+},
+{
+"order": 250,
+"row": 250,
+"galar_frame": 1315,
+"jpeg": "C:\\Users\\acer\\galar_data\\jpeg\\31\\001315.jpg",
+"status": "success",
+"section": "small intestine",
+"findings": [],
+"view": "partly_obscured",
+"visible_evidence": "Mucosa partly visible with overlying bubbles and foam."
+},
+{
+"order": 252,
+"row": 252,
+"galar_frame": 1325,
+"jpeg": "C:\\Users\\acer\\galar_data\\jpeg\\31\\001325.jpg",
+"status": "success",
+"section": "small intestine",
+"findings": [],
+"view": "partly_obscured",
+"visible_evidence": "Mucosa is partly visible with many bubbles and some fluid covering the surface."
+},
+{
+"order": 256,
+"row": 256,
+"galar_frame": 1345,
+"jpeg": "C:\\Users\\acer\\galar_data\\jpeg\\31\\001345.jpg",
+"status": "success",
+"section": "small intestine",
+"findings": [],
+"view": "partly_obscured",
+"visible_evidence": "Pink mucosa with villi partly visible, covered by numerous bubbles and some fluid."
+},
+{
+"order": 257,
+"row": 257,
+"galar_frame": 1350,
+"jpeg": "C:\\Users\\acer\\galar_data\\jpeg\\31\\001350.jpg",
+"status": "success",
+"section": "small intestine",
+"findings": [],
+"view": "partly_obscured",
+"visible_evidence": "Pink mucosa with villi, some bubbles and food debris partially covering the surface."
+},
+{
+"order": 258,
+"row": 258,
+"galar_frame": 1355,
+"jpeg": "C:\\Users\\acer\\galar_data\\jpeg\\31\\001355.jpg",
+"status": "success",
+"section": "small intestine",
+"findings": [],
+"view": "partly_obscured",
+"visible_evidence": "Mucosa with villi is partly visible, with bubbles and some debris obscuring the view."
+},
+{
+"order": 260,
+"row": 260,
+"galar_frame": 1365,
+"jpeg": "C:\\Users\\acer\\galar_data\\jpeg\\31\\001365.jpg",
+"status": "success",
+"section": "small intestine",
+"findings": [],
+"view": "obscured",
+"visible_evidence": "Mucosa is mostly obscured by bubbles and debris, with only a small area of the wall visible."
+},
+{
+"order": 268,
+"row": 268,
+"galar_frame": 1405,
+"jpeg": "C:\\Users\\acer\\galar_data\\jpeg\\31\\001405.jpg",
+"status": "success",
+"section": "small intestine",
+"findings": [],
+"view": "obscured",
+"visible_evidence": "Mucosa is mostly obscured by debris or fluid, with only vague outlines visible."
+},
+{
+"order": 270,
+"row": 270,
+"galar_frame": 1415,
+"jpeg": "C:\\Users\\acer\\galar_data\\jpeg\\31\\001415.jpg",
+"status": "success",
+"section": "small intestine",
+"findings": [],
+"view": "obscured",
+"visible_evidence": "Mucosa is mostly obscured by debris or blur, with only vague outlines visible."
+},
+{
+"order": 276,
+"row": 276,
+"galar_frame": 1445,
+"jpeg": "C:\\Users\\acer\\galar_data\\jpeg\\31\\001445.jpg",
+"status": "success",
+"section": "small intestine",
+"findings": [],
+"view": "obscured",
+"visible_evidence": "Dark, blurred image with indistinct mucosal detail."
+},
+{
+"order": 278,
+"row": 278,
+"galar_frame": 1455,
+"jpeg": "C:\\Users\\acer\\galar_data\\jpeg\\31\\001455.jpg",
+"status": "success",
+"section": "small intestine",
+"findings": [],
+"view": "partly_obscured",
+"visible_evidence": "Pink mucosa with overlying bubbles and some yellowish fluid partially obscuring the view."
+},
+{
+"order": 282,
+"row": 282,
+"galar_frame": 1475,
+"jpeg": "C:\\Users\\acer\\galar_data\\jpeg\\31\\001475.jpg",
+"status": "success",
+"section": "small intestine",
+"findings": [],
+"view": "partly_obscured",
+"visible_evidence": "Pink mucosa with overlying bubbles and foam, no clear mucosal lesions visible."
+},
+{
+"order": 283,
+"row": 283,
+"galar_frame": 1480,
+"jpeg": "C:\\Users\\acer\\galar_data\\jpeg\\31\\001480.jpg",
+"status": "success",
+"section": "small intestine",
+"findings": [],
+"view": "partly_obscured",
+"visible_evidence": "Pink mucosa with overlying bubbles and some whitish debris."
+},
+{
+"order": 285,
+"row": 285,
+"galar_frame": 1490,
+"jpeg": "C:\\Users\\acer\\galar_data\\jpeg\\31\\001490.jpg",
+"status": "success",
+"section": "stomach",
+"findings": [],
+"view": "partly_obscured",
+"visible_evidence": "Pink mucosa with overlying yellowish bubbles and foam."
+},
+{
+"order": 287,
+"row": 287,
+"galar_frame": 1500,
+"jpeg": "C:\\Users\\acer\\galar_data\\jpeg\\31\\001500.jpg",
+"status": "success",
+"section": "small intestine",
+"findings": [],
+"view": "partly_obscured",
+"visible_evidence": "Mucosa with overlying bubbles and some yellowish fluid partially obscuring the view."
+},
+{
+"order": 288,
+"row": 288,
+"galar_frame": 1505,
+"jpeg": "C:\\Users\\acer\\galar_data\\jpeg\\31\\001505.jpg",
+"status": "success",
+"section": "small intestine",
+"findings": [],
+"view": "partly_obscured",
+"visible_evidence": "Mucosa with visible folds and some bubbles and fluid partially obscuring the view."
+},
+{
+"order": 289,
+"row": 289,
+"galar_frame": 1510,
+"jpeg": "C:\\Users\\acer\\galar_data\\jpeg\\31\\001510.jpg",
+"status": "success",
+"section": "small intestine",
+"findings": [],
+"view": "partly_obscured",
+"visible_evidence": "Pink mucosa with some bubbles and fluid partially obscuring the view."
+},
+{
+"order": 291,
+"row": 291,
+"galar_frame": 1520,
+"jpeg": "C:\\Users\\acer\\galar_data\\jpeg\\31\\001520.jpg",
+"status": "success",
+"section": "small intestine",
+"findings": [],
+"view": "obscured",
+"visible_evidence": "Mucosa is mostly obscured by debris and blur, with only vague outlines visible."
+},
+{
+"order": 292,
+"row": 292,
+"galar_frame": 1525,
+"jpeg": "C:\\Users\\acer\\galar_data\\jpeg\\31\\001525.jpg",
+"status": "success",
+"section": "small intestine",
+"findings": [],
+"view": "partly_obscured",
+"visible_evidence": "Mucosa with villi is partly visible, with bubbles and some debris obscuring parts of the view."
+},
+{
+"order": 293,
+"row": 293,
+"galar_frame": 1530,
+"jpeg": "C:\\Users\\acer\\galar_data\\jpeg\\31\\001530.jpg",
+"status": "success",
+"section": "small intestine",
+"findings": [],
+"view": "partly_obscured",
+"visible_evidence": "Mucosa is visible but partly covered by bubbles and fluid."
+},
+{
+"order": 295,
+"row": 295,
+"galar_frame": 1540,
+"jpeg": "C:\\Users\\acer\\galar_data\\jpeg\\31\\001540.jpg",
+"status": "success",
+"section": "small intestine",
+"findings": [],
+"view": "partly_obscured",
+"visible_evidence": "Mucosa with overlying bubbles and some yellowish fluid partially obscuring the view."
+},
+{
+"order": 296,
+"row": 296,
+"galar_frame": 1545,
+"jpeg": "C:\\Users\\acer\\galar_data\\jpeg\\31\\001545.jpg",
+"status": "success",
+"section": "small intestine",
+"findings": [],
+"view": "partly_obscured",
+"visible_evidence": "Mucosa with overlying bubbles and some yellowish fluid, underlying villi partly visible."
+},
+{
+"order": 305,
+"row": 305,
+"galar_frame": 1590,
+"jpeg": "C:\\Users\\acer\\galar_data\\jpeg\\31\\001590.jpg",
+"status": "success",
+"section": "small intestine",
+"findings": [],
+"view": "obscured",
+"visible_evidence": "Dark, blurred image with bubbles and fluid obscuring most of the mucosa."
+},
+{
+"order": 307,
+"row": 307,
+"galar_frame": 1600,
+"jpeg": "C:\\Users\\acer\\galar_data\\jpeg\\31\\001600.jpg",
+"status": "success",
+"section": "small intestine",
+"findings": [],
+"view": "partly_obscured",
+"visible_evidence": "Patchy yellow-white material and some underlying mucosa are visible, with some obscuration by debris or exudate."
+},
+{
+"order": 309,
+"row": 309,
+"galar_frame": 1610,
+"jpeg": "C:\\Users\\acer\\galar_data\\jpeg\\31\\001610.jpg",
+"status": "success",
+"section": "small intestine",
+"findings": [],
+"view": "partly_obscured",
+"visible_evidence": "Mucosa partly covered by bubbles and some yellowish debris, underlying mucosa appears normal."
+},
+{
+"order": 312,
+"row": 312,
+"galar_frame": 1625,
+"jpeg": "C:\\Users\\acer\\galar_data\\jpeg\\31\\001625.jpg",
+"status": "success",
+"section": "small intestine",
+"findings": [],
+"view": "partly_obscured",
+"visible_evidence": "Pink mucosa with normal folds and some bubbles partially obscuring the view."
+},
+{
+"order": 313,
+"row": 313,
+"galar_frame": 1630,
+"jpeg": "C:\\Users\\acer\\galar_data\\jpeg\\31\\001630.jpg",
+"status": "success",
+"section": "small intestine",
+"findings": [],
+"view": "partly_obscured",
+"visible_evidence": "Pink mucosa with overlying bubbles partially obscuring the view."
+},
+{
+"order": 316,
+"row": 316,
+"galar_frame": 1645,
+"jpeg": "C:\\Users\\acer\\galar_data\\jpeg\\31\\001645.jpg",
+"status": "success",
+"section": "small intestine",
+"findings": [],
+"view": "partly_obscured",
+"visible_evidence": "Mucosa with visible folds and overlying bubbles and yellowish fluid partially obscuring the view."
+},
+{
+"order": 318,
+"row": 318,
+"galar_frame": 1655,
+"jpeg": "C:\\Users\\acer\\galar_data\\jpeg\\31\\001655.jpg",
+"status": "success",
+"section": "small intestine",
+"findings": [],
+"view": "partly_obscured",
+"visible_evidence": "Mucosa with normal folds partly covered by bubbles and foam."
+},
+{
+"order": 322,
+"row": 322,
+"galar_frame": 1675,
+"jpeg": "C:\\Users\\acer\\galar_data\\jpeg\\31\\001675.jpg",
+"status": "success",
+"section": "small intestine",
+"findings": [],
+"view": "partly_obscured",
+"visible_evidence": "Pink mucosa with overlying bubbles and foam partially obscuring the view."
+},
+{
+"order": 323,
+"row": 323,
+"galar_frame": 1680,
+"jpeg": "C:\\Users\\acer\\galar_data\\jpeg\\31\\001680.jpg",
+"status": "success",
+"section": "esophagus",
+"findings": [],
+"view": "partly_obscured",
+"visible_evidence": "Pink mucosa with prominent folds and overlying bubbles partially obscuring the view."
+},
+{
+"order": 326,
+"row": 326,
+"galar_frame": 1695,
+"jpeg": "C:\\Users\\acer\\galar_data\\jpeg\\31\\001695.jpg",
+"status": "success",
+"section": "stomach",
+"findings": [],
+"view": "partly_obscured",
+"visible_evidence": "Reddish mucosa with overlying bubbles and foam partially obscuring the view."
+},
+{
+"order": 327,
+"row": 327,
+"galar_frame": 1700,
+"jpeg": "C:\\Users\\acer\\galar_data\\jpeg\\31\\001700.jpg",
+"status": "success",
+"section": "small intestine",
+"findings": [
+{
+"label": "ulcer",
+"confidence": 0.95
+}
+],
+"view": "clear",
+"visible_evidence": "A large mucosal break with a white-yellow fibrin base and surrounding red rim is visible."
+},
+{
+"order": 328,
+"row": 328,
+"galar_frame": 1705,
+"jpeg": "C:\\Users\\acer\\galar_data\\jpeg\\31\\001705.jpg",
+"status": "success",
+"section": "small intestine",
+"findings": [
+{
+"label": "ulcer",
+"confidence": 0.95
+}
+],
+"view": "clear",
+"visible_evidence": "Irregular mucosa with a large, deep mucosal break with a white base and surrounding erythema."
+},
+{
+"order": 330,
+"row": 330,
+"galar_frame": 1715,
+"jpeg": "C:\\Users\\acer\\galar_data\\jpeg\\31\\001715.jpg",
+"status": "success",
+"section": "small intestine",
+"findings": [],
+"view": "partly_obscured",
+"visible_evidence": "Mucosa with a large dark red area and some overlying fluid or debris, partial view of folds."
+},
+{
+"order": 334,
+"row": 334,
+"galar_frame": 1735,
+"jpeg": "C:\\Users\\acer\\galar_data\\jpeg\\31\\001735.jpg",
+"status": "success",
+"section": "small intestine",
+"findings": [
+{
+"label": "ulcer",
+"confidence": 0.95
+}
+],
+"view": "clear",
+"visible_evidence": "Mucosa with a large, irregular lesion with a white fibrinous base and surrounding erythema."
+},
+{
+"order": 339,
+"row": 339,
+"galar_frame": 1760,
+"jpeg": "C:\\Users\\acer\\galar_data\\jpeg\\31\\001760.jpg",
+"status": "success",
+"section": "small intestine",
+"findings": [
+{
+"label": "ulcer",
+"confidence": 0.95
+}
+],
+"view": "clear",
+"visible_evidence": "Pink mucosa with a well-demarcated white area with depth and a red rim."
+},
+{
+"order": 344,
+"row": 344,
+"galar_frame": 1785,
+"jpeg": "C:\\Users\\acer\\galar_data\\jpeg\\31\\001785.jpg",
+"status": "success",
+"section": "esophagus",
+"findings": [],
+"view": "partly_obscured",
+"visible_evidence": "Pink mucosa with overlying bubbles and frothy fluid partially obscuring the view."
+},
+{
+"order": 345,
+"row": 345,
+"galar_frame": 1790,
+"jpeg": "C:\\Users\\acer\\galar_data\\jpeg\\31\\001790.jpg",
+"status": "success",
+"section": "stomach",
+"findings": [],
+"view": "partly_obscured",
+"visible_evidence": "Pink mucosa with overlying bubbles and some fluid partially obscuring the view."
+},
+{
+"order": 349,
+"row": 349,
+"galar_frame": 1810,
+"jpeg": "C:\\Users\\acer\\galar_data\\jpeg\\31\\001810.jpg",
+"status": "success",
+"section": "small intestine",
+"findings": [],
+"view": "partly_obscured",
+"visible_evidence": "Pink mucosa with visible folds and overlying bubbles partially obscuring the view."
+},
+{
+"order": 351,
+"row": 351,
+"galar_frame": 1820,
+"jpeg": "C:\\Users\\acer\\galar_data\\jpeg\\31\\001820.jpg",
+"status": "success",
+"section": "small intestine",
+"findings": [],
+"view": "partly_obscured",
+"visible_evidence": "Mucosa with villi is partly visible, with bubbles and foam covering the lower part of the frame."
+},
+{
+"order": 354,
+"row": 354,
+"galar_frame": 1835,
+"jpeg": "C:\\Users\\acer\\galar_data\\jpeg\\31\\001835.jpg",
+"status": "success",
+"section": "esophagus",
+"findings": [
+{
+"label": "esophagitis",
+"confidence": 0.8
+}
+],
+"view": "partly_obscured",
+"visible_evidence": "Patchy red mucosa with overlying whitish exudate and some bubbles partially obscuring the view."
+},
+{
+"order": 360,
+"row": 360,
+"galar_frame": 1865,
+"jpeg": "C:\\Users\\acer\\galar_data\\jpeg\\31\\001865.jpg",
+"status": "success",
+"section": "small intestine",
+"findings": [],
+"view": "obscured",
+"visible_evidence": "Mucosa is mostly obscured by yellowish debris and fluid, with only a small area of mucosa visible."
+},
+{
+"order": 363,
+"row": 363,
+"galar_frame": 1880,
+"jpeg": "C:\\Users\\acer\\galar_data\\jpeg\\31\\001880.jpg",
+"status": "success",
+"section": "small intestine",
+"findings": [],
+"view": "obscured",
+"visible_evidence": "Most of the frame is covered by a yellowish and brownish substance, with only a small area of mucosa visible."
+},
+{
+"order": 367,
+"row": 367,
+"galar_frame": 1900,
+"jpeg": "C:\\Users\\acer\\galar_data\\jpeg\\31\\001900.jpg",
+"status": "success",
+"section": "small intestine",
+"findings": [],
+"view": "obscured",
+"visible_evidence": "Dark fluid and debris obscure most of the mucosa."
+},
+{
+"order": 368,
+"row": 368,
+"galar_frame": 1905,
+"jpeg": "C:\\Users\\acer\\galar_data\\jpeg\\31\\001905.jpg",
+"status": "success",
+"section": "small intestine",
+"findings": [],
+"view": "obscured",
+"visible_evidence": "Mucosa is largely obscured by blur and debris, with only vague outlines visible."
+},
+{
+"order": 369,
+"row": 369,
+"galar_frame": 1910,
+"jpeg": "C:\\Users\\acer\\galar_data\\jpeg\\31\\001910.jpg",
+"status": "success",
+"section": "small intestine",
+"findings": [],
+"view": "obscured",
+"visible_evidence": "The view is blurred and the mucosa is not discernible."
+},
+{
+"order": 378,
+"row": 378,
+"galar_frame": 1955,
+"jpeg": "C:\\Users\\acer\\galar_data\\jpeg\\31\\001955.jpg",
+"status": "success",
+"section": "small intestine",
+"findings": [
+{
+"label": "ulcer",
+"confidence": 0.95
+}
+],
+"view": "clear",
+"visible_evidence": "Irregular, ulcerated mucosa with yellowish base and red rim, suggesting deep mucosal breaks."
+},
+{
+"order": 379,
+"row": 379,
+"galar_frame": 1960,
+"jpeg": "C:\\Users\\acer\\galar_data\\jpeg\\31\\001960.jpg",
+"status": "success",
+"section": "small intestine",
+"findings": [],
+"view": "partly_obscured",
+"visible_evidence": "Mucosa with some villi visible, bubbles and debris partially covering the view."
+},
+{
+"order": 380,
+"row": 380,
+"galar_frame": 1965,
+"jpeg": "C:\\Users\\acer\\galar_data\\jpeg\\31\\001965.jpg",
+"status": "success",
+"section": "stomach",
+"findings": [],
+"view": "partly_obscured",
+"visible_evidence": "Mucosa with prominent folds, some bubbles and fluid partially obscuring the view."
+},
+{
+"order": 384,
+"row": 384,
+"galar_frame": 1985,
+"jpeg": "C:\\Users\\acer\\galar_data\\jpeg\\31\\001985.jpg",
+"status": "success",
+"section": "small intestine",
+"findings": [],
+"view": "partly_obscured",
+"visible_evidence": "Mucosa with some bubbles and bile partially covering the view, no clear lesions seen."
+},
+{
+"order": 386,
+"row": 386,
+"galar_frame": 1995,
+"jpeg": "C:\\Users\\acer\\galar_data\\jpeg\\31\\001995.jpg",
+"status": "success",
+"section": "stomach",
+"findings": [],
+"view": "partly_obscured",
+"visible_evidence": "Pink mucosa with prominent folds and overlying bubbles and yellowish fluid."
+},
+{
+"order": 395,
+"row": 395,
+"galar_frame": 2040,
+"jpeg": "C:\\Users\\acer\\galar_data\\jpeg\\31\\002040.jpg",
+"status": "success",
+"section": "small intestine",
+"findings": [],
+"view": "partly_obscured",
+"visible_evidence": "Mucosa with some bubbles and bile staining, villi partly visible."
+},
+{
+"order": 398,
+"row": 398,
+"galar_frame": 2055,
+"jpeg": "C:\\Users\\acer\\galar_data\\jpeg\\31\\002055.jpg",
+"status": "success",
+"section": "small intestine",
+"findings": [],
+"view": "obscured",
+"visible_evidence": "Bubbles and yellowish fluid obscure most of the mucosa."
+},
+{
+"order": 402,
+"row": 402,
+"galar_frame": 2075,
+"jpeg": "C:\\Users\\acer\\galar_data\\jpeg\\31\\002075.jpg",
+"status": "success",
+"section": "small intestine",
+"findings": [
+{
+"label": "ulcer",
+"confidence": 0.8
+}
+],
+"view": "partly_obscured",
+"visible_evidence": "Red mucosa with overlying whitish material and some obscuring debris."
+},
+{
+"order": 404,
+"row": 404,
+"galar_frame": 2085,
+"jpeg": "C:\\Users\\acer\\galar_data\\jpeg\\31\\002085.jpg",
+"status": "success",
+"section": "small intestine",
+"findings": [
+{
+"label": "ulcer",
+"confidence": 0.95
+}
+],
+"view": "clear",
+"visible_evidence": "Irregular area of mucosa with a red base and white/yellowish border, suggesting a mucosal break with depth."
+},
+{
+"order": 419,
+"row": 419,
+"galar_frame": 2160,
+"jpeg": "C:\\Users\\acer\\galar_data\\jpeg\\31\\002160.jpg",
+"status": "success",
+"section": "small intestine",
+"findings": [],
+"view": "obscured",
+"visible_evidence": "Large amount of dark red and yellow material obscuring most of the mucosa."
+},
+{
+"order": 420,
+"row": 420,
+"galar_frame": 2165,
+"jpeg": "C:\\Users\\acer\\galar_data\\jpeg\\31\\002165.jpg",
+"status": "success",
+"section": "small intestine",
+"findings": [
+{
+"label": "hematin",
+"confidence": 0.8
+}
+],
+"view": "partly_obscured",
+"visible_evidence": "Mucosa partly visible with a dark red, irregular area and overlying shiny material, rest obscured by fluid or debris."
+},
+{
+"order": 425,
+"row": 425,
+"galar_frame": 2190,
+"jpeg": "C:\\Users\\acer\\galar_data\\jpeg\\31\\002190.jpg",
+"status": "success",
+"section": "small intestine",
+"findings": [],
+"view": "obscured",
+"visible_evidence": "Dark, blurred image with a reddish area and light reflection; mucosa not clearly visible."
+},
+{
+"order": 430,
+"row": 430,
+"galar_frame": 2215,
+"jpeg": "C:\\Users\\acer\\galar_data\\jpeg\\31\\002215.jpg",
+"status": "success",
+"section": "small intestine",
+"findings": [],
+"view": "obscured",
+"visible_evidence": "Dark, blurred image with no clear mucosal detail visible."
+},
+{
+"order": 431,
+"row": 431,
+"galar_frame": 2220,
+"jpeg": "C:\\Users\\acer\\galar_data\\jpeg\\31\\002220.jpg",
+"status": "success",
+"section": "stomach",
+"findings": [],
+"view": "clear",
+"visible_evidence": "Clearly visible gastric folds with some mucus and normal rugal pattern."
+},
+{
+"order": 437,
+"row": 437,
+"galar_frame": 2250,
+"jpeg": "C:\\Users\\acer\\galar_data\\jpeg\\31\\002250.jpg",
+"status": "success",
+"section": "small intestine",
+"findings": [],
+"view": "partly_obscured",
+"visible_evidence": "Mucosa with overlying whitish debris and some dark material, underlying mucosa partly visible."
+},
+{
+"order": 444,
+"row": 444,
+"galar_frame": 2285,
+"jpeg": "C:\\Users\\acer\\galar_data\\jpeg\\31\\002285.jpg",
+"status": "success",
+"section": "small intestine",
+"findings": [],
+"view": "partly_obscured",
+"visible_evidence": "Patchy mucosa with yellowish debris and some red areas, mucosal details partly obscured."
+},
+{
+"order": 446,
+"row": 446,
+"galar_frame": 2295,
+"jpeg": "C:\\Users\\acer\\galar_data\\jpeg\\31\\002295.jpg",
+"status": "success",
+"section": "small intestine",
+"findings": [
+{
+"label": "ulcer",
+"confidence": 0.95
+}
+],
+"view": "clear",
+"visible_evidence": "Mucosa with a large, irregular, ulcerated lesion with a yellowish base and surrounding erythema."
+},
+{
+"order": 448,
+"row": 448,
+"galar_frame": 2305,
+"jpeg": "C:\\Users\\acer\\galar_data\\jpeg\\31\\002305.jpg",
+"status": "success",
+"section": "small intestine",
+"findings": [],
+"view": "partly_obscured",
+"visible_evidence": "Mucosa with overlying debris and possible areas of mucosal irregularity, with some yellowish and whitish material obscuring parts of the surface."
+},
+{
+"order": 449,
+"row": 449,
+"galar_frame": 2310,
+"jpeg": "C:\\Users\\acer\\galar_data\\jpeg\\31\\002310.jpg",
+"status": "success",
+"section": "stomach",
+"findings": [],
+"view": "partly_obscured",
+"visible_evidence": "Mucosa with some red areas, food debris, and bubbles partially obscuring the view."
+},
+{
+"order": 451,
+"row": 451,
+"galar_frame": 2320,
+"jpeg": "C:\\Users\\acer\\galar_data\\jpeg\\31\\002320.jpg",
+"status": "success",
+"section": "small intestine",
+"findings": [
+{
+"label": "cancer",
+"confidence": 0.8
+},
+{
+"label": "ulcer",
+"confidence": 0.9
+}
+],
+"view": "clear",
+"visible_evidence": "Irregular, ulcerated mucosa with a large, raised lesion and surrounding erythema."
+},
+{
+"order": 452,
+"row": 452,
+"galar_frame": 2325,
+"jpeg": "C:\\Users\\acer\\galar_data\\jpeg\\31\\002325.jpg",
+"status": "success",
+"section": "stomach",
+"findings": [],
+"view": "partly_obscured",
+"visible_evidence": "Mucosa with some whitish debris and a red area, partly obscured by debris or food residue."
+},
+{
+"order": 457,
+"row": 457,
+"galar_frame": 2350,
+"jpeg": "C:\\Users\\acer\\galar_data\\jpeg\\31\\002350.jpg",
+"status": "success",
+"section": "small intestine",
+"findings": [
+{
+"label": "ulcer",
+"confidence": 0.95
+}
+],
+"view": "clear",
+"visible_evidence": "A mucosal surface with a well-defined area of mucosal break with a white base and surrounding erythema."
+},
+{
+"order": 467,
+"row": 467,
+"galar_frame": 2400,
+"jpeg": "C:\\Users\\acer\\galar_data\\jpeg\\31\\002400.jpg",
+"status": "success",
+"section": "small intestine",
+"findings": [
+{
+"label": "ulcer",
+"confidence": 0.95
+}
+],
+"view": "clear",
+"visible_evidence": "Irregular mucosa with a large, dark, ulcerated area and surrounding erythema, with fibrinous exudate."
+},
+{
+"order": 469,
+"row": 469,
+"galar_frame": 2410,
+"jpeg": "C:\\Users\\acer\\galar_data\\jpeg\\31\\002410.jpg",
+"status": "success",
+"section": "small intestine",
+"findings": [],
+"view": "partly_obscured",
+"visible_evidence": "Mucosa with a large area covered by yellow-brown debris, underlying mucosa partly visible."
+},
+{
+"order": 476,
+"row": 476,
+"galar_frame": 2445,
+"jpeg": "C:\\Users\\acer\\galar_data\\jpeg\\31\\002445.jpg",
+"status": "success",
+"section": "small intestine",
+"findings": [],
+"view": "partly_obscured",
+"visible_evidence": "Red mucosa with overlying whitish debris and some obscuration, underlying villi partly visible."
+},
+{
+"order": 479,
+"row": 479,
+"galar_frame": 2460,
+"jpeg": "C:\\Users\\acer\\galar_data\\jpeg\\31\\002460.jpg",
+"status": "success",
+"section": "small intestine",
+"findings": [],
+"view": "obscured",
+"visible_evidence": "Mucosa is mostly obscured by debris and blur, with only vague outlines visible."
+},
+{
+"order": 480,
+"row": 480,
+"galar_frame": 2465,
+"jpeg": "C:\\Users\\acer\\galar_data\\jpeg\\31\\002465.jpg",
+"status": "success",
+"section": "small intestine",
+"findings": [],
+"view": "partly_obscured",
+"visible_evidence": "Mucosa partly visible with overlying yellowish debris and some whitish material."
+},
+{
+"order": 481,
+"row": 481,
+"galar_frame": 2470,
+"jpeg": "C:\\Users\\acer\\galar_data\\jpeg\\31\\002470.jpg",
+"status": "success",
+"section": "small intestine",
+"findings": [],
+"view": "clear",
+"visible_evidence": "Normal mucosa with a central dark opening and radiating folds, no lesions visible."
+},
+{
+"order": 483,
+"row": 483,
+"galar_frame": 2480,
+"jpeg": "C:\\Users\\acer\\galar_data\\jpeg\\31\\002480.jpg",
+"status": "success",
+"section": "small intestine",
+"findings": [
+{
+"label": "ulcer",
+"confidence": 0.8
+}
+],
+"view": "partly_obscured",
+"visible_evidence": "Mucosa with a dark, irregular lesion with a white base and some overlying debris; surrounding mucosa appears erythematous."
+},
+{
+"order": 484,
+"row": 484,
+"galar_frame": 2485,
+"jpeg": "C:\\Users\\acer\\galar_data\\jpeg\\31\\002485.jpg",
+"status": "success",
+"section": "small intestine",
+"findings": [],
+"view": "partly_obscured",
+"visible_evidence": "Mucosa with some red and white areas, partly covered by yellowish debris."
+},
+{
+"order": 485,
+"row": 485,
+"galar_frame": 2490,
+"jpeg": "C:\\Users\\acer\\galar_data\\jpeg\\31\\002490.jpg",
+"status": "success",
+"section": "small intestine",
+"findings": [],
+"view": "partly_obscured",
+"visible_evidence": "Mucosa with some food debris and partially visible villi."
+},
+{
+"order": 486,
+"row": 486,
+"galar_frame": 2495,
+"jpeg": "C:\\Users\\acer\\galar_data\\jpeg\\31\\002495.jpg",
+"status": "success",
+"section": "small intestine",
+"findings": [
+{
+"label": "ulcer",
+"confidence": 0.95
+}
+],
+"view": "clear",
+"visible_evidence": "A large mucosal break with a dark base and surrounding fibrinous material on erythematous mucosa."
+},
+{
+"order": 489,
+"row": 489,
+"galar_frame": 2510,
+"jpeg": "C:\\Users\\acer\\galar_data\\jpeg\\31\\002510.jpg",
+"status": "success",
+"section": "small intestine",
+"findings": [],
+"view": "partly_obscured",
+"visible_evidence": "Mucosa with overlying whitish debris and some food residue, partial view of villi."
+},
+{
+"order": 494,
+"row": 494,
+"galar_frame": 2535,
+"jpeg": "C:\\Users\\acer\\galar_data\\jpeg\\31\\002535.jpg",
+"status": "success",
+"section": "small intestine",
+"findings": [],
+"view": "partly_obscured",
+"visible_evidence": "Mucosa is partly visible with overlying whitish debris and some pinkish areas."
+},
+{
+"order": 500,
+"row": 500,
+"galar_frame": 2565,
+"jpeg": "C:\\Users\\acer\\galar_data\\jpeg\\31\\002565.jpg",
+"status": "success",
+"section": "esophagus",
+"findings": [
+{
+"label": "esophagitis",
+"confidence": 0.9
+}
+],
+"view": "partly_obscured",
+"visible_evidence": "Red mucosa with overlying whitish exudate and some bubbles, mucosal detail partly obscured."
+},
+{
+"order": 502,
+"row": 502,
+"galar_frame": 2575,
+"jpeg": "C:\\Users\\acer\\galar_data\\jpeg\\31\\002575.jpg",
+"status": "success",
+"section": "esophagus",
+"findings": [
+{
+"label": "esophagitis",
+"confidence": 0.8
+}
+],
+"view": "partly_obscured",
+"visible_evidence": "Reddened mucosa with white patches and some debris partially obscuring the view."
+},
+{
+"order": 503,
+"row": 503,
+"galar_frame": 2580,
+"jpeg": "C:\\Users\\acer\\galar_data\\jpeg\\31\\002580.jpg",
+"status": "success",
+"section": "stomach",
+"findings": [],
+"view": "clear",
+"visible_evidence": "Pink mucosa with normal folds and some light reflections, no lesions seen."
+},
+{
+"order": 504,
+"row": 504,
+"galar_frame": 2585,
+"jpeg": "C:\\Users\\acer\\galar_data\\jpeg\\31\\002585.jpg",
+"status": "success",
+"section": "small intestine",
+"findings": [],
+"view": "partly_obscured",
+"visible_evidence": "Mucosa with areas of redness and whitish debris partially obscuring the view, with visible folds."
+},
+{
+"order": 507,
+"row": 507,
+"galar_frame": 2600,
+"jpeg": "C:\\Users\\acer\\galar_data\\jpeg\\31\\002600.jpg",
+"status": "success",
+"section": "small intestine",
+"findings": [],
+"view": "partly_obscured",
+"visible_evidence": "Reddish mucosa with overlying yellowish bubbles and foam obscuring part of the view."
+},
+{
+"order": 512,
+"row": 512,
+"galar_frame": 2625,
+"jpeg": "C:\\Users\\acer\\galar_data\\jpeg\\31\\002625.jpg",
+"status": "success",
+"section": "stomach",
+"findings": [],
+"view": "partly_obscured",
+"visible_evidence": "Mucosa with prominent folds and yellowish fluid or debris partially covering the surface."
+},
+{
+"order": 514,
+"row": 514,
+"galar_frame": 2635,
+"jpeg": "C:\\Users\\acer\\galar_data\\jpeg\\31\\002635.jpg",
+"status": "success",
+"section": "small intestine",
+"findings": [],
+"view": "obscured",
+"visible_evidence": "Yellowish debris and bubbles cover most of the mucosa, with only small areas of underlying mucosa visible."
+},
+{
+"order": 517,
+"row": 517,
+"galar_frame": 2650,
+"jpeg": "C:\\Users\\acer\\galar_data\\jpeg\\31\\002650.jpg",
+"status": "success",
+"section": "small intestine",
+"findings": [],
+"view": "partly_obscured",
+"visible_evidence": "Pink mucosa with overlying white and yellow debris, no clear mucosal lesion visible."
+},
+{
+"order": 529,
+"row": 529,
+"galar_frame": 2710,
+"jpeg": "C:\\Users\\acer\\galar_data\\jpeg\\31\\002710.jpg",
+"status": "success",
+"section": "small intestine",
+"findings": [],
+"view": "partly_obscured",
+"visible_evidence": "Mucosa with villi partly visible, obscured by bubbles and yellowish fluid."
+},
+{
+"order": 532,
+"row": 532,
+"galar_frame": 2725,
+"jpeg": "C:\\Users\\acer\\galar_data\\jpeg\\31\\002725.jpg",
+"status": "success",
+"section": "small intestine",
+"findings": [],
+"view": "obscured",
+"visible_evidence": "Mucosa is mostly covered by bubbles and foam, underlying details are not visible."
+},
+{
+"order": 539,
+"row": 539,
+"galar_frame": 2760,
+"jpeg": "C:\\Users\\acer\\galar_data\\jpeg\\31\\002760.jpg",
+"status": "success",
+"section": "stomach",
+"findings": [],
+"view": "partly_obscured",
+"visible_evidence": "Patchy red and yellow mucosa with some obscuring debris or fluid."
+},
+{
+"order": 541,
+"row": 541,
+"galar_frame": 2770,
+"jpeg": "C:\\Users\\acer\\galar_data\\jpeg\\31\\002770.jpg",
+"status": "success",
+"section": "esophagus",
+"findings": [
+{
+"label": "esophagitis",
+"confidence": 0.95
+}
+],
+"view": "clear",
+"visible_evidence": "Red mucosa with extensive whitish exudate and irregular surface."
+},
+{
+"order": 544,
+"row": 544,
+"galar_frame": 2785,
+"jpeg": "C:\\Users\\acer\\galar_data\\jpeg\\31\\002785.jpg",
+"status": "success",
+"section": "esophagus",
+"findings": [],
+"view": "partly_obscured",
+"visible_evidence": "Red mucosa with overlying whitish debris and streaks, some mucosal detail visible."
+},
+{
+"order": 547,
+"row": 547,
+"galar_frame": 2800,
+"jpeg": "C:\\Users\\acer\\galar_data\\jpeg\\31\\002800.jpg",
+"status": "success",
+"section": "esophagus",
+"findings": [
+{
+"label": "esophagitis",
+"confidence": 0.8
+}
+],
+"view": "partly_obscured",
+"visible_evidence": "Mucosa with areas of redness and overlying whitish debris, some mucosa visible beneath."
+},
+{
+"order": 549,
+"row": 549,
+"galar_frame": 2810,
+"jpeg": "C:\\Users\\acer\\galar_data\\jpeg\\31\\002810.jpg",
+"status": "success",
+"section": "stomach",
+"findings": [],
+"view": "partly_obscured",
+"visible_evidence": "Mucosa with visible folds and some yellowish fluid or debris partially obscuring the view."
+},
+{
+"order": 551,
+"row": 551,
+"galar_frame": 2820,
+"jpeg": "C:\\Users\\acer\\galar_data\\jpeg\\31\\002820.jpg",
+"status": "success",
+"section": "small intestine",
+"findings": [],
+"view": "obscured",
+"visible_evidence": "Mucosa is mostly obscured by bubbles and debris."
+},
+{
+"order": 566,
+"row": 566,
+"galar_frame": 2895,
+"jpeg": "C:\\Users\\acer\\galar_data\\jpeg\\31\\002895.jpg",
+"status": "success",
+"section": "small intestine",
+"findings": [
+{
+"label": "ulcer",
+"confidence": 0.7
+}
+],
+"view": "partly_obscured",
+"visible_evidence": "Mucosa with a yellowish area and overlying dark fluid partially obscuring the view."
+},
+{
+"order": 569,
+"row": 569,
+"galar_frame": 2910,
+"jpeg": "C:\\Users\\acer\\galar_data\\jpeg\\31\\002910.jpg",
+"status": "success",
+"section": "small intestine",
+"findings": [
+{
+"label": "ulcer",
+"confidence": 0.95
+}
+],
+"view": "clear",
+"visible_evidence": "Multiple round mucosal defects with white bases and red rims, surrounded by normal mucosa."
+},
+{
+"order": 571,
+"row": 571,
+"galar_frame": 2920,
+"jpeg": "C:\\Users\\acer\\galar_data\\jpeg\\31\\002920.jpg",
+"status": "success",
+"section": "small intestine",
+"findings": [],
+"view": "partly_obscured",
+"visible_evidence": "Mucosa with some debris and a white strand, two prominent rounded structures, and some red areas."
+},
+{
+"order": 572,
+"row": 572,
+"galar_frame": 2925,
+"jpeg": "C:\\Users\\acer\\galar_data\\jpeg\\31\\002925.jpg",
+"status": "success",
+"section": "small intestine",
+"findings": [],
+"view": "obscured",
+"visible_evidence": "Mucosa is mostly obscured by bubbles and debris, with only small areas of the wall visible."
+},
+{
+"order": 573,
+"row": 573,
+"galar_frame": 2930,
+"jpeg": "C:\\Users\\acer\\galar_data\\jpeg\\31\\002930.jpg",
+"status": "success",
+"section": "small intestine",
+"findings": [],
+"view": "clear",
+"visible_evidence": "Mucosa with normal villi and some folds, no debris or fluid."
+},
+{
+"order": 574,
+"row": 574,
+"galar_frame": 2935,
+"jpeg": "C:\\Users\\acer\\galar_data\\jpeg\\31\\002935.jpg",
+"status": "success",
+"section": "small intestine",
+"findings": [],
+"view": "partly_obscured",
+"visible_evidence": "Mucosa with some yellowish debris and bubbles partially obscuring the view; underlying mucosa appears normal."
+},
+{
+"order": 585,
+"row": 585,
+"galar_frame": 2990,
+"jpeg": "C:\\Users\\acer\\galar_data\\jpeg\\31\\002990.jpg",
+"status": "success",
+"section": "small intestine",
+"findings": [],
+"view": "partly_obscured",
+"visible_evidence": "Mucosa with villi is partly visible, with numerous bubbles and some fluid obscuring part of the view."
+},
+{
+"order": 586,
+"row": 586,
+"galar_frame": 2995,
+"jpeg": "C:\\Users\\acer\\galar_data\\jpeg\\31\\002995.jpg",
+"status": "success",
+"section": "small intestine",
+"findings": [],
+"view": "partly_obscured",
+"visible_evidence": "Mucosa with villi partly visible, covered by bubbles and yellowish fluid."
+},
+{
+"order": 590,
+"row": 590,
+"galar_frame": 3015,
+"jpeg": "C:\\Users\\acer\\galar_data\\jpeg\\31\\003015.jpg",
+"status": "success",
+"section": "small intestine",
+"findings": [],
+"view": "obscured",
+"visible_evidence": "Mucosa is mostly covered by bubbles and foam, underlying surface not clearly visible."
+},
+{
+"order": 593,
+"row": 593,
+"galar_frame": 3030,
+"jpeg": "C:\\Users\\acer\\galar_data\\jpeg\\31\\003030.jpg",
+"status": "success",
+"section": "stomach",
+"findings": [
+{
+"label": "cancer",
+"confidence": 0.95
+}
+],
+"view": "clear",
+"visible_evidence": "Irregular, ulcerated, and infiltrative mucosal lesion with a necrotic base and raised borders."
+},
+{
+"order": 595,
+"row": 595,
+"galar_frame": 3040,
+"jpeg": "C:\\Users\\acer\\galar_data\\jpeg\\31\\003040.jpg",
+"status": "success",
+"section": "stomach",
+"findings": [],
+"view": "partly_obscured",
+"visible_evidence": "Mucosa with some bubbles and a large area of whitish debris or coating, with underlying erythematous mucosa."
+},
+{
+"order": 597,
+"row": 597,
+"galar_frame": 3050,
+"jpeg": "C:\\Users\\acer\\galar_data\\jpeg\\31\\003050.jpg",
+"status": "success",
+"section": "small intestine",
+"findings": [],
+"view": "partly_obscured",
+"visible_evidence": "Mucosa and folds are partly visible with overlying yellow fluid and bubbles."
+},
+{
+"order": 598,
+"row": 598,
+"galar_frame": 3055,
+"jpeg": "C:\\Users\\acer\\galar_data\\jpeg\\31\\003055.jpg",
+"status": "success",
+"section": "small intestine",
+"findings": [],
+"view": "partly_obscured",
+"visible_evidence": "Mucosa with villi partly visible, central area covered by bubbles and some fluid."
+},
+{
+"order": 603,
+"row": 603,
+"galar_frame": 3080,
+"jpeg": "C:\\Users\\acer\\galar_data\\jpeg\\31\\003080.jpg",
+"status": "success",
+"section": "small intestine",
+"findings": [],
+"view": "obscured",
+"visible_evidence": "Bubbles and some underlying mucosa are visible, but most of the surface is covered."
+},
+{
+"order": 608,
+"row": 608,
+"galar_frame": 3105,
+"jpeg": "C:\\Users\\acer\\galar_data\\jpeg\\31\\003105.jpg",
+"status": "success",
+"section": "small intestine",
+"findings": [],
+"view": "partly_obscured",
+"visible_evidence": "Mucosa with villi visible in the upper half, bubbles and foam covering the lower half."
+},
+{
+"order": 609,
+"row": 609,
+"galar_frame": 3110,
+"jpeg": "C:\\Users\\acer\\galar_data\\jpeg\\31\\003110.jpg",
+"status": "success",
+"section": "small intestine",
+"findings": [],
+"view": "partly_obscured",
+"visible_evidence": "Mucosa with visible villi and numerous bubbles partially obscuring the view."
+},
+{
+"order": 612,
+"row": 612,
+"galar_frame": 3125,
+"jpeg": "C:\\Users\\acer\\galar_data\\jpeg\\31\\003125.jpg",
+"status": "success",
+"section": "small intestine",
+"findings": [
+{
+"label": "ulcer",
+"confidence": 0.95
+}
+],
+"view": "clear",
+"visible_evidence": "Mucosa with a large, irregular, ulcerated lesion with a white fibrin base and surrounding erythema."
+},
+{
+"order": 614,
+"row": 614,
+"galar_frame": 3135,
+"jpeg": "C:\\Users\\acer\\galar_data\\jpeg\\31\\003135.jpg",
+"status": "success",
+"section": "small intestine",
+"findings": [],
+"view": "clear",
+"visible_evidence": "Normal mucosa and villi are visible with some folds, no lesions or abnormal findings."
+},
+{
+"order": 615,
+"row": 615,
+"galar_frame": 3140,
+"jpeg": "C:\\Users\\acer\\galar_data\\jpeg\\31\\003140.jpg",
+"status": "success",
+"section": "small intestine",
+"findings": [
+{
+"label": "cancer",
+"confidence": 0.95
+}
+],
+"view": "clear",
+"visible_evidence": "Mucosa with a large, irregular, protruding lesion with a red surface and some ulceration."
+},
+{
+"order": 619,
+"row": 619,
+"galar_frame": 3160,
+"jpeg": "C:\\Users\\acer\\galar_data\\jpeg\\31\\003160.jpg",
+"status": "success",
+"section": "stomach",
+"findings": [],
+"view": "partly_obscured",
+"visible_evidence": "Mucosa with overlying yellowish debris and bubbles, underlying folds visible."
+},
+{
+"order": 625,
+"row": 625,
+"galar_frame": 3190,
+"jpeg": "C:\\Users\\acer\\galar_data\\jpeg\\31\\003190.jpg",
+"status": "success",
+"section": "stomach",
+"findings": [],
+"view": "partly_obscured",
+"visible_evidence": "Pink mucosa with overlying bubbles and some yellowish fluid partially obscuring the view."
+},
+{
+"order": 629,
+"row": 629,
+"galar_frame": 3210,
+"jpeg": "C:\\Users\\acer\\galar_data\\jpeg\\31\\003210.jpg",
+"status": "success",
+"section": "small intestine",
+"findings": [
+{
+"label": "ulcer",
+"confidence": 0.95
+}
+],
+"view": "clear",
+"visible_evidence": "Pink mucosa with a linear white lesion with depth and a red rim, surrounded by normal tissue."
+},
+{
+"order": 634,
+"row": 634,
+"galar_frame": 3235,
+"jpeg": "C:\\Users\\acer\\galar_data\\jpeg\\31\\003235.jpg",
+"status": "success",
+"section": "small intestine",
+"findings": [],
+"view": "partly_obscured",
+"visible_evidence": "Mucosa with villi partly visible, covered by yellow fluid and bubbles."
+},
+{
+"order": 635,
+"row": 635,
+"galar_frame": 3240,
+"jpeg": "C:\\Users\\acer\\galar_data\\jpeg\\31\\003240.jpg",
+"status": "success",
+"section": "small intestine",
+"findings": [],
+"view": "partly_obscured",
+"visible_evidence": "Mucosa with a patch of yellowish debris or residue partially covering the surface."
+},
+{
+"order": 647,
+"row": 647,
+"galar_frame": 3300,
+"jpeg": "C:\\Users\\acer\\galar_data\\jpeg\\31\\003300.jpg",
+"status": "success",
+"section": "small intestine",
+"findings": [
+{
+"label": "ulcer",
+"confidence": 0.95
+}
+],
+"view": "clear",
+"visible_evidence": "Mucosa with a well-defined area of mucosal break with a yellowish base and surrounding erythema."
+},
+{
+"order": 657,
+"row": 657,
+"galar_frame": 3350,
+"jpeg": "C:\\Users\\acer\\galar_data\\jpeg\\31\\003350.jpg",
+"status": "success",
+"section": "small intestine",
+"findings": [],
+"view": "partly_obscured",
+"visible_evidence": "Mucosa with visible folds and overlying bubbles and fluid, no clear lesions."
+},
+{
+"order": 659,
+"row": 659,
+"galar_frame": 3360,
+"jpeg": "C:\\Users\\acer\\galar_data\\jpeg\\31\\003360.jpg",
+"status": "success",
+"section": "small intestine",
+"findings": [],
+"view": "partly_obscured",
+"visible_evidence": "Pink mucosa with overlying bubbles and some fluid partially obscuring the view."
+},
+{
+"order": 661,
+"row": 661,
+"galar_frame": 3370,
+"jpeg": "C:\\Users\\acer\\galar_data\\jpeg\\31\\003370.jpg",
+"status": "success",
+"section": "small intestine",
+"findings": [],
+"view": "partly_obscured",
+"visible_evidence": "Mucosa with villi is visible, partly covered by bubbles and some yellowish fluid."
+},
+{
+"order": 662,
+"row": 662,
+"galar_frame": 3375,
+"jpeg": "C:\\Users\\acer\\galar_data\\jpeg\\31\\003375.jpg",
+"status": "success",
+"section": "small intestine",
+"findings": [],
+"view": "partly_obscured",
+"visible_evidence": "Mucosa with villi partly visible, bubbles and some yellowish fluid obscuring part of the view."
+},
+{
+"order": 663,
+"row": 663,
+"galar_frame": 3380,
+"jpeg": "C:\\Users\\acer\\galar_data\\jpeg\\31\\003380.jpg",
+"status": "success",
+"section": "small intestine",
+"findings": [],
+"view": "partly_obscured",
+"visible_evidence": "Pink mucosa with villi partly visible, bubbles and some fluid obscuring part of the view."
+},
+{
+"order": 668,
+"row": 668,
+"galar_frame": 3405,
+"jpeg": "C:\\Users\\acer\\galar_data\\jpeg\\31\\003405.jpg",
+"status": "success",
+"section": "small intestine",
+"findings": [],
+"view": "partly_obscured",
+"visible_evidence": "Mucosa with overlying bubbles and foam partially obscuring the view."
+},
+{
+"order": 669,
+"row": 669,
+"galar_frame": 3410,
+"jpeg": "C:\\Users\\acer\\galar_data\\jpeg\\31\\003410.jpg",
+"status": "success",
+"section": "small intestine",
+"findings": [],
+"view": "partly_obscured",
+"visible_evidence": "Mucosa with normal folds and villi, bubbles and some fluid partially obscuring the view."
+},
+{
+"order": 670,
+"row": 670,
+"galar_frame": 3415,
+"jpeg": "C:\\Users\\acer\\galar_data\\jpeg\\31\\003415.jpg",
+"status": "success",
+"section": "small intestine",
+"findings": [],
+"view": "partly_obscured",
+"visible_evidence": "Mucosa with some red and white areas, partly obscured by bubbles or debris."
+},
+{
+"order": 674,
+"row": 674,
+"galar_frame": 3435,
+"jpeg": "C:\\Users\\acer\\galar_data\\jpeg\\31\\003435.jpg",
+"status": "success",
+"section": "small intestine",
+"findings": [],
+"view": "obscured",
+"visible_evidence": "Mucosa is mostly covered by debris and possibly food residue, with only small areas of the underlying surface visible."
+},
+{
+"order": 679,
+"row": 679,
+"galar_frame": 3460,
+"jpeg": "C:\\Users\\acer\\galar_data\\jpeg\\31\\003460.jpg",
+"status": "success",
+"section": "small intestine",
+"findings": [],
+"view": "partly_obscured",
+"visible_evidence": "Mucosa with overlying whitish and yellowish debris, some underlying pink mucosa visible."
+},
+{
+"order": 686,
+"row": 686,
+"galar_frame": 3495,
+"jpeg": "C:\\Users\\acer\\galar_data\\jpeg\\31\\003495.jpg",
+"status": "success",
+"section": "small intestine",
+"findings": [],
+"view": "partly_obscured",
+"visible_evidence": "Mucosa with normal folds and villi, bubbles and some fluid partially obscuring the view."
+},
+{
+"order": 689,
+"row": 689,
+"galar_frame": 3510,
+"jpeg": "C:\\Users\\acer\\galar_data\\jpeg\\31\\003510.jpg",
+"status": "success",
+"section": "small intestine",
+"findings": [],
+"view": "partly_obscured",
+"visible_evidence": "Mucosa with villi is partly visible, with numerous bubbles and some fluid obscuring the lower part of the frame."
+},
+{
+"order": 696,
+"row": 696,
+"galar_frame": 3545,
+"jpeg": "C:\\Users\\acer\\galar_data\\jpeg\\31\\003545.jpg",
+"status": "success",
+"section": "small intestine",
+"findings": [],
+"view": "partly_obscured",
+"visible_evidence": "Patch of red mucosa with overlying debris and some whitish material, mucosal details partly obscured."
+},
+{
+"order": 705,
+"row": 705,
+"galar_frame": 3590,
+"jpeg": "C:\\Users\\acer\\galar_data\\jpeg\\31\\003590.jpg",
+"status": "success",
+"section": "small intestine",
+"findings": [],
+"view": "obscured",
+"visible_evidence": "Dark, blurred image with a reddish area and some reflective surfaces, mucosa not clearly visible."
+},
+{
+"order": 706,
+"row": 706,
+"galar_frame": 3595,
+"jpeg": "C:\\Users\\acer\\galar_data\\jpeg\\31\\003595.jpg",
+"status": "success",
+"section": "small intestine",
+"findings": [],
+"view": "obscured",
+"visible_evidence": "Dark, blurred image with no clear mucosal detail visible."
+},
+{
+"order": 715,
+"row": 715,
+"galar_frame": 3640,
+"jpeg": "C:\\Users\\acer\\galar_data\\jpeg\\31\\003640.jpg",
+"status": "success",
+"section": "small intestine",
+"findings": [
+{
+"label": "cancer",
+"confidence": 0.8
+}
+],
+"view": "partly_obscured",
+"visible_evidence": "A large, irregular, raised lesion with a pale and red surface is visible in the upper left; the rest of the mucosa is partly obscured."
+},
+{
+"order": 718,
+"row": 718,
+"galar_frame": 3655,
+"jpeg": "C:\\Users\\acer\\galar_data\\jpeg\\31\\003655.jpg",
+"status": "success",
+"section": "colon",
+"findings": [
+{
+"label": "cancer",
+"confidence": 0.9
+}
+],
+"view": "clear",
+"visible_evidence": "Mucosa with a large, irregular, ulcerated lesion with a red base and some white exudate."
+},
+{
+"order": 719,
+"row": 719,
+"galar_frame": 3660,
+"jpeg": "C:\\Users\\acer\\galar_data\\jpeg\\31\\003660.jpg",
+"status": "success",
+"section": "small intestine",
+"findings": [],
+"view": "partly_obscured",
+"visible_evidence": "Mucosa with some visible folds, bubbles, and debris partially covering the view."
+},
+{
+"order": 722,
+"row": 722,
+"galar_frame": 3675,
+"jpeg": "C:\\Users\\acer\\galar_data\\jpeg\\31\\003675.jpg",
+"status": "success",
+"section": "esophagus",
+"findings": [],
+"view": "partly_obscured",
+"visible_evidence": "Mucosa with some bubbles and fluid partially obscuring the view, no clear lesions seen."
+},
+{
+"order": 724,
+"row": 724,
+"galar_frame": 3685,
+"jpeg": "C:\\Users\\acer\\galar_data\\jpeg\\31\\003685.jpg",
+"status": "success",
+"section": "small intestine",
+"findings": [
+{
+"label": "cancer",
+"confidence": 0.9
+}
+],
+"view": "clear",
+"visible_evidence": "Irregular, ulcerated mucosa with a large, dark lesion and surrounding discoloration."
+},
+{
+"order": 725,
+"row": 725,
+"galar_frame": 3690,
+"jpeg": "C:\\Users\\acer\\galar_data\\jpeg\\31\\003690.jpg",
+"status": "success",
+"section": "stomach",
+"findings": [
+{
+"label": "ulcer",
+"confidence": 0.95
+}
+],
+"view": "clear",
+"visible_evidence": "A large, irregular, dark lesion with a depressed center and surrounding mucosal changes is visible."
+},
+{
+"order": 726,
+"row": 726,
+"galar_frame": 3695,
+"jpeg": "C:\\Users\\acer\\galar_data\\jpeg\\31\\003695.jpg",
+"status": "success",
+"section": "small intestine",
+"findings": [],
+"view": "partly_obscured",
+"visible_evidence": "Mucosa with some bubbles and whitish debris partially covering the surface."
+},
+{
+"order": 729,
+"row": 729,
+"galar_frame": 3710,
+"jpeg": "C:\\Users\\acer\\galar_data\\jpeg\\31\\003710.jpg",
+"status": "success",
+"section": "small intestine",
+"findings": [],
+"view": "partly_obscured",
+"visible_evidence": "Mucosa with villi partly visible, bubbles and yellowish fluid obscuring part of the view."
+},
+{
+"order": 731,
+"row": 731,
+"galar_frame": 3720,
+"jpeg": "C:\\Users\\acer\\galar_data\\jpeg\\31\\003720.jpg",
+"status": "success",
+"section": "small intestine",
+"findings": [],
+"view": "partly_obscured",
+"visible_evidence": "Mucosa with visible folds and overlying bubbles partially obscuring the view."
+},
+{
+"order": 732,
+"row": 732,
+"galar_frame": 3725,
+"jpeg": "C:\\Users\\acer\\galar_data\\jpeg\\31\\003725.jpg",
+"status": "success",
+"section": "small intestine",
+"findings": [],
+"view": "partly_obscured",
+"visible_evidence": "Red mucosa with overlying bubbles and some whitish debris, mucosal surface partly visible."
+},
+{
+"order": 735,
+"row": 735,
+"galar_frame": 3740,
+"jpeg": "C:\\Users\\acer\\galar_data\\jpeg\\31\\003740.jpg",
+"status": "success",
+"section": "small intestine",
+"findings": [],
+"view": "obscured",
+"visible_evidence": "Mucosa is mostly obscured by debris and possibly bile, with only a small area of reddish tissue visible."
+},
+{
+"order": 744,
+"row": 744,
+"galar_frame": 3785,
+"jpeg": "C:\\Users\\acer\\galar_data\\jpeg\\31\\003785.jpg",
+"status": "success",
+"section": "small intestine",
+"findings": [],
+"view": "obscured",
+"visible_evidence": "Mucosa is mostly covered by debris and possibly bile, with only vague outlines of the wall visible."
+},
+{
+"order": 754,
+"row": 754,
+"galar_frame": 3835,
+"jpeg": "C:\\Users\\acer\\galar_data\\jpeg\\31\\003835.jpg",
+"status": "success",
+"section": "small intestine",
+"findings": [],
+"view": "obscured",
+"visible_evidence": "Dark, blurred image with indistinct mucosal detail."
+},
+{
+"order": 756,
+"row": 756,
+"galar_frame": 3845,
+"jpeg": "C:\\Users\\acer\\galar_data\\jpeg\\31\\003845.jpg",
+"status": "success",
+"section": "small intestine",
+"findings": [],
+"view": "obscured",
+"visible_evidence": "Dark, blurred image with indistinct mucosal features."
+},
+{
+"order": 790,
+"row": 790,
+"galar_frame": 4015,
+"jpeg": "C:\\Users\\acer\\galar_data\\jpeg\\31\\004015.jpg",
+"status": "success",
+"section": "small intestine",
+"findings": [],
+"view": "obscured",
+"visible_evidence": "Mucosa is not clearly visible due to blur and darkness."
+},
+{
+"order": 793,
+"row": 793,
+"galar_frame": 4030,
+"jpeg": "C:\\Users\\acer\\galar_data\\jpeg\\31\\004030.jpg",
+"status": "success",
+"section": "small intestine",
+"findings": [],
+"view": "partly_obscured",
+"visible_evidence": "Part of the mucosa is visible with some villi and a large amount of yellowish debris or fluid partially covering the surface."
+},
+{
+"order": 801,
+"row": 801,
+"galar_frame": 4070,
+"jpeg": "C:\\Users\\acer\\galar_data\\jpeg\\31\\004070.jpg",
+"status": "success",
+"section": "small intestine",
+"findings": [],
+"view": "partly_obscured",
+"visible_evidence": "Mucosa with areas of yellowish debris and bubbles partially obscuring the view."
+},
+{
+"order": 802,
+"row": 802,
+"galar_frame": 4075,
+"jpeg": "C:\\Users\\acer\\galar_data\\jpeg\\31\\004075.jpg",
+"status": "success",
+"section": "small intestine",
+"findings": [
+{
+"label": "ulcer",
+"confidence": 0.95
+}
+],
+"view": "clear",
+"visible_evidence": "Irregular mucosa with a large, deep mucosal break with a yellowish base and surrounding erythema."
+},
+{
+"order": 803,
+"row": 803,
+"galar_frame": 4080,
+"jpeg": "C:\\Users\\acer\\galar_data\\jpeg\\31\\004080.jpg",
+"status": "success",
+"section": "small intestine",
+"findings": [
+{
+"label": "ulcer",
+"confidence": 0.95
+}
+],
+"view": "clear",
+"visible_evidence": "A large, irregular, ulcerated lesion with a fibrinous base and surrounding erythema is visible on the mucosa."
+},
+{
+"order": 804,
+"row": 804,
+"galar_frame": 4085,
+"jpeg": "C:\\Users\\acer\\galar_data\\jpeg\\31\\004085.jpg",
+"status": "success",
+"section": "small intestine",
+"findings": [],
+"view": "partly_obscured",
+"visible_evidence": "Mucosa partly covered by bubbles and food debris, with some underlying villi and folds visible."
+},
+{
+"order": 806,
+"row": 806,
+"galar_frame": 4095,
+"jpeg": "C:\\Users\\acer\\galar_data\\jpeg\\31\\004095.jpg",
+"status": "success",
+"section": "stomach",
+"findings": [],
+"view": "partly_obscured",
+"visible_evidence": "Mucosa partly covered by yellowish debris and bubbles, underlying mucosa appears reddish."
+},
+{
+"order": 808,
+"row": 808,
+"galar_frame": 4105,
+"jpeg": "C:\\Users\\acer\\galar_data\\jpeg\\31\\004105.jpg",
+"status": "success",
+"section": "stomach",
+"findings": [],
+"view": "partly_obscured",
+"visible_evidence": "Pink mucosa with overlying yellowish debris or fluid, mucosal surface partly visible."
+},
+{
+"order": 812,
+"row": 812,
+"galar_frame": 4125,
+"jpeg": "C:\\Users\\acer\\galar_data\\jpeg\\31\\004125.jpg",
+"status": "success",
+"section": "small intestine",
+"findings": [],
+"view": "obscured",
+"visible_evidence": "Mucosa is mostly covered by yellow and white debris, with only small areas of underlying mucosa visible."
+},
+{
+"order": 815,
+"row": 815,
+"galar_frame": 4140,
+"jpeg": "C:\\Users\\acer\\galar_data\\jpeg\\31\\004140.jpg",
+"status": "success",
+"section": "small intestine",
+"findings": [],
+"view": "partly_obscured",
+"visible_evidence": "Mucosa with villi is partly visible, with yellowish debris obscuring part of the view."
+},
+{
+"order": 817,
+"row": 817,
+"galar_frame": 4150,
+"jpeg": "C:\\Users\\acer\\galar_data\\jpeg\\31\\004150.jpg",
+"status": "success",
+"section": "small intestine",
+"findings": [
+{
+"label": "celiac",
+"confidence": 0.95
+}
+],
+"view": "clear",
+"visible_evidence": "Pink mucosa with prominent linear furrows and fissures, no debris or bubbles."
+},
+{
+"order": 821,
+"row": 821,
+"galar_frame": 4170,
+"jpeg": "C:\\Users\\acer\\galar_data\\jpeg\\31\\004170.jpg",
+"status": "success",
+"section": "small intestine",
+"findings": [],
+"view": "partly_obscured",
+"visible_evidence": "Pink mucosa with overlying bubbles and foam, some villi visible at the periphery."
+},
+{
+"order": 836,
+"row": 836,
+"galar_frame": 4245,
+"jpeg": "C:\\Users\\acer\\galar_data\\jpeg\\31\\004245.jpg",
+"status": "success",
+"section": "stomach",
+"findings": [],
+"view": "partly_obscured",
+"visible_evidence": "Pink mucosa with overlying bubbles and foam partially obscuring the view."
+},
+{
+"order": 837,
+"row": 837,
+"galar_frame": 4250,
+"jpeg": "C:\\Users\\acer\\galar_data\\jpeg\\31\\004250.jpg",
+"status": "success",
+"section": "stomach",
+"findings": [],
+"view": "partly_obscured",
+"visible_evidence": "Pink mucosa with overlying bubbles and foam partially obscuring the view."
+},
+{
+"order": 843,
+"row": 843,
+"galar_frame": 4280,
+"jpeg": "C:\\Users\\acer\\galar_data\\jpeg\\31\\004280.jpg",
+"status": "success",
+"section": "small intestine",
+"findings": [],
+"view": "partly_obscured",
+"visible_evidence": "Red mucosa with yellowish debris and some bubbles partially obscuring the view."
+},
+{
+"order": 845,
+"row": 845,
+"galar_frame": 4290,
+"jpeg": "C:\\Users\\acer\\galar_data\\jpeg\\31\\004290.jpg",
+"status": "success",
+"section": "small intestine",
+"findings": [],
+"view": "partly_obscured",
+"visible_evidence": "Mucosa with visible villi and overlying bubbles and yellowish fluid."
+},
+{
+"order": 846,
+"row": 846,
+"galar_frame": 4295,
+"jpeg": "C:\\Users\\acer\\galar_data\\jpeg\\31\\004295.jpg",
+"status": "success",
+"section": "small intestine",
+"findings": [],
+"view": "partly_obscured",
+"visible_evidence": "Mucosa with overlying yellowish bubbles and foam, underlying villi partly visible."
+},
+{
+"order": 853,
+"row": 853,
+"galar_frame": 4330,
+"jpeg": "C:\\Users\\acer\\galar_data\\jpeg\\31\\004330.jpg",
+"status": "success",
+"section": "small intestine",
+"findings": [],
+"view": "partly_obscured",
+"visible_evidence": "Mucosa with overlying yellowish material and bubbles, underlying mucosa partly visible."
+},
+{
+"order": 854,
+"row": 854,
+"galar_frame": 4335,
+"jpeg": "C:\\Users\\acer\\galar_data\\jpeg\\31\\004335.jpg",
+"status": "success",
+"section": "stomach",
+"findings": [],
+"view": "partly_obscured",
+"visible_evidence": "Reddish mucosa with yellow fluid and bubbles partially covering the surface."
+},
+{
+"order": 856,
+"row": 856,
+"galar_frame": 4345,
+"jpeg": "C:\\Users\\acer\\galar_data\\jpeg\\31\\004345.jpg",
+"status": "success",
+"section": "stomach",
+"findings": [],
+"view": "partly_obscured",
+"visible_evidence": "Reddish mucosa with overlying yellowish fluid and bubbles partially obscuring the view."
+},
+{
+"order": 860,
+"row": 860,
+"galar_frame": 4365,
+"jpeg": "C:\\Users\\acer\\galar_data\\jpeg\\31\\004365.jpg",
+"status": "success",
+"section": "small intestine",
+"findings": [],
+"view": "obscured",
+"visible_evidence": "Mucosa is mostly obscured by yellowish debris and blur, with only vague outlines visible."
+},
+{
+"order": 861,
+"row": 861,
+"galar_frame": 4370,
+"jpeg": "C:\\Users\\acer\\galar_data\\jpeg\\31\\004370.jpg",
+"status": "success",
+"section": "small intestine",
+"findings": [],
+"view": "partly_obscured",
+"visible_evidence": "Mucosa with some red and white areas, partly obscured by debris or fluid."
+},
+{
+"order": 865,
+"row": 865,
+"galar_frame": 4390,
+"jpeg": "C:\\Users\\acer\\galar_data\\jpeg\\31\\004390.jpg",
+"status": "success",
+"section": "small intestine",
+"findings": [],
+"view": "obscured",
+"visible_evidence": "Mucosa is mostly obscured by debris and blur, with only vague outlines visible."
+},
+{
+"order": 876,
+"row": 876,
+"galar_frame": 4445,
+"jpeg": "C:\\Users\\acer\\galar_data\\jpeg\\31\\004445.jpg",
+"status": "success",
+"section": "small intestine",
+"findings": [],
+"view": "partly_obscured",
+"visible_evidence": "Mucosa with some debris and partial redness, folds visible, some areas obscured by debris."
+},
+{
+"order": 877,
+"row": 877,
+"galar_frame": 4450,
+"jpeg": "C:\\Users\\acer\\galar_data\\jpeg\\31\\004450.jpg",
+"status": "success",
+"section": "stomach",
+"findings": [],
+"view": "partly_obscured",
+"visible_evidence": "Pink mucosa with prominent folds and overlying bubbles partially obscuring the view."
+},
+{
+"order": 883,
+"row": 883,
+"galar_frame": 4480,
+"jpeg": "C:\\Users\\acer\\galar_data\\jpeg\\31\\004480.jpg",
+"status": "success",
+"section": "small intestine",
+"findings": [],
+"view": "partly_obscured",
+"visible_evidence": "Mucosa with some villi visible, partly covered by food debris and bubbles."
+},
+{
+"order": 885,
+"row": 885,
+"galar_frame": 4490,
+"jpeg": "C:\\Users\\acer\\galar_data\\jpeg\\31\\004490.jpg",
+"status": "success",
+"section": "small intestine",
+"findings": [],
+"view": "clear",
+"visible_evidence": "Mucosa with a patch of redness and a small white area, with normal folds and some light reflection."
+},
+{
+"order": 892,
+"row": 892,
+"galar_frame": 4525,
+"jpeg": "C:\\Users\\acer\\galar_data\\jpeg\\31\\004525.jpg",
+"status": "success",
+"section": "small intestine",
+"findings": [],
+"view": "partly_obscured",
+"visible_evidence": "Mucosa with normal folds and villi, partially covered by bubbles and foam."
+},
+{
+"order": 899,
+"row": 899,
+"galar_frame": 4560,
+"jpeg": "C:\\Users\\acer\\galar_data\\jpeg\\31\\004560.jpg",
+"status": "success",
+"section": "small intestine",
+"findings": [],
+"view": "clear",
+"visible_evidence": "A close-up view of a rounded, raised mucosal structure with normal coloration and no visible mucosal breaks or abnormal vascularity."
+},
+{
+"order": 906,
+"row": 906,
+"galar_frame": 4595,
+"jpeg": "C:\\Users\\acer\\galar_data\\jpeg\\31\\004595.jpg",
+"status": "success",
+"section": "small intestine",
+"findings": [],
+"view": "partly_obscured",
+"visible_evidence": "Mucosa with villi is partly visible, with bubbles and some debris covering the lower part of the frame."
+},
+{
+"order": 913,
+"row": 913,
+"galar_frame": 4630,
+"jpeg": "C:\\Users\\acer\\galar_data\\jpeg\\31\\004630.jpg",
+"status": "success",
+"section": "small intestine",
+"findings": [],
+"view": "partly_obscured",
+"visible_evidence": "Mucosa with villi visible in the upper half, lower half covered by bubbles and some fluid."
+},
+{
+"order": 917,
+"row": 917,
+"galar_frame": 4650,
+"jpeg": "C:\\Users\\acer\\galar_data\\jpeg\\31\\004650.jpg",
+"status": "success",
+"section": "small intestine",
+"findings": [],
+"view": "partly_obscured",
+"visible_evidence": "Mucosa with overlying bubbles and foam, underlying villi partly visible."
+},
+{
+"order": 920,
+"row": 920,
+"galar_frame": 4665,
+"jpeg": "C:\\Users\\acer\\galar_data\\jpeg\\31\\004665.jpg",
+"status": "success",
+"section": "small intestine",
+"findings": [],
+"view": "obscured",
+"visible_evidence": "Dark, blurred image with no clear mucosal detail visible."
+},
+{
+"order": 928,
+"row": 928,
+"galar_frame": 4705,
+"jpeg": "C:\\Users\\acer\\galar_data\\jpeg\\31\\004705.jpg",
+"status": "success",
+"section": "small intestine",
+"findings": [],
+"view": "obscured",
+"visible_evidence": "Mucosa is mostly obscured by blur and debris, with only vague reddish and whitish areas visible."
+},
+{
+"order": 931,
+"row": 931,
+"galar_frame": 4720,
+"jpeg": "C:\\Users\\acer\\galar_data\\jpeg\\31\\004720.jpg",
+"status": "success",
+"section": "small intestine",
+"findings": [],
+"view": "obscured",
+"visible_evidence": "Mucosa is almost completely covered by bubbles and foam."
+},
+{
+"order": 932,
+"row": 932,
+"galar_frame": 4725,
+"jpeg": "C:\\Users\\acer\\galar_data\\jpeg\\31\\004725.jpg",
+"status": "success",
+"section": "small intestine",
+"findings": [],
+"view": "obscured",
+"visible_evidence": "Mucosa is mostly covered by yellowish debris or fluid, with only a small area of underlying mucosa visible."
+},
+{
+"order": 933,
+"row": 933,
+"galar_frame": 4730,
+"jpeg": "C:\\Users\\acer\\galar_data\\jpeg\\31\\004730.jpg",
+"status": "success",
+"section": "small intestine",
+"findings": [
+{
+"label": "ulcer",
+"confidence": 0.95
+}
+],
+"view": "clear",
+"visible_evidence": "A linear mucosal break with a white base and red rim is visible on the mucosa."
+},
+{
+"order": 934,
+"row": 934,
+"galar_frame": 4735,
+"jpeg": "C:\\Users\\acer\\galar_data\\jpeg\\31\\004735.jpg",
+"status": "success",
+"section": "small intestine",
+"findings": [
+{
+"label": "ulcer",
+"confidence": 0.9
+}
+],
+"view": "clear",
+"visible_evidence": "Mucosa with a serpiginous white lesion and surrounding erythema."
+},
+{
+"order": 936,
+"row": 936,
+"galar_frame": 4745,
+"jpeg": "C:\\Users\\acer\\galar_data\\jpeg\\31\\004745.jpg",
+"status": "success",
+"section": "esophagus",
+"findings": [
+{
+"label": "erosion",
+"confidence": 0.7
+}
+],
+"view": "clear",
+"visible_evidence": "Pink mucosa with a whitish, irregular, superficial streak and some mild background redness."
+},
+{
+"order": 947,
+"row": 947,
+"galar_frame": 4800,
+"jpeg": "C:\\Users\\acer\\galar_data\\jpeg\\31\\004800.jpg",
+"status": "success",
+"section": "small intestine",
+"findings": [],
+"view": "obscured",
+"visible_evidence": "Mucosa is mostly covered by yellowish fluid and bubbles, with only small areas of reddish tissue visible."
+},
+{
+"order": 955,
+"row": 955,
+"galar_frame": 4840,
+"jpeg": "C:\\Users\\acer\\galar_data\\jpeg\\31\\004840.jpg",
+"status": "success",
+"section": "small intestine",
+"findings": [],
+"view": "partly_obscured",
+"visible_evidence": "Mucosa partly visible with overlying bubbles and foam."
+},
+{
+"order": 973,
+"row": 973,
+"galar_frame": 4930,
+"jpeg": "C:\\Users\\acer\\galar_data\\jpeg\\31\\004930.jpg",
+"status": "success",
+"section": "stomach",
+"findings": [
+{
+"label": "cancer",
+"confidence": 0.95
+}
+],
+"view": "clear",
+"visible_evidence": "Irregular mucosa with a large, ulcerated, infiltrative lesion and areas of necrosis."
+},
+{
+"order": 974,
+"row": 974,
+"galar_frame": 4935,
+"jpeg": "C:\\Users\\acer\\galar_data\\jpeg\\31\\004935.jpg",
+"status": "success",
+"section": "small intestine",
+"findings": [
+{
+"label": "ulcer",
+"confidence": 0.95
+}
+],
+"view": "clear",
+"visible_evidence": "Irregular mucosa with a large, deep mucosal break with a yellowish base and surrounding erythema."
+},
+{
+"order": 982,
+"row": 982,
+"galar_frame": 4975,
+"jpeg": "C:\\Users\\acer\\galar_data\\jpeg\\31\\004975.jpg",
+"status": "success",
+"section": "small intestine",
+"findings": [],
+"view": "obscured",
+"visible_evidence": "Mucosa is mostly obscured by debris and possibly food residue."
+},
+{
+"order": 989,
+"row": 989,
+"galar_frame": 5010,
+"jpeg": "C:\\Users\\acer\\galar_data\\jpeg\\31\\005010.jpg",
+"status": "success",
+"section": "esophagus",
+"findings": [
+{
+"label": "esophagitis",
+"confidence": 0.9
+}
+],
+"view": "clear",
+"visible_evidence": "Pink mucosa with white linear streaks and a round lumen, no debris or bubbles."
+},
+{
+"order": 992,
+"row": 992,
+"galar_frame": 5025,
+"jpeg": "C:\\Users\\acer\\galar_data\\jpeg\\31\\005025.jpg",
+"status": "success",
+"section": "small intestine",
+"findings": [],
+"view": "obscured",
+"visible_evidence": "Bubbles and fluid obscure most of the mucosa."
+},
+{
+"order": 994,
+"row": 994,
+"galar_frame": 5035,
+"jpeg": "C:\\Users\\acer\\galar_data\\jpeg\\31\\005035.jpg",
+"status": "success",
+"section": "small intestine",
+"findings": [],
+"view": "partly_obscured",
+"visible_evidence": "Mucosa with some villi visible, partly covered by yellow-green fluid and bubbles."
+},
+{
+"order": 998,
+"row": 998,
+"galar_frame": 5055,
+"jpeg": "C:\\Users\\acer\\galar_data\\jpeg\\31\\005055.jpg",
+"status": "success",
+"section": "small intestine",
+"findings": [],
+"view": "obscured",
+"visible_evidence": "Mucosa is mostly obscured by debris or blur, with only vague outlines visible."
+},
+{
+"order": 1000,
+"row": 1000,
+"galar_frame": 5065,
+"jpeg": "C:\\Users\\acer\\galar_data\\jpeg\\31\\005065.jpg",
+"status": "success",
+"section": "small intestine",
+"findings": [],
+"view": "partly_obscured",
+"visible_evidence": "Red mucosa with overlying yellowish debris and bubbles, underlying folds visible."
+},
+{
+"order": 1001,
+"row": 1001,
+"galar_frame": 5070,
+"jpeg": "C:\\Users\\acer\\galar_data\\jpeg\\31\\005070.jpg",
+"status": "success",
+"section": "esophagus",
+"findings": [
+{
+"label": "esophagitis",
+"confidence": 0.9
+}
+],
+"view": "clear",
+"visible_evidence": "Red mucosa with multiple round, dark lesions and a white streak; mucosal surface is visible."
+},
+{
+"order": 1005,
+"row": 1005,
+"galar_frame": 5090,
+"jpeg": "C:\\Users\\acer\\galar_data\\jpeg\\31\\005090.jpg",
+"status": "success",
+"section": "stomach",
+"findings": [],
+"view": "partly_obscured",
+"visible_evidence": "Mucosa with visible folds and overlying bubbles partially obscuring the view."
+},
+{
+"order": 1009,
+"row": 1009,
+"galar_frame": 5110,
+"jpeg": "C:\\Users\\acer\\galar_data\\jpeg\\31\\005110.jpg",
+"status": "success",
+"section": "small intestine",
+"findings": [],
+"view": "obscured",
+"visible_evidence": "Mucosa is mostly obscured by darkness and blur, with only vague outlines visible."
+},
+{
+"order": 1011,
+"row": 1011,
+"galar_frame": 5120,
+"jpeg": "C:\\Users\\acer\\galar_data\\jpeg\\31\\005120.jpg",
+"status": "success",
+"section": "small intestine",
+"findings": [],
+"view": "partly_obscured",
+"visible_evidence": "Red mucosa with multiple bubbles and some yellowish fluid obscuring part of the view."
+},
+{
+"order": 1015,
+"row": 1015,
+"galar_frame": 5140,
+"jpeg": "C:\\Users\\acer\\galar_data\\jpeg\\31\\005140.jpg",
+"status": "success",
+"section": "small intestine",
+"findings": [],
+"view": "obscured",
+"visible_evidence": "Mucosa is mostly covered by yellowish debris and material, with only a small area of underlying tissue visible."
+},
+{
+"order": 1018,
+"row": 1018,
+"galar_frame": 5155,
+"jpeg": "C:\\Users\\acer\\galar_data\\jpeg\\31\\005155.jpg",
+"status": "success",
+"section": "small intestine",
+"findings": [],
+"view": "obscured",
+"visible_evidence": "Mucosa is mostly obscured by yellowish fluid and debris, with only vague outlines of the wall visible."
+},
+{
+"order": 1025,
+"row": 1025,
+"galar_frame": 5190,
+"jpeg": "C:\\Users\\acer\\galar_data\\jpeg\\31\\005190.jpg",
+"status": "success",
+"section": "small intestine",
+"findings": [],
+"view": "partly_obscured",
+"visible_evidence": "Pink mucosa with villi is partly visible, with numerous bubbles and some yellowish fluid obscuring the lower part of the frame."
+},
+{
+"order": 1028,
+"row": 1028,
+"galar_frame": 5205,
+"jpeg": "C:\\Users\\acer\\galar_data\\jpeg\\31\\005205.jpg",
+"status": "success",
+"section": "small intestine",
+"findings": [],
+"view": "partly_obscured",
+"visible_evidence": "Reddish mucosa with overlying yellowish bubbles and foam."
+},
+{
+"order": 1040,
+"row": 1040,
+"galar_frame": 5265,
+"jpeg": "C:\\Users\\acer\\galar_data\\jpeg\\31\\005265.jpg",
+"status": "success",
+"section": "stomach",
+"findings": [],
+"view": "partly_obscured",
+"visible_evidence": "Patchy mucosa with overlying yellowish material and some red areas, partly obscured by debris or fluid."
+},
+{
+"order": 1042,
+"row": 1042,
+"galar_frame": 5275,
+"jpeg": "C:\\Users\\acer\\galar_data\\jpeg\\31\\005275.jpg",
+"status": "success",
+"section": "small intestine",
+"findings": [],
+"view": "obscured",
+"visible_evidence": "Mucosa is mostly covered by debris and possibly bile, with only small areas of the surface visible."
+},
+{
+"order": 1045,
+"row": 1045,
+"galar_frame": 5290,
+"jpeg": "C:\\Users\\acer\\galar_data\\jpeg\\31\\005290.jpg",
+"status": "success",
+"section": "small intestine",
+"findings": [],
+"view": "obscured",
+"visible_evidence": "Mucosa is mostly covered by whitish and yellowish debris, with only small areas of underlying tissue visible."
+},
+{
+"order": 1049,
+"row": 1049,
+"galar_frame": 5310,
+"jpeg": "C:\\Users\\acer\\galar_data\\jpeg\\31\\005310.jpg",
+"status": "success",
+"section": "small intestine",
+"findings": [],
+"view": "partly_obscured",
+"visible_evidence": "Mucosa with overlying debris and possible food residue, some areas of redness, and light reflections."
+},
+{
+"order": 1053,
+"row": 1053,
+"galar_frame": 5330,
+"jpeg": "C:\\Users\\acer\\galar_data\\jpeg\\31\\005330.jpg",
+"status": "success",
+"section": "stomach",
+"findings": [],
+"view": "partly_obscured",
+"visible_evidence": "Mucosa with visible folds and some brown fluid pooling at the bottom, with light reflections."
+},
+{
+"order": 1054,
+"row": 1054,
+"galar_frame": 5335,
+"jpeg": "C:\\Users\\acer\\galar_data\\jpeg\\31\\005335.jpg",
+"status": "success",
+"section": "esophagus",
+"findings": [
+{
+"label": "esophagitis",
+"confidence": 0.9
+}
+],
+"view": "clear",
+"visible_evidence": "Mucosa with patchy erythema and whitish exudate, no clear mucosal breaks."
+},
+{
+"order": 1055,
+"row": 1055,
+"galar_frame": 5340,
+"jpeg": "C:\\Users\\acer\\galar_data\\jpeg\\31\\005340.jpg",
+"status": "success",
+"section": "small intestine",
+"findings": [],
+"view": "obscured",
+"visible_evidence": "Mucosa is mostly obscured by debris and blur, with only vague outlines visible."
+},
+{
+"order": 1057,
+"row": 1057,
+"galar_frame": 5350,
+"jpeg": "C:\\Users\\acer\\galar_data\\jpeg\\31\\005350.jpg",
+"status": "success",
+"section": "small intestine",
+"findings": [],
+"view": "partly_obscured",
+"visible_evidence": "Mucosa with some overlying bubbles and light reflections, villi partly visible."
+},
+{
+"order": 1060,
+"row": 1060,
+"galar_frame": 5365,
+"jpeg": "C:\\Users\\acer\\galar_data\\jpeg\\31\\005365.jpg",
+"status": "success",
+"section": "small intestine",
+"findings": [],
+"view": "clear",
+"visible_evidence": "Pink mucosa with normal folds and a prominent light reflection, no lesions seen."
+},
+{
+"order": 1064,
+"row": 1064,
+"galar_frame": 5385,
+"jpeg": "C:\\Users\\acer\\galar_data\\jpeg\\31\\005385.jpg",
+"status": "success",
+"section": "small intestine",
+"findings": [],
+"view": "partly_obscured",
+"visible_evidence": "Mucosa with some areas obscured by debris and fluid, underlying mucosal surface partly visible."
+},
+{
+"order": 1067,
+"row": 1067,
+"galar_frame": 5400,
+"jpeg": "C:\\Users\\acer\\galar_data\\jpeg\\31\\005400.jpg",
+"status": "success",
+"section": "small intestine",
+"findings": [
+{
+"label": "cancer",
+"confidence": 0.9
+}
+],
+"view": "clear",
+"visible_evidence": "A raised, irregular, reddish lesion with a shiny surface and surrounding mucosa visible."
+},
+{
+"order": 1071,
+"row": 1071,
+"galar_frame": 5420,
+"jpeg": "C:\\Users\\acer\\galar_data\\jpeg\\31\\005420.jpg",
+"status": "success",
+"section": "small intestine",
+"findings": [
+{
+"label": "ulcer",
+"confidence": 0.95
+}
+],
+"view": "clear",
+"visible_evidence": "Large mucosal break with a white base and red rim, surrounded by normal mucosa."
+},
+{
+"order": 1072,
+"row": 1072,
+"galar_frame": 5425,
+"jpeg": "C:\\Users\\acer\\galar_data\\jpeg\\31\\005425.jpg",
+"status": "success",
+"section": "small intestine",
+"findings": [],
+"view": "obscured",
+"visible_evidence": "Dark, blurred image with no clear mucosal detail visible."
+},
+{
+"order": 1075,
+"row": 1075,
+"galar_frame": 5440,
+"jpeg": "C:\\Users\\acer\\galar_data\\jpeg\\31\\005440.jpg",
+"status": "success",
+"section": "small intestine",
+"findings": [],
+"view": "partly_obscured",
+"visible_evidence": "Mucosa with some debris and mild discoloration, no clear lesions."
+},
+{
+"order": 1084,
+"row": 1084,
+"galar_frame": 5485,
+"jpeg": "C:\\Users\\acer\\galar_data\\jpeg\\31\\005485.jpg",
+"status": "success",
+"section": "small intestine",
+"findings": [],
+"view": "partly_obscured",
+"visible_evidence": "Mucosa with yellowish coating and bubbles, some areas of underlying mucosa visible."
+},
+{
+"order": 1086,
+"row": 1086,
+"galar_frame": 5495,
+"jpeg": "C:\\Users\\acer\\galar_data\\jpeg\\31\\005495.jpg",
+"status": "success",
+"section": "small intestine",
+"findings": [],
+"view": "obscured",
+"visible_evidence": "Blurred mucosa with streaks and light reflection, details not visible."
+},
+{
+"order": 1088,
+"row": 1088,
+"galar_frame": 5505,
+"jpeg": "C:\\Users\\acer\\galar_data\\jpeg\\31\\005505.jpg",
+"status": "success",
+"section": "small intestine",
+"findings": [],
+"view": "obscured",
+"visible_evidence": "Mucosa is mostly covered by yellowish debris and streaks, with only small areas of underlying tissue visible."
+},
+{
+"order": 1089,
+"row": 1089,
+"galar_frame": 5510,
+"jpeg": "C:\\Users\\acer\\galar_data\\jpeg\\31\\005510.jpg",
+"status": "success",
+"section": "small intestine",
+"findings": [],
+"view": "obscured",
+"visible_evidence": "Blurred mucosa with indistinct features, some bubbles visible."
+},
+{
+"order": 1090,
+"row": 1090,
+"galar_frame": 5515,
+"jpeg": "C:\\Users\\acer\\galar_data\\jpeg\\31\\005515.jpg",
+"status": "success",
+"section": "small intestine",
+"findings": [
+{
+"label": "ulcer",
+"confidence": 0.95
+}
+],
+"view": "clear",
+"visible_evidence": "A round, dark lesion with a white base and red rim is visible on the mucosa."
+},
+{
+"order": 1091,
+"row": 1091,
+"galar_frame": 5520,
+"jpeg": "C:\\Users\\acer\\galar_data\\jpeg\\31\\005520.jpg",
+"status": "success",
+"section": "small intestine",
+"findings": [],
+"view": "obscured",
+"visible_evidence": "Mucosa is mostly obscured by debris and fluid, with only a small area of the wall visible."
+},
+{
+"order": 1093,
+"row": 1093,
+"galar_frame": 5530,
+"jpeg": "C:\\Users\\acer\\galar_data\\jpeg\\31\\005530.jpg",
+"status": "success",
+"section": "small intestine",
+"findings": [],
+"view": "partly_obscured",
+"visible_evidence": "Mucosa with overlying whitish strands of debris and some bubbles, underlying mucosa appears normal."
+},
+{
+"order": 1095,
+"row": 1095,
+"galar_frame": 5540,
+"jpeg": "C:\\Users\\acer\\galar_data\\jpeg\\31\\005540.jpg",
+"status": "success",
+"section": "small intestine",
+"findings": [],
+"view": "obscured",
+"visible_evidence": "Mucosa is mostly obscured by blur and possible debris, with only vague outlines visible."
+},
+{
+"order": 1096,
+"row": 1096,
+"galar_frame": 5545,
+"jpeg": "C:\\Users\\acer\\galar_data\\jpeg\\31\\005545.jpg",
+"status": "success",
+"section": "small intestine",
+"findings": [],
+"view": "obscured",
+"visible_evidence": "Mucosa is mostly obscured by darkness and blur, with only vague outlines visible."
+},
+{
+"order": 1100,
+"row": 1100,
+"galar_frame": 5565,
+"jpeg": "C:\\Users\\acer\\galar_data\\jpeg\\31\\005565.jpg",
+"status": "success",
+"section": "esophagus",
+"findings": [
+{
+"label": "esophagitis",
+"confidence": 0.95
+}
+],
+"view": "clear",
+"visible_evidence": "Red mucosa with irregular white exudate and streaks, some bubbles at the bottom."
+},
+{
+"order": 1101,
+"row": 1101,
+"galar_frame": 5570,
+"jpeg": "C:\\Users\\acer\\galar_data\\jpeg\\31\\005570.jpg",
+"status": "success",
+"section": "small intestine",
+"findings": [],
+"view": "obscured",
+"visible_evidence": "Mucosa is mostly obscured by bubbles and debris, with only vague outlines of the wall visible."
+},
+{
+"order": 1103,
+"row": 1103,
+"galar_frame": 5580,
+"jpeg": "C:\\Users\\acer\\galar_data\\jpeg\\31\\005580.jpg",
+"status": "success",
+"section": "small intestine",
+"findings": [],
+"view": "partly_obscured",
+"visible_evidence": "Mucosa with some yellowish debris and bubbles, underlying folds and villi visible."
+},
+{
+"order": 1114,
+"row": 1114,
+"galar_frame": 5635,
+"jpeg": "C:\\Users\\acer\\galar_data\\jpeg\\31\\005635.jpg",
+"status": "success",
+"section": "small intestine",
+"findings": [],
+"view": "partly_obscured",
+"visible_evidence": "Mucosa with some whitish debris and streaks, partial view of underlying tissue, some blur."
+},
+{
+"order": 1120,
+"row": 1120,
+"galar_frame": 5665,
+"jpeg": "C:\\Users\\acer\\galar_data\\jpeg\\31\\005665.jpg",
+"status": "success",
+"section": "small intestine",
+"findings": [],
+"view": "obscured",
+"visible_evidence": "Mucosa is mostly covered by yellowish debris or fluid, details are not visible."
+},
+{
+"order": 1124,
+"row": 1124,
+"galar_frame": 5685,
+"jpeg": "C:\\Users\\acer\\galar_data\\jpeg\\31\\005685.jpg",
+"status": "success",
+"section": "small intestine",
+"findings": [],
+"view": "obscured",
+"visible_evidence": "Mucosa is mostly obscured by debris or residue, with only a small area of the wall visible."
+},
+{
+"order": 1130,
+"row": 1130,
+"galar_frame": 5715,
+"jpeg": "C:\\Users\\acer\\galar_data\\jpeg\\31\\005715.jpg",
+"status": "success",
+"section": "small intestine",
+"findings": [],
+"view": "partly_obscured",
+"visible_evidence": "Mucosa with some folds and bubbles, light reflections, and possible debris partially covering the surface."
+},
+{
+"order": 1132,
+"row": 1132,
+"galar_frame": 5725,
+"jpeg": "C:\\Users\\acer\\galar_data\\jpeg\\31\\005725.jpg",
+"status": "success",
+"section": "small intestine",
+"findings": [],
+"view": "partly_obscured",
+"visible_evidence": "Pink mucosa with overlying yellow-green fluid and bubbles partially obscuring the view."
+},
+{
+"order": 1133,
+"row": 1133,
+"galar_frame": 5730,
+"jpeg": "C:\\Users\\acer\\galar_data\\jpeg\\31\\005730.jpg",
+"status": "success",
+"section": "small intestine",
+"findings": [],
+"view": "partly_obscured",
+"visible_evidence": "Pink mucosa with villi visible in the upper part, lower part covered by yellowish bubbles and fluid."
+},
+{
+"order": 1135,
+"row": 1135,
+"galar_frame": 5740,
+"jpeg": "C:\\Users\\acer\\galar_data\\jpeg\\31\\005740.jpg",
+"status": "success",
+"section": "stomach",
+"findings": [],
+"view": "partly_obscured",
+"visible_evidence": "Reddish mucosa with some folds and overlying yellowish fluid with bubbles."
+},
+{
+"order": 1137,
+"row": 1137,
+"galar_frame": 5750,
+"jpeg": "C:\\Users\\acer\\galar_data\\jpeg\\31\\005750.jpg",
+"status": "success",
+"section": "small intestine",
+"findings": [],
+"view": "partly_obscured",
+"visible_evidence": "Mucosa partly visible with overlying yellowish bubbles and foam."
+},
+{
+"order": 1139,
+"row": 1139,
+"galar_frame": 5760,
+"jpeg": "C:\\Users\\acer\\galar_data\\jpeg\\31\\005760.jpg",
+"status": "success",
+"section": "small intestine",
+"findings": [],
+"view": "partly_obscured",
+"visible_evidence": "Red mucosa with white-yellowish debris and bubbles partially covering the surface."
+},
+{
+"order": 1141,
+"row": 1141,
+"galar_frame": 5770,
+"jpeg": "C:\\Users\\acer\\galar_data\\jpeg\\31\\005770.jpg",
+"status": "success",
+"section": "small intestine",
+"findings": [],
+"view": "partly_obscured",
+"visible_evidence": "Mucosa with villi partly visible, covered by yellowish fluid and bubbles."
+},
+{
+"order": 1144,
+"row": 1144,
+"galar_frame": 5785,
+"jpeg": "C:\\Users\\acer\\galar_data\\jpeg\\31\\005785.jpg",
+"status": "success",
+"section": "stomach",
+"findings": [],
+"view": "partly_obscured",
+"visible_evidence": "Mucosa with visible folds and overlying yellowish fluid and bubbles."
+},
+{
+"order": 1146,
+"row": 1146,
+"galar_frame": 5795,
+"jpeg": "C:\\Users\\acer\\galar_data\\jpeg\\31\\005795.jpg",
+"status": "success",
+"section": "small intestine",
+"findings": [],
+"view": "partly_obscured",
+"visible_evidence": "Mucosa with villi partly visible, covered by yellowish bubbles and fluid."
+},
+{
+"order": 1147,
+"row": 1147,
+"galar_frame": 5800,
+"jpeg": "C:\\Users\\acer\\galar_data\\jpeg\\31\\005800.jpg",
+"status": "success",
+"section": "small intestine",
+"findings": [],
+"view": "partly_obscured",
+"visible_evidence": "Mucosa with overlying yellowish fluid and bubbles, underlying villi partly visible."
+},
+{
+"order": 1152,
+"row": 1152,
+"galar_frame": 5825,
+"jpeg": "C:\\Users\\acer\\galar_data\\jpeg\\31\\005825.jpg",
+"status": "success",
+"section": "small intestine",
+"findings": [],
+"view": "partly_obscured",
+"visible_evidence": "Mucosa with visible folds and villi, partly covered by yellowish fluid and bubbles."
+},
+{
+"order": 1154,
+"row": 1154,
+"galar_frame": 5835,
+"jpeg": "C:\\Users\\acer\\galar_data\\jpeg\\31\\005835.jpg",
+"status": "success",
+"section": "stomach",
+"findings": [],
+"view": "partly_obscured",
+"visible_evidence": "Pink mucosa with prominent folds and overlying yellowish bubbles and foam."
+},
+{
+"order": 1156,
+"row": 1156,
+"galar_frame": 5845,
+"jpeg": "C:\\Users\\acer\\galar_data\\jpeg\\31\\005845.jpg",
+"status": "success",
+"section": "stomach",
+"findings": [],
+"view": "partly_obscured",
+"visible_evidence": "Pink mucosa with overlying yellowish bubbles and debris, some red areas visible."
+},
+{
+"order": 1157,
+"row": 1157,
+"galar_frame": 5850,
+"jpeg": "C:\\Users\\acer\\galar_data\\jpeg\\31\\005850.jpg",
+"status": "success",
+"section": "stomach",
+"findings": [],
+"view": "partly_obscured",
+"visible_evidence": "Mucosa with overlying bubbles and debris, some areas of erythematous mucosa visible."
+},
+{
+"order": 1158,
+"row": 1158,
+"galar_frame": 5855,
+"jpeg": "C:\\Users\\acer\\galar_data\\jpeg\\31\\005855.jpg",
+"status": "success",
+"section": "small intestine",
+"findings": [],
+"view": "obscured",
+"visible_evidence": "Mucosa is mostly covered by yellowish debris and bubbles, with only a small area of reddish mucosa visible."
+},
+{
+"order": 1163,
+"row": 1163,
+"galar_frame": 5880,
+"jpeg": "C:\\Users\\acer\\galar_data\\jpeg\\31\\005880.jpg",
+"status": "success",
+"section": "small intestine",
+"findings": [],
+"view": "obscured",
+"visible_evidence": "Mucosa is not visible due to darkness and blur."
+},
+{
+"order": 1169,
+"row": 1169,
+"galar_frame": 5910,
+"jpeg": "C:\\Users\\acer\\galar_data\\jpeg\\31\\005910.jpg",
+"status": "success",
+"section": "small intestine",
+"findings": [],
+"view": "obscured",
+"visible_evidence": "Mucosa is mostly obscured by debris and possibly bile, with only vague outlines visible."
+},
+{
+"order": 1174,
+"row": 1174,
+"galar_frame": 5935,
+"jpeg": "C:\\Users\\acer\\galar_data\\jpeg\\31\\005935.jpg",
+"status": "success",
+"section": "esophagus",
+"findings": [
+{
+"label": "esophagitis",
+"confidence": 0.9
+}
+],
+"view": "clear",
+"visible_evidence": "Red mucosa with patchy white and yellow exudate, no visible depth or raised lesion."
+},
+{
+"order": 1179,
+"row": 1179,
+"galar_frame": 5960,
+"jpeg": "C:\\Users\\acer\\galar_data\\jpeg\\31\\005960.jpg",
+"status": "success",
+"section": "esophagus",
+"findings": [],
+"view": "partly_obscured",
+"visible_evidence": "Patchy red mucosa with overlying whitish debris or exudate, some mucosal detail visible."
+},
+{
+"order": 1181,
+"row": 1181,
+"galar_frame": 5970,
+"jpeg": "C:\\Users\\acer\\galar_data\\jpeg\\31\\005970.jpg",
+"status": "success",
+"section": "stomach",
+"findings": [],
+"view": "partly_obscured",
+"visible_evidence": "Patchy red mucosa with overlying whitish debris or coating, mucosal surface partly visible."
+},
+{
+"order": 1182,
+"row": 1182,
+"galar_frame": 5975,
+"jpeg": "C:\\Users\\acer\\galar_data\\jpeg\\31\\005975.jpg",
+"status": "success",
+"section": "small intestine",
+"findings": [],
+"view": "partly_obscured",
+"visible_evidence": "Mucosa partly covered by yellowish bubbles and debris, underlying villi partly visible."
+},
+{
+"order": 1184,
+"row": 1184,
+"galar_frame": 5985,
+"jpeg": "C:\\Users\\acer\\galar_data\\jpeg\\31\\005985.jpg",
+"status": "success",
+"section": "stomach",
+"findings": [],
+"view": "partly_obscured",
+"visible_evidence": "Pink mucosa with overlying yellowish bubbles and foam, some mucosal detail visible."
+},
+{
+"order": 1186,
+"row": 1186,
+"galar_frame": 5995,
+"jpeg": "C:\\Users\\acer\\galar_data\\jpeg\\31\\005995.jpg",
+"status": "success",
+"section": "small intestine",
+"findings": [],
+"view": "partly_obscured",
+"visible_evidence": "Mucosa with villi partly covered by yellowish fluid and bubbles."
+},
+{
+"order": 1187,
+"row": 1187,
+"galar_frame": 6000,
+"jpeg": "C:\\Users\\acer\\galar_data\\jpeg\\31\\006000.jpg",
+"status": "success",
+"section": "stomach",
+"findings": [],
+"view": "partly_obscured",
+"visible_evidence": "Mucosa with overlying yellowish fluid and bubbles, underlying pink-red mucosa partly visible."
+},
+{
+"order": 1188,
+"row": 1188,
+"galar_frame": 6005,
+"jpeg": "C:\\Users\\acer\\galar_data\\jpeg\\31\\006005.jpg",
+"status": "success",
+"section": "small intestine",
+"findings": [],
+"view": "obscured",
+"visible_evidence": "Mucosa is mostly covered by yellowish debris and fluid, with only small areas of underlying tissue visible."
+},
+{
+"order": 1190,
+"row": 1190,
+"galar_frame": 6015,
+"jpeg": "C:\\Users\\acer\\galar_data\\jpeg\\31\\006015.jpg",
+"status": "success",
+"section": "small intestine",
+"findings": [],
+"view": "obscured",
+"visible_evidence": "Mucosa is mostly covered by yellowish debris and some bubbles, with only small areas of reddish mucosa visible."
+},
+{
+"order": 1191,
+"row": 1191,
+"galar_frame": 6020,
+"jpeg": "C:\\Users\\acer\\galar_data\\jpeg\\31\\006020.jpg",
+"status": "success",
+"section": "small intestine",
+"findings": [
+{
+"label": "cancer",
+"confidence": 0.8
+}
+],
+"view": "partly_obscured",
+"visible_evidence": "Part of the mucosa is visible with a large, irregular, ulcerated lesion and some yellowish debris obscuring the view."
+},
+{
+"order": 1193,
+"row": 1193,
+"galar_frame": 6030,
+"jpeg": "C:\\Users\\acer\\galar_data\\jpeg\\31\\006030.jpg",
+"status": "success",
+"section": "small intestine",
+"findings": [
+{
+"label": "ulcer",
+"confidence": 0.8
+}
+],
+"view": "partly_obscured",
+"visible_evidence": "Red mucosa with a large area covered by yellow-white material, some underlying mucosa visible."
+}
+]

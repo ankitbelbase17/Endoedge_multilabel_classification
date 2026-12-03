@@ -1,0 +1,250 @@
+{
+ "video": 10,
+ "system": "PillCam SB3",
+ "split": "trainval",
+ "n_frames": 9745,
+ "event_gap_rows": 3,
+ "sections_visited": [
+  "small intestine",
+  "colon"
+ ],
+ "reached_colon": true,
+ "transit_rows": {
+  "gastric": null,
+  "small_bowel": 7421
+ },
+ "landmarks_first_frame": {
+  "z-line": null,
+  "pylorus": 0,
+  "ampulla of vater": null,
+  "ileocecal valve": null
+ },
+ "findings_by_section": {
+  "small intestine": [
+   {
+    "label": "blood",
+    "saurin": "P2",
+    "repo_finding_type": "bleeding",
+    "n_events": 35,
+    "n_pos_frames": 1659,
+    "frames": [
+     [
+      0,
+      120
+     ],
+     [
+      2455,
+      3350
+     ],
+     [
+      3760,
+      3765
+     ],
+     [
+      3830,
+      3840
+     ],
+     [
+      4190,
+      4205
+     ],
+     [
+      5805,
+      5815
+     ],
+     [
+      6395,
+      6420
+     ],
+     [
+      6830,
+      7080
+     ],
+     [
+      8000,
+      8140
+     ],
+     [
+      8235,
+      8360
+     ],
+     [
+      8995,
+      9000
+     ],
+     [
+      9025,
+      9340
+     ],
+     [
+      9455,
+      9720
+     ],
+     [
+      9755,
+      10840
+     ],
+     [
+      11295,
+      11450
+     ],
+     [
+      11530,
+      11565
+     ],
+     [
+      11650,
+      11715
+     ],
+     [
+      11775,
+      11795
+     ],
+     [
+      11880,
+      12710
+     ],
+     [
+      13930,
+      14000
+     ],
+     [
+      14110,
+      14530
+     ],
+     [
+      14630,
+      14795
+     ],
+     [
+      15205,
+      15500
+     ],
+     [
+      15710,
+      16170
+     ],
+     [
+      16840,
+      16970
+     ],
+     [
+      17400,
+      17820
+     ],
+     [
+      17940,
+      18045
+     ],
+     [
+      18565,
+      18675
+     ],
+     [
+      19065,
+      19150
+     ],
+     [
+      19440,
+      19450
+     ],
+     [
+      19675,
+      19720
+     ],
+     [
+      19880,
+      20265
+     ],
+     [
+      20680,
+      21275
+     ],
+     [
+      21975,
+      22260
+     ],
+     [
+      22675,
+      22900
+     ]
+    ]
+   },
+   {
+    "label": "hematin",
+    "saurin": "P2",
+    "repo_finding_type": "bleeding",
+    "n_events": 4,
+    "n_pos_frames": 684,
+    "frames": [
+     [
+      0,
+      120
+     ],
+     [
+      6830,
+      7080
+     ],
+     [
+      7130,
+      8230
+     ],
+     [
+      35170,
+      37100
+     ]
+    ]
+   },
+   {
+    "label": "active bleeding",
+    "saurin": "P2",
+    "repo_finding_type": "bleeding",
+    "n_events": 5,
+    "n_pos_frames": 242,
+    "frames": [
+     [
+      15455,
+      15500
+     ],
+     [
+      15710,
+      16170
+     ],
+     [
+      19440,
+      19450
+     ],
+     [
+      19880,
+      20265
+     ],
+     [
+      21975,
+      22260
+     ]
+    ]
+   }
+  ],
+  "colon": [
+   {
+    "label": "blood",
+    "saurin": "P2",
+    "repo_finding_type": "bleeding",
+    "n_events": 1,
+    "n_pos_frames": 2324,
+    "frames": [
+     [
+      37105,
+      48720
+     ]
+    ]
+   }
+  ]
+ },
+ "study_labels": [
+  "active bleeding",
+  "blood",
+  "hematin"
+ ],
+ "study_saurin_max": "P2"
+}

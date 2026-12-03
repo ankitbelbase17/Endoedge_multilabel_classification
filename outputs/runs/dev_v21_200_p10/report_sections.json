@@ -1,0 +1,300 @@
+[
+ {
+  "landmark": "esophagus",
+  "lines": [
+   {
+    "text": "A foreign body with reflective surfaces is lodged in the esophageal mucosa.",
+    "citations": [
+     {
+      "span": [
+       2,
+       39
+      ],
+      "order": 15,
+      "row": 15,
+      "galar_frame": 100,
+      "phrase": "foreign body with reflective surfaces"
+     },
+     {
+      "span": [
+       43,
+       74
+      ],
+      "order": 15,
+      "row": 15,
+      "galar_frame": 100,
+      "phrase": "lodged in the esophageal mucosa"
+     }
+    ],
+    "cited_orders": [
+     15
+    ],
+    "confidence": 0.95
+   }
+  ],
+  "observation_orders": [
+   15
+  ]
+ },
+ {
+  "landmark": "stomach",
+  "lines": [
+   {
+    "text": "The gastric mucosa exhibits multiple ulcers with white exudate and several mucosal erosions.",
+    "citations": [
+     {
+      "span": [
+       28,
+       62
+      ],
+      "order": 25,
+      "row": 25,
+      "galar_frame": 150,
+      "phrase": "multiple ulcers with white exudate"
+     },
+     {
+      "span": [
+       75,
+       91
+      ],
+      "order": 26,
+      "row": 26,
+      "galar_frame": 155,
+      "phrase": "mucosal erosions"
+     }
+    ],
+    "cited_orders": [
+     25,
+     26
+    ],
+    "confidence": 0.85
+   },
+   {
+    "text": "There is patchy and diffuse erythema indicating localized and mild inflammation of the gastric lining.",
+    "citations": [
+     {
+      "span": [
+       0,
+       102
+      ],
+      "order": 19,
+      "row": 19,
+      "galar_frame": 120,
+      "phrase": "patchy erythema"
+     },
+     {
+      "span": [
+       20,
+       36
+      ],
+      "order": 42,
+      "row": 42,
+      "galar_frame": 235,
+      "phrase": "diffuse erythema"
+     }
+    ],
+    "cited_orders": [
+     19,
+     42
+    ],
+    "confidence": 0.85
+   },
+   {
+    "text": "Clusters of white foreign material are adherent to the gastric mucosa.",
+    "citations": [
+     {
+      "span": [
+       0,
+       70
+      ],
+      "order": 17,
+      "row": 17,
+      "galar_frame": 110,
+      "phrase": "white foreign material adherent"
+     }
+    ],
+    "cited_orders": [
+     17
+    ],
+    "confidence": 0.9
+   }
+  ],
+  "observation_orders": [
+   17,
+   19,
+   22,
+   25,
+   26,
+   29,
+   31,
+   42,
+   46,
+   48,
+   51,
+   52,
+   53,
+   54,
+   56
+  ]
+ },
+ {
+  "landmark": "ileum",
+  "lines": [
+   {
+    "text": "The ileal mucosa shows areas of patchy erythema, indicating mild mucosal redness.",
+    "citations": [
+     {
+      "span": [
+       32,
+       47
+      ],
+      "order": 167,
+      "row": 167,
+      "galar_frame": 860,
+      "phrase": "patchy erythema"
+     }
+    ],
+    "cited_orders": [
+     167
+    ],
+    "confidence": 0.85
+   },
+   {
+    "text": "Additionally, there is a prominent, raised, dark-colored mass lesion present on the ileal mucosa.",
+    "citations": [
+     {
+      "span": [
+       25,
+       68
+      ],
+      "order": 173,
+      "row": 173,
+      "galar_frame": 890,
+      "phrase": "prominent, raised, dark-colored mass lesion"
+     }
+    ],
+    "cited_orders": [
+     173
+    ],
+    "confidence": 0.85
+   }
+  ],
+  "observation_orders": [
+   167,
+   173
+  ]
+ },
+ {
+  "landmark": "cecum",
+  "lines": [
+   {
+    "text": "A smooth, rounded sessile polyp is present in the cecal mucosa.",
+    "citations": [
+     {
+      "span": [
+       18,
+       31
+      ],
+      "order": 0,
+      "row": 0,
+      "galar_frame": 25,
+      "phrase": "sessile polyp"
+     }
+    ],
+    "cited_orders": [
+     0
+    ],
+    "confidence": 0.95
+   },
+   {
+    "text": "Multiple areas of white, irregular foreign material and deposits are adherent to the cecal mucosa, some with surrounding erythema suggesting inflammation.",
+    "citations": [
+     {
+      "span": [
+       18,
+       51
+      ],
+      "order": 58,
+      "row": 58,
+      "galar_frame": 315,
+      "phrase": "white, irregular foreign material"
+     },
+     {
+      "span": [
+       109,
+       153
+      ],
+      "order": 63,
+      "row": 63,
+      "galar_frame": 340,
+      "phrase": "surrounding erythema suggesting inflammation"
+     }
+    ],
+    "cited_orders": [
+     58,
+     61,
+     63
+    ],
+    "confidence": 0.85
+   },
+   {
+    "text": "A dark elongated foreign body is lodged between mucosal folds, and there is also fecal material and debris adherent to the mucosa, along with a visible area of dark blood.",
+    "citations": [
+     {
+      "span": [
+       2,
+       29
+      ],
+      "order": 3,
+      "row": 3,
+      "galar_frame": 40,
+      "phrase": "dark elongated foreign body"
+     },
+     {
+      "span": [
+       81,
+       115
+      ],
+      "order": 70,
+      "row": 70,
+      "galar_frame": 375,
+      "phrase": "fecal material and debris adherent"
+     },
+     {
+      "span": [
+       144,
+       170
+      ],
+      "order": 72,
+      "row": 72,
+      "galar_frame": 385,
+      "phrase": "visible area of dark blood"
+     }
+    ],
+    "cited_orders": [
+     3,
+     70,
+     72
+    ],
+    "confidence": 0.85
+   }
+  ],
+  "observation_orders": [
+   0,
+   3,
+   58,
+   59,
+   61,
+   62,
+   63,
+   66,
+   67,
+   68,
+   69,
+   70,
+   71,
+   72,
+   176
+  ]
+ }
+]

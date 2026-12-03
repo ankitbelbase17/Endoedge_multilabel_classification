@@ -1,0 +1,71 @@
+[
+{
+"order": 0,
+"row": 0,
+"galar_frame": 25,
+"jpeg": "C:\\Users\\acer\\galar_data\\jpeg\\21\\000025.jpg",
+"status": "success",
+"section": "small intestine",
+"findings": [
+{
+"label": "polyp",
+"confidence": 0.8
+}
+],
+"view": "partly_obscured",
+"visible_evidence": "mucosa partly visible with a large, smooth, rounded, pale protruding lesion and some light reflection obscuring details",
+"p_any": 0.9999999999972653,
+"section_probs": {
+"mouth": 2.712619196801002e-05,
+"esophagus": 0.0016782380703657055,
+"stomach": 0.0007927435319773808,
+"small intestine": 0.9851012969563956,
+"colon": 0.01240059524929332
+},
+"first_label_probs": {
+"polyp": 0.99999916127787,
+"cancer": 7.194126835021845e-09,
+"foreign body": 8.31528003023841e-07
+}
+},
+{
+"order": 1,
+"row": 1,
+"galar_frame": 30,
+"jpeg": "C:\\Users\\acer\\galar_data\\jpeg\\21\\000030.jpg",
+"status": "success",
+"section": "small intestine",
+"findings": [],
+"view": "clear",
+"visible_evidence": "mucosa with folds and villi, no fluid, no bubbles or debris",
+"p_any": 0.0,
+"section_probs": {
+"mouth": 1.4447973799727661e-07,
+"esophagus": 1.275029212688305e-07,
+"stomach": 5.1438349694283483e-05,
+"small intestine": 0.9998734473104591,
+"colon": 7.484235718731125e-05
+},
+"first_label_probs": null
+},
+{
+"order": 3,
+"row": 3,
+"galar_frame": 40,
+"jpeg": "C:\\Users\\acer\\galar_data\\jpeg\\21\\000040.jpg",
+"status": "success",
+"section": "small intestine",
+"findings": [],
+"view": "obscured",
+"visible_evidence": "dark, unclear image with no visible mucosa details",
+"p_any": 0.0,
+"section_probs": {
+"mouth": 0.005781936373574556,
+"esophagus": 0.005102540940620754,
+"stomach": 0.012240359398910765,
+"small intestine": 0.9723721867114851,
+"colon": 0.004502976575408903
+},
+"first_label_probs": null
+}
+]

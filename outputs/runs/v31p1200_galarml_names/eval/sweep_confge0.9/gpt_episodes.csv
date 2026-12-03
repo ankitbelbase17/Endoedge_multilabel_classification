@@ -1,0 +1,31 @@
+video,label,saurin,bleeding_sign,section,multi_section,start_row,end_row,start_frame,end_frame,span_rows,n_pos_frames,start_t,end_t,matches_gt
+31,ulcer,P2,False,stomach,False,327,329,1700,1710,3,3,0.01312,0.0132,False
+31,ulcer,P2,False,small intestine,False,378,378,1955,1955,1,1,0.01517,0.01517,False
+31,ulcer,P2,False,stomach,False,402,412,2075,2125,11,7,0.01613,0.01653,False
+31,ulcer,P2,False,stomach,False,418,424,2155,2185,7,7,0.01678,0.01702,False
+31,ulcer,P2,False,stomach,True,451,456,2320,2345,6,5,0.0181,0.0183,False
+31,ulcer,P2,False,stomach,False,500,501,2565,2570,2,2,0.02007,0.02011,False
+31,ulcer,P2,False,small intestine,False,547,548,2800,2805,2,2,0.02195,0.02199,False
+31,ulcer,P2,False,stomach,False,573,573,2930,2930,1,1,0.023,0.023,False
+31,ulcer,P2,False,stomach,False,595,596,3040,3045,2,2,0.02388,0.02392,False
+31,ulcer,P2,False,small intestine,False,614,614,3135,3135,1,1,0.02464,0.02464,False
+31,ulcer,P2,False,stomach,False,806,807,4095,4100,2,2,0.03235,0.03239,False
+31,ulcer,P2,False,stomach,False,933,933,4730,4730,1,1,0.03744,0.03744,False
+31,ulcer,P2,False,stomach,False,1011,1012,5120,5125,2,2,0.04057,0.04061,False
+31,ulcer,P2,False,stomach,False,1071,1071,5420,5420,1,1,0.04298,0.04298,False
+31,ulcer,P2,False,stomach,False,1156,1161,5845,5870,6,4,0.04639,0.04659,False
+31,polyp,P2,False,colon,False,569,570,2910,2915,2,2,0.02283,0.02288,False
+31,polyp,P2,False,colon,False,1067,1070,5400,5415,4,4,0.04282,0.04294,False
+31,erosion,P1,False,stomach,False,449,450,2310,2315,2,2,0.01802,0.01806,False
+31,foreign body,P0,False,esophagus,False,8,8,105,105,1,1,0.00032,0.00032,False
+31,foreign body,P0,False,small intestine,False,437,437,2250,2250,1,1,0.01754,0.01754,False
+31,foreign body,P0,False,stomach,False,457,463,2350,2380,7,6,0.01834,0.01858,False
+31,foreign body,P0,False,stomach,True,481,485,2470,2490,5,2,0.0193,0.01946,False
+31,foreign body,P0,False,small intestine,False,571,571,2920,2920,1,1,0.02292,0.02292,False
+31,foreign body,P0,False,stomach,False,1005,1007,5090,5100,3,3,0.04033,0.04041,False
+31,foreign body,P0,False,small intestine,False,1093,1094,5530,5535,2,2,0.04386,0.0439,False
+31,foreign body,P0,False,small intestine,False,1130,1131,5715,5720,2,2,0.04535,0.04539,False
+31,esophagitis,P1,False,esophagus,False,72,72,425,425,1,1,0.00289,0.00289,False
+31,hematin,P2,True,stomach,False,469,475,2410,2440,7,3,0.01882,0.01906,False
+31,lymphangioectasis,P0,False,small intestine,False,121,121,670,670,1,1,0.00486,0.00486,False
+31,lymphangioectasis,P0,False,small intestine,False,489,493,2510,2530,5,2,0.01962,0.01978,False

@@ -1,0 +1,17 @@
+video,label,saurin,bleeding_sign,section,multi_section,start_row,end_row,start_frame,end_frame,span_rows,n_pos_frames,start_t,end_t,matches_gt
+31,ulcer,P2,False,stomach,False,73,73,430,430,1,1,0.00293,0.00293,False
+31,ulcer,P2,False,stomach,False,192,192,1025,1025,1,1,0.00771,0.00771,False
+31,ulcer,P2,False,stomach,False,327,338,1700,1755,12,11,0.01312,0.01356,False
+31,ulcer,P2,False,stomach,False,378,378,1955,1955,1,1,0.01517,0.01517,False
+31,ulcer,P2,False,stomach,False,402,412,2075,2125,11,7,0.01613,0.01653,False
+31,ulcer,P2,False,stomach,False,418,419,2155,2160,2,2,0.01678,0.01682,False
+31,ulcer,P2,False,stomach,False,431,436,2220,2245,6,6,0.0173,0.0175,False
+31,ulcer,P2,False,stomach,False,486,488,2495,2505,3,3,0.0195,0.01958,False
+31,ulcer,P2,False,stomach,False,629,633,3210,3230,5,5,0.02524,0.0254,False
+31,ulcer,P2,False,stomach,False,715,718,3640,3655,4,4,0.02869,0.02881,True
+31,ulcer,P2,False,stomach,False,802,802,4075,4075,1,1,0.03219,0.03219,False
+31,ulcer,P2,False,stomach,False,933,933,4730,4730,1,1,0.03744,0.03744,False
+31,ulcer,P2,False,stomach,False,1071,1071,5420,5420,1,1,0.04298,0.04298,False
+31,polyp,P2,False,stomach,False,614,614,3135,3135,1,1,0.02464,0.02464,False
+31,erythema,P1,False,stomach,False,431,436,2220,2245,6,6,0.0173,0.0175,False
+31,foreign body,P0,False,stomach,False,8,8,105,105,1,1,0.00032,0.00032,False

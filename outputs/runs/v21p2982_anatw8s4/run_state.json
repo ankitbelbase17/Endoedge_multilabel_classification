@@ -1,0 +1,16 @@
+{
+ "config": {
+  "source_run": "v21p2982_gpt-4.1-mini_galar_blurp10",
+  "model": "gpt-4.1-mini",
+  "backend": "online",
+  "window": 8,
+  "stride": 4,
+  "system": "You are a gastroenterologist reading video capsule endoscopy (VCE) images. A swallowed capsule camera travels forward from the mouth through the oesophagus, stomach and small intestine to the colon. You see a short run of consecutive frames from one study, in temporal order, and record which section of the gastrointestinal tract each frame shows. Within such a short run the section usually stays the same or moves forward once. Use the whole run: the mucosa in neighbouring frames helps with frames where the view is poor.",
+  "instruction": "The 8 images are frames 1 to 8, in this order. For each frame give its section (mouth, esophagus, stomach, small_intestine, colon). Cues: villi = small intestine; gastric rugae or a wide lumen with smooth pink mucosa = stomach; haustra or faecal content = colon; pale squamous lining = oesophagus."
+ },
+ "info": {
+  "windows": 398,
+  "failed": 0,
+  "frames_with_votes": 1594
+ }
+}

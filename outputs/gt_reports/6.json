@@ -1,0 +1,53 @@
+{
+ "video": 6,
+ "sections": [
+  {
+   "section": "esophagus",
+   "repo_segments": [
+    "esophagus"
+   ],
+   "lines": [
+    "Hematin (digested blood) in 1 episode (frames 110-385; 56 positive frames; Saurin P2).",
+    "Erythema in 1 episode (frame 390; 1 positive frames; Saurin P1)."
+   ]
+  },
+  {
+   "section": "stomach",
+   "repo_segments": [
+    "stomach"
+   ],
+   "lines": [
+    "Hematin (digested blood) in 5 episodes (frames 3,230-5,100; 290 positive frames; Saurin P2).",
+    "Luminal blood in 1 episode (frames 3,570-3,575; 2 positive frames; Saurin P2).",
+    "Erythema in 3 episodes (frames 3,200-4,925; 14 positive frames; Saurin P1)."
+   ]
+  },
+  {
+   "section": "small intestine",
+   "repo_segments": [
+    "duodenum",
+    "jejunum",
+    "ileum"
+   ],
+   "lines": [
+    "Hematin (digested blood) in 10 episodes (frames 5,140-6,700; 127 positive frames; Saurin P2).",
+    "Luminal blood in 3 episodes (frames 17,435-18,230; 69 positive frames; Saurin P2).",
+    "Ulceration in 2 episodes (frames 5,085-8,730; 8 positive frames; Saurin P2).",
+    "Erythema in 6 episodes (frames 5,255-20,880; 21 positive frames; Saurin P1).",
+    "Erosion in 4 episodes (frames 5,600-18,230; 11 positive frames; Saurin P1).",
+    "Foreign body in 3 episodes (frames 17,520-17,950; 59 positive frames; Saurin P0)."
+   ]
+  }
+ ],
+ "impression": "Findings by bleeding potential - P2: blood (small intestine), blood (stomach), hematin (esophagus), hematin (small intestine), hematin (stomach), ulcer (small intestine); P1: erosion (small intestine), erythema (esophagus), erythema (small intestine), erythema (stomach); P0: foreign body (small intestine). Complete study: capsule reached the colon. Gastric transit 908 frames (14.9% of recording); small-bowel transit 4,918 frames (80.9%).",
+ "recommendation": "",
+ "study_labels": [
+  "blood",
+  "erosion",
+  "erythema",
+  "foreign body",
+  "hematin",
+  "ulcer"
+ ],
+ "study_saurin_max": "P2"
+}

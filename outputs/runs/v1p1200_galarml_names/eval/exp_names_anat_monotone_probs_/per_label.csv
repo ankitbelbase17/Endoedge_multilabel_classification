@@ -1,0 +1,14 @@
+label,tier,gt_events,gt_pos_frames,gt_pos_frames_kept,gt_sections,gpt_frames_kept,gpt_episodes,gpt_sections,frame_tp,frame_fp,frame_fn,frame_precision,frame_recall,gt_events_seen,gt_events_detected,event_recall,gpt_episodes_matching_gt,gpt_false_episodes,episode_precision
+ulcer,P2,0,0,0,,8,8,"mouth, stomach",0,8,0,0.0,,0,0,,0,8,0.0
+polyp,P2,0,0,0,,2,2,stomach,0,2,0,0.0,,0,0,,0,2,0.0
+blood,P2,0,0,0,,7,7,stomach,0,7,0,0.0,,0,0,,0,7,0.0
+erythema,P1,0,0,0,,39,30,stomach,0,39,0,0.0,,0,0,,0,30,0.0
+erosion,P1,0,0,0,,2,2,stomach,0,2,0,0.0,,0,0,,0,2,0.0
+angiectasia,P2,6,52,27,"small intestine, stomach",2,1,stomach,0,2,27,0.0,0.0,6,0,0.0,0,1,0.0
+foreign body,P0,0,0,0,,29,19,"mouth, stomach",0,29,0,0.0,,0,0,,0,19,0.0
+esophagitis,P1,0,0,0,,1,1,stomach,0,1,0,0.0,,0,0,,0,1,0.0
+hematin,P2,0,0,0,,8,8,stomach,0,8,0,0.0,,0,0,,0,8,0.0
+celiac,P0,0,0,0,,2,2,stomach,0,2,0,0.0,,0,0,,0,2,0.0
+lymphangioectasis,P0,0,0,0,,7,6,stomach,0,7,0,0.0,,0,0,,0,6,0.0
+bleeding sign,P2,0,0,0,,15,12,stomach,0,15,0,0.0,,0,0,,0,12,0.0
+_any,-,6,52,27,"small intestine, stomach",107,43,"mouth, stomach",7,100,20,0.06542056074766354,0.25925925925925924,6,2,0.3333333333333333,5,38,0.11627906976744186

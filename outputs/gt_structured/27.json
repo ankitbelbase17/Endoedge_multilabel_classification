@@ -1,0 +1,114 @@
+{
+ "video": 27,
+ "system": "PillCam SB3",
+ "split": "trainval",
+ "n_frames": 14796,
+ "event_gap_rows": 3,
+ "sections_visited": [
+  "mouth",
+  "esophagus",
+  "stomach",
+  "small intestine",
+  "colon"
+ ],
+ "reached_colon": true,
+ "transit_rows": {
+  "gastric": 2075,
+  "small_bowel": 8620
+ },
+ "landmarks_first_frame": {
+  "z-line": null,
+  "pylorus": 10355,
+  "ampulla of vater": null,
+  "ileocecal valve": null
+ },
+ "findings_by_section": {
+  "small intestine": [
+   {
+    "label": "angiectasia",
+    "saurin": "P2",
+    "repo_finding_type": "other",
+    "n_events": 5,
+    "n_pos_frames": 149,
+    "frames": [
+     [
+      10395,
+      10520
+     ],
+     [
+      12220,
+      12235
+     ],
+     [
+      12995,
+      13060
+     ],
+     [
+      14125,
+      14555
+     ],
+     [
+      36740,
+      36825
+     ]
+    ]
+   },
+   {
+    "label": "blood",
+    "saurin": "P2",
+    "repo_finding_type": "bleeding",
+    "n_events": 4,
+    "n_pos_frames": 762,
+    "frames": [
+     [
+      24410,
+      25120
+     ],
+     [
+      25555,
+      25730
+     ],
+     [
+      25770,
+      28315
+     ],
+     [
+      28570,
+      28930
+     ]
+    ]
+   },
+   {
+    "label": "active bleeding",
+    "saurin": "P2",
+    "repo_finding_type": "bleeding",
+    "n_events": 4,
+    "n_pos_frames": 747,
+    "frames": [
+     [
+      24415,
+      25075
+     ],
+     [
+      25555,
+      25730
+     ],
+     [
+      25770,
+      28315
+     ],
+     [
+      28595,
+      28930
+     ]
+    ]
+   }
+  ]
+ },
+ "study_labels": [
+  "active bleeding",
+  "angiectasia",
+  "blood"
+ ],
+ "study_saurin_max": "P2"
+}

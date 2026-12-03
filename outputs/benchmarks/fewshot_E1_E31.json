@@ -1,0 +1,127 @@
+[
+ {
+  "video": 1,
+  "row": 614,
+  "jpeg": "C:/Users/acer/galar_data/jpeg/1/003170.jpg",
+  "answer": {
+   "view": "clear",
+   "visible_evidence": "folds with several tiny, sharply demarcated bright red punctate spots on the mucosa, a few small bubbles",
+   "section": "stomach",
+   "findings": [
+    {
+     "finding": "angiectasia",
+     "confidence": 0.9
+    }
+   ]
+  }
+ },
+ {
+  "video": 1,
+  "row": 450,
+  "jpeg": "C:/Users/acer/galar_data/jpeg/1/002350.jpg",
+  "answer": {
+   "view": "partly_obscured",
+   "visible_evidence": "mucosal folds with dark brown debris and a dark round lumen; no mucosal lesion",
+   "section": "stomach",
+   "findings": []
+  }
+ },
+ {
+  "video": 1,
+  "row": 851,
+  "jpeg": "C:/Users/acer/galar_data/jpeg/1/004355.jpg",
+  "answer": {
+   "view": "clear",
+   "visible_evidence": "velvety villous mucosa stained orange by bile; no lesion",
+   "section": "small_intestine",
+   "findings": []
+  }
+ },
+ {
+  "video": 1,
+  "row": 999,
+  "jpeg": "C:/Users/acer/galar_data/jpeg/1/005095.jpg",
+  "answer": {
+   "view": "partly_obscured",
+   "visible_evidence": "clusters of yellow bubbles over villous mucosa; no lesion",
+   "section": "small_intestine",
+   "findings": []
+  }
+ },
+ {
+  "video": 1,
+  "row": 1100,
+  "jpeg": "C:/Users/acer/galar_data/jpeg/1/005600.jpg",
+  "answer": {
+   "view": "partly_obscured",
+   "visible_evidence": "bile-stained fluid with bubbles over villous mucosa; no lesion",
+   "section": "small_intestine",
+   "findings": []
+  }
+ },
+ {
+  "video": 31,
+  "row": 715,
+  "jpeg": "C:/Users/acer/galar_data/jpeg/31/003640.jpg",
+  "answer": {
+   "view": "partly_obscured",
+   "visible_evidence": "dark greenish fluid; at the upper left a mucosal break with a yellow fibrin base and red rim",
+   "section": "stomach",
+   "findings": [
+    {
+     "finding": "ulcer",
+     "confidence": 0.9
+    }
+   ]
+  }
+ },
+ {
+  "video": 31,
+  "row": 1049,
+  "jpeg": "C:/Users/acer/galar_data/jpeg/31/005310.jpg",
+  "answer": {
+   "view": "partly_obscured",
+   "visible_evidence": "yellow debris on a fold at the top; a small flat superficial red mucosal break below it",
+   "section": "stomach",
+   "findings": [
+    {
+     "finding": "erosion",
+     "confidence": 0.9
+    }
+   ]
+  }
+ },
+ {
+  "video": 31,
+  "row": 9,
+  "jpeg": "C:/Users/acer/galar_data/jpeg/31/000110.jpg",
+  "answer": {
+   "view": "clear",
+   "visible_evidence": "red gastric mucosa with fine white mucus streaks; no mucosal break",
+   "section": "stomach",
+   "findings": []
+  }
+ },
+ {
+  "video": 31,
+  "row": 19,
+  "jpeg": "C:/Users/acer/galar_data/jpeg/31/000160.jpg",
+  "answer": {
+   "view": "clear",
+   "visible_evidence": "red gastric mucosa with a white mucus strand and a few bubbles; no lesion",
+   "section": "stomach",
+   "findings": []
+  }
+ },
+ {
+  "video": 31,
+  "row": 201,
+  "jpeg": "C:/Users/acer/galar_data/jpeg/31/001070.jpg",
+  "answer": {
+   "view": "partly_obscured",
+   "visible_evidence": "red gastric mucosa with foam and bubbles over the lower right; no lesion",
+   "section": "stomach",
+   "findings": []
+  }
+ }
+]

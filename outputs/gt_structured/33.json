@@ -1,0 +1,152 @@
+{
+ "video": 33,
+ "system": "PillCam SB3",
+ "split": "trainval",
+ "n_frames": 13297,
+ "event_gap_rows": 3,
+ "sections_visited": [
+  "stomach",
+  "small intestine",
+  "colon"
+ ],
+ "reached_colon": true,
+ "transit_rows": {
+  "gastric": 1901,
+  "small_bowel": 8873
+ },
+ "landmarks_first_frame": {
+  "z-line": null,
+  "pylorus": 40,
+  "ampulla of vater": null,
+  "ileocecal valve": null
+ },
+ "findings_by_section": {
+  "small intestine": [
+   {
+    "label": "hematin",
+    "saurin": "P2",
+    "repo_finding_type": "bleeding",
+    "n_events": 3,
+    "n_pos_frames": 20,
+    "frames": [
+     [
+      14165,
+      14215
+     ],
+     [
+      19150,
+      19165
+     ],
+     [
+      19255,
+      19275
+     ]
+    ]
+   },
+   {
+    "label": "erythema",
+    "saurin": "P1",
+    "repo_finding_type": "erythema",
+    "n_events": 5,
+    "n_pos_frames": 21,
+    "frames": [
+     [
+      16805,
+      16840
+     ],
+     [
+      16935,
+      16960
+     ],
+     [
+      19120,
+      19140
+     ],
+     [
+      27090,
+      27090
+     ],
+     [
+      32810,
+      32810
+     ]
+    ]
+   },
+   {
+    "label": "lymphangioectasis",
+    "saurin": "P0",
+    "repo_finding_type": "other",
+    "n_events": 11,
+    "n_pos_frames": 85,
+    "frames": [
+     [
+      22095,
+      22175
+     ],
+     [
+      24710,
+      24740
+     ],
+     [
+      25275,
+      25285
+     ],
+     [
+      25480,
+      25535
+     ],
+     [
+      25600,
+      25610
+     ],
+     [
+      25690,
+      25690
+     ],
+     [
+      26965,
+      27025
+     ],
+     [
+      27050,
+      27055
+     ],
+     [
+      27110,
+      27160
+     ],
+     [
+      45715,
+      45735
+     ],
+     [
+      45765,
+      45830
+     ]
+    ]
+   }
+  ],
+  "colon": [
+   {
+    "label": "erosion",
+    "saurin": "P1",
+    "repo_finding_type": "erosion",
+    "n_events": 1,
+    "n_pos_frames": 36,
+    "frames": [
+     [
+      55110,
+      55285
+     ]
+    ]
+   }
+  ]
+ },
+ "study_labels": [
+  "erosion",
+  "erythema",
+  "hematin",
+  "lymphangioectasis"
+ ],
+ "study_saurin_max": "P2"
+}

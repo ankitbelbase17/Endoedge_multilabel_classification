@@ -1,0 +1,41 @@
+{
+ "video": 35,
+ "sections": [
+  {
+   "section": "small intestine",
+   "repo_segments": [
+    "duodenum",
+    "jejunum",
+    "ileum"
+   ],
+   "lines": [
+    "Luminal blood in 22 episodes (frames 10-42,885; 660 positive frames; Saurin P2).",
+    "Hematin (digested blood) in 10 episodes (frames 5,630-8,280; 174 positive frames; Saurin P2).",
+    "Polypoid lesion in 4 episodes (frames 330-39,440; 33 positive frames; Saurin P2)."
+   ]
+  },
+  {
+   "section": "colon",
+   "repo_segments": [
+    "cecum",
+    "ascending_colon",
+    "transverse_colon",
+    "descending_colon",
+    "sigmoid_colon",
+    "rectum"
+   ],
+   "lines": [
+    "Hematin (digested blood) in 1 episode (frames 42,990-47,415; 883 positive frames; Saurin P2).",
+    "Luminal blood in 1 episode (frames 43,045-47,410; 874 positive frames; Saurin P2)."
+   ]
+  }
+ ],
+ "impression": "Findings by bleeding potential - P2: blood (colon), blood (small intestine), hematin (colon), hematin (small intestine), polyp (small intestine). Complete study: capsule reached the colon. Small-bowel transit 8,594 frames (89.1%).",
+ "recommendation": "",
+ "study_labels": [
+  "blood",
+  "hematin",
+  "polyp"
+ ],
+ "study_saurin_max": "P2"
+}

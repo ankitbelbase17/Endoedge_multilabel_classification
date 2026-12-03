@@ -1,0 +1,51 @@
+{
+ "video": 57,
+ "sections": [
+  {
+   "section": "esophagus",
+   "repo_segments": [
+    "esophagus"
+   ],
+   "lines": [
+    "Erosion in 1 episode (frames 135-144; 10 positive frames; Saurin P1)."
+   ]
+  },
+  {
+   "section": "small intestine",
+   "repo_segments": [
+    "duodenum",
+    "jejunum",
+    "ileum"
+   ],
+   "lines": [
+    "Luminal blood in 81 episodes (frames 5,912-46,833; 822 positive frames; Saurin P2).",
+    "Polypoid lesion in 6 episodes (frames 19,935-20,792; 446 positive frames; Saurin P2).",
+    "Angiectasia in 6 episodes (frames 21,458-31,758; 54 positive frames; Saurin P2).",
+    "Erosion in 2 episodes (frames 22,825-22,852; 13 positive frames; Saurin P1)."
+   ]
+  },
+  {
+   "section": "colon",
+   "repo_segments": [
+    "cecum",
+    "ascending_colon",
+    "transverse_colon",
+    "descending_colon",
+    "sigmoid_colon",
+    "rectum"
+   ],
+   "lines": [
+    "Luminal blood in 17 episodes (frames 47,993-55,726; 921 positive frames; Saurin P2)."
+   ]
+  }
+ ],
+ "impression": "Findings by bleeding potential - P2: angiectasia (small intestine), blood (colon), blood (small intestine), polyp (small intestine); P1: erosion (esophagus), erosion (small intestine). Complete study: capsule reached the colon. Small-bowel transit 46,884 frames (40.7%).",
+ "recommendation": "",
+ "study_labels": [
+  "angiectasia",
+  "blood",
+  "erosion",
+  "polyp"
+ ],
+ "study_saurin_max": "P2"
+}

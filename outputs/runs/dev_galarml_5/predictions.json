@@ -1,0 +1,52 @@
+[
+{
+"order": 0,
+"row": 0,
+"galar_frame": 25,
+"jpeg": "C:\\Users\\acer\\galar_data\\jpeg\\21\\000025.jpg",
+"status": "success",
+"section": "esophagus",
+"findings": []
+},
+{
+"order": 1,
+"row": 1,
+"galar_frame": 30,
+"jpeg": "C:\\Users\\acer\\galar_data\\jpeg\\21\\000030.jpg",
+"status": "success",
+"section": "small intestine",
+"findings": []
+},
+{
+"order": 3,
+"row": 3,
+"galar_frame": 40,
+"jpeg": "C:\\Users\\acer\\galar_data\\jpeg\\21\\000040.jpg",
+"status": "success",
+"section": "small intestine",
+"findings": [
+{
+"label": "foreign body",
+"confidence": 0.9
+}
+]
+},
+{
+"order": 4,
+"row": 4,
+"galar_frame": 45,
+"jpeg": "C:\\Users\\acer\\galar_data\\jpeg\\21\\000045.jpg",
+"status": "success",
+"section": "small intestine",
+"findings": []
+},
+{
+"order": 6,
+"row": 6,
+"galar_frame": 55,
+"jpeg": "C:\\Users\\acer\\galar_data\\jpeg\\21\\000055.jpg",
+"status": "success",
+"section": "stomach",
+"findings": []
+}
+]

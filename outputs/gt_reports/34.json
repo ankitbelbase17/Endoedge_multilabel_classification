@@ -1,0 +1,50 @@
+{
+ "video": 34,
+ "sections": [
+  {
+   "section": "small intestine",
+   "repo_segments": [
+    "duodenum",
+    "jejunum",
+    "ileum"
+   ],
+   "lines": [
+    "Hematin (digested blood) in 26 episodes (frames 12,665-44,170; 161 positive frames; Saurin P2).",
+    "Luminal blood in 8 episodes (frames 10,560-16,920; 49 positive frames; Saurin P2).",
+    "Ulceration in 2 episodes (frames 42,700-47,835; 341 positive frames; Saurin P2).",
+    "Polypoid lesion in 1 episode (frame 9,710; 1 positive frames; Saurin P2).",
+    "Angiectasia in 1 episode (frames 47,835-47,860; 6 positive frames; Saurin P2).",
+    "Erythema in 39 episodes (frames 10,560-44,885; 925 positive frames; Saurin P1).",
+    "Inflammatory (IBD-type) mucosa in 36 episodes (frames 15,095-44,885; 810 positive frames; Saurin P1)."
+   ]
+  },
+  {
+   "section": "colon",
+   "repo_segments": [
+    "cecum",
+    "ascending_colon",
+    "transverse_colon",
+    "descending_colon",
+    "sigmoid_colon",
+    "rectum"
+   ],
+   "lines": [
+    "Ulceration in 1 episode (frames 50,205-50,445; 49 positive frames; Saurin P2).",
+    "Erythema in 1 episode (frames 50,205-50,445; 49 positive frames; Saurin P1).",
+    "Inflammatory (IBD-type) mucosa in 1 episode (frames 50,205-50,445; 49 positive frames; Saurin P1)."
+   ]
+  }
+ ],
+ "impression": "Findings by bleeding potential - P2: angiectasia (small intestine), blood (small intestine), hematin (small intestine), polyp (small intestine), ulcer (colon), ulcer (small intestine); P1: IBD (colon), IBD (small intestine), erythema (colon), erythema (small intestine). Complete study: capsule reached the colon. Gastric transit 271 frames (2.5% of recording); small-bowel transit 9,297 frames (85.6%).",
+ "recommendation": "",
+ "study_labels": [
+  "IBD",
+  "angiectasia",
+  "blood",
+  "erythema",
+  "hematin",
+  "polyp",
+  "ulcer"
+ ],
+ "study_saurin_max": "P2"
+}

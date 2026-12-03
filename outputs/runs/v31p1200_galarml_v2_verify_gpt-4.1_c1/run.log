@@ -1,0 +1,4 @@
+2026-11-19 16:07:32,076 INFO    verify: v31p1200_galarml_v2_verify_gpt-4.1_c1: 104 flagged of 345 read frames
+2026-11-19 16:07:58,555 INFO    vlm: verify: 100/104 online calls done
+2026-11-19 16:08:00,000 INFO    vlm: verify: 104 calls, 0 failed, 162600+5092 tokens, $0.3659
+2026-11-19 16:08:00,009 INFO    verify: done: 104 verified, 28 confirmed, 0 failed; {'cached_tokens_verify': 0.0, 'calls_verify': 104.0, 'failed_verify': 0.0, 'prompt_tokens_verify': 162600.0, 'completion_tokens_verify': 5092.0, 'cost_usd_verify': 0.36594, 'cost_usd_total': 0.36594}

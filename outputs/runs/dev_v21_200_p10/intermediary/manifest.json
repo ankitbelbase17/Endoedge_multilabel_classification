@@ -1,0 +1,137 @@
+[
+ {
+  "file": "esophagus_000100.jpg",
+  "landmark": "esophagus",
+  "galar_frame": 100,
+  "finding_type": "foreign_body",
+  "label": "Esophageal foreign body",
+  "description": "There is a visible foreign body with reflective surfaces lodged in the esophageal mucosa.",
+  "confidence": 0.95
+ },
+ {
+  "file": "stomach_000150.jpg",
+  "landmark": "stomach",
+  "galar_frame": 150,
+  "finding_type": "ulcer",
+  "label": "Gastric ulcers with exudate",
+  "description": "Multiple gastric ulcers with white exudate are visible on the mucosal surface.",
+  "confidence": 0.95
+ },
+ {
+  "file": "stomach_000155.jpg",
+  "landmark": "stomach",
+  "galar_frame": 155,
+  "finding_type": "erosion",
+  "label": "Gastric mucosal erosions",
+  "description": "Multiple irregular white patches consistent with mucosal erosions are visible on the gastric mucosa.",
+  "confidence": 0.85
+ },
+ {
+  "file": "stomach_000120.jpg",
+  "landmark": "stomach",
+  "galar_frame": 120,
+  "finding_type": "erythema",
+  "label": "Patchy mucosal erythema",
+  "description": "There is patchy erythema visible on the gastric mucosa, indicating localized redness.",
+  "confidence": 0.85
+ },
+ {
+  "file": "stomach_000235.jpg",
+  "landmark": "stomach",
+  "galar_frame": 235,
+  "finding_type": "erythema",
+  "label": "Diffuse mucosal erythema",
+  "description": "The gastric mucosa shows diffuse erythema with scattered small white spots, indicating mild inflammation.",
+  "confidence": 0.85
+ },
+ {
+  "file": "stomach_000110.jpg",
+  "landmark": "stomach",
+  "galar_frame": 110,
+  "finding_type": "foreign_body",
+  "label": "White foreign material cluster",
+  "description": "There is a cluster of white foreign material adherent to the gastric mucosa.",
+  "confidence": 0.9
+ },
+ {
+  "file": "ileum_000860.jpg",
+  "landmark": "ileum",
+  "galar_frame": 860,
+  "finding_type": "erythema",
+  "label": "Patchy erythema in ileum",
+  "description": "There are areas of patchy erythema visible on the ileal mucosa, indicating mild mucosal redness.",
+  "confidence": 0.85
+ },
+ {
+  "file": "ileum_000890.jpg",
+  "landmark": "ileum",
+  "galar_frame": 890,
+  "finding_type": "mass",
+  "label": "Ileal mucosal mass lesion",
+  "description": "There is a prominent, raised, dark-colored mass lesion visible on the ileal mucosa.",
+  "confidence": 0.85
+ },
+ {
+  "file": "cecum_000025.jpg",
+  "landmark": "cecum",
+  "galar_frame": 25,
+  "finding_type": "polyp",
+  "label": "Sessile polyp in cecum",
+  "description": "A smooth, rounded sessile polyp is visible in the cecal mucosa.",
+  "confidence": 0.95
+ },
+ {
+  "file": "cecum_000315.jpg",
+  "landmark": "cecum",
+  "galar_frame": 315,
+  "finding_type": "foreign_body",
+  "label": "White foreign material in cecum",
+  "description": "There are multiple areas of white, irregular foreign material adherent to the mucosa in the cecum.",
+  "confidence": 0.9
+ },
+ {
+  "file": "cecum_000330.jpg",
+  "landmark": "cecum",
+  "galar_frame": 330,
+  "finding_type": "foreign_body",
+  "label": "White foreign material deposits",
+  "description": "There are multiple white, irregularly shaped deposits adherent to the mucosa in the cecum.",
+  "confidence": 0.85
+ },
+ {
+  "file": "cecum_000340.jpg",
+  "landmark": "cecum",
+  "galar_frame": 340,
+  "finding_type": "inflammation",
+  "label": "White exudate with mucosal erythema",
+  "description": "There are multiple areas of white exudate on the mucosa with surrounding erythema, suggesting inflammation.",
+  "confidence": 0.85
+ },
+ {
+  "file": "cecum_000040.jpg",
+  "landmark": "cecum",
+  "galar_frame": 40,
+  "finding_type": "foreign_body",
+  "label": "Foreign body in cecum",
+  "description": "A dark elongated foreign body is visible lodged between mucosal folds in the cecum.",
+  "confidence": 0.95
+ },
+ {
+  "file": "cecum_000375.jpg",
+  "landmark": "cecum",
+  "galar_frame": 375,
+  "finding_type": "foreign_body",
+  "label": "Fecal material and debris",
+  "description": "Presence of fecal material and debris adherent to the mucosa in the cecum.",
+  "confidence": 0.9
+ },
+ {
+  "file": "cecum_000385.jpg",
+  "landmark": "cecum",
+  "galar_frame": 385,
+  "finding_type": "blood",
+  "label": "Dark blood and debris",
+  "description": "There is a visible area of dark blood and debris adherent to the mucosa in the cecum.",
+  "confidence": 0.85
+ }
+]

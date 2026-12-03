@@ -1,0 +1,69 @@
+{
+  "timings": {
+    "stage_extract": {
+      "calls": 1,
+      "total_s": 47.592,
+      "mean_s": 47.592,
+      "max_s": 47.592
+    },
+    "batch_wait_segment": {
+      "calls": 1,
+      "total_s": 3.699,
+      "mean_s": 3.6988,
+      "max_s": 3.699
+    },
+    "stage_segment": {
+      "calls": 1,
+      "total_s": 3.825,
+      "mean_s": 3.8255,
+      "max_s": 3.825
+    },
+    "vlm_call_online": {
+      "calls": 722,
+      "total_s": 843.916,
+      "mean_s": 1.1689,
+      "max_s": 4.196
+    },
+    "stage_analyse": {
+      "calls": 1,
+      "total_s": 106.808,
+      "mean_s": 106.8081,
+      "max_s": 106.808
+    },
+    "stage_report": {
+      "calls": 1,
+      "total_s": 2.923,
+      "mean_s": 2.9231,
+      "max_s": 2.923
+    },
+    "stage_summary": {
+      "calls": 1,
+      "total_s": 2.201,
+      "mean_s": 2.2013,
+      "max_s": 2.201
+    }
+  },
+  "counters": {
+    "calls_segment": 121.0,
+    "failed_segment": 0.0,
+    "prompt_tokens_segment": 71269.0,
+    "completion_tokens_segment": 1587.0,
+    "cost_usd_segment": 0.01552,
+    "cost_usd_total": 0.23607000000000003,
+    "calls_analyse": 718.0,
+    "failed_analyse": 0.0,
+    "prompt_tokens_analyse": 463242.0,
+    "completion_tokens_analyse": 20689.0,
+    "cost_usd_analyse": 0.2184,
+    "calls_report": 3.0,
+    "failed_report": 0.0,
+    "prompt_tokens_report": 1636.0,
+    "completion_tokens_report": 692.0,
+    "cost_usd_report": 0.00176,
+    "calls_summary": 1.0,
+    "failed_summary": 0.0,
+    "prompt_tokens_summary": 470.0,
+    "completion_tokens_summary": 129.0,
+    "cost_usd_summary": 0.00039
+  }
+}

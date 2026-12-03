@@ -1,0 +1,48 @@
+{
+ "video": 19,
+ "sections": [
+  {
+   "section": "stomach",
+   "repo_segments": [
+    "stomach"
+   ],
+   "lines": [
+    "Polypoid lesion in 135 episodes (frames 2,685-42,980; 801 positive frames; Saurin P2).",
+    "Angiectasia in 2 episodes (frames 45,010-45,190; 19 positive frames; Saurin P2).",
+    "Erythema in 9 episodes (frames 0-6,975; 278 positive frames; Saurin P1).",
+    "Erosion in 2 episodes (frames 31,715-36,490; 2 positive frames; Saurin P1)."
+   ]
+  },
+  {
+   "section": "small intestine",
+   "repo_segments": [
+    "duodenum",
+    "jejunum",
+    "ileum"
+   ],
+   "lines": [
+    "Angiectasia in 17 episodes (frames 57,360-142,670; 78 positive frames; Saurin P2).",
+    "Polypoid lesion in 15 episodes (frames 54,160-122,020; 202 positive frames; Saurin P2).",
+    "Active bleeding in 12 episodes (frames 132,445-146,915; 2515 positive frames; Saurin P2).",
+    "Luminal blood in 10 episodes (frames 119,030-144,705; 601 positive frames; Saurin P2).",
+    "Ulceration in 2 episodes (frames 143,250-143,395; 9 positive frames; Saurin P2).",
+    "Erosion in 1 episode (frames 70,790-70,795; 2 positive frames; Saurin P1).",
+    "Erythema in 1 episode (frame 99,730; 1 positive frames; Saurin P1).",
+    "Lymphangiectasia in 3 episodes (frames 114,960-127,255; 5 positive frames; Saurin P0)."
+   ]
+  }
+ ],
+ "impression": "Findings by bleeding potential - P2: active bleeding (small intestine), angiectasia (small intestine), angiectasia (stomach), blood (small intestine), polyp (small intestine), polyp (stomach), ulcer (small intestine); P1: erosion (small intestine), erosion (stomach), erythema (small intestine), erythema (stomach); P0: lymphangioectasis (small intestine). Complete study: capsule reached the colon. Gastric transit 9,117 frames (31.0% of recording); small-bowel transit 17,261 frames (58.7%).",
+ "recommendation": "",
+ "study_labels": [
+  "active bleeding",
+  "angiectasia",
+  "blood",
+  "erosion",
+  "erythema",
+  "lymphangioectasis",
+  "polyp",
+  "ulcer"
+ ],
+ "study_saurin_max": "P2"
+}

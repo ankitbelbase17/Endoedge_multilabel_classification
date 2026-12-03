@@ -1,0 +1,72 @@
+{
+ "config": {
+  "video": 21,
+  "model": "gpt-4.1-mini",
+  "backend": "online",
+  "vocab": "galar",
+  "max_rows": 2982,
+  "blur": "p10",
+  "deviations": [
+   "Input is Galar's stored-frame PNG sequence, not a video: every stored frame is used (Galar frames are already de-duplicated captures; there is no fps to resample at). Frames are re-encoded to JPEG q85 with PIL (repo: ffmpeg mjpeg at -q:v from quality 85); 512 px frames need no resize.",
+   "No MongoDB/S3/Celery: state is kept in run-dir files; calls go through the same request shape.",
+   "Frame-analysis finding_type enum = Galar vocabulary (user-approved Approach 1); all prompt text verbatim.",
+   "VLM = gpt-4.1-mini: the repo default gpt-4.1-nano is deprecated by OpenAI (404).",
+   "Blur gate: variant 'repo' keeps BLUR_THRESHOLD=60; variant 'p10' (user-approved) drops the blurriest 10% of each video (label-free percentile), because 60 discards most capsule frames.",
+   "Clinical indication is not in Galar; the summary prompt receives a fixed neutral indication.",
+   "Segmentation and frame analysis may be sent through the OpenAI Batch API (identical request bodies)."
+  ],
+  "source_run": "v21p2982_gpt-4.1-mini_galar_blurp10",
+  "approach": "1b galar multi-finding frame read",
+  "prompt": "report",
+  "examples": null,
+  "n_examples": 0,
+  "logprobs": 5,
+  "system": "You are a gastroenterologist reading video capsule endoscopy (VCE) images: single frames taken by a swallowed capsule camera as it travels from the mouth to the colon. For each frame return strict JSON with the fields a capsule endoscopy report records: image quality, anatomical cues and section, landmarks, and every reportable finding with its attributes. Report only what is visible in this frame.\n\nFill every field.\n- view: clear, partly_obscured or obscured; obscured_by: what covers the mucosa (empty if nothing).\n- anatomy_cues: true/false for each cue actually visible (villi = small intestine; gastric rugae = stomach; haustra or faecal content = colon; pale squamous lining = oesophagus).\n- section: mouth, esophagus, stomach, small_intestine, colon; landmark: none, z_line, pylorus, duodenal_papilla, ileocecal_valve.\n- mucosa: normal or abnormal.\n- findings: every finding from the list below that is clearly visible, with confidence 0-1, size, number and bleeding status. Empty list if the mucosa is normal.\nReportable findings:\n- ulcer: mucosal break with depth, usually a white or yellow fibrin base, often with a red rim\n- erosion: small superficial mucosal break (flat white or red spot or streak) without depth\n- erythema: patch or area of mucosal redness without a mucosal break\n- angiectasia: flat, bright red, sharply demarcated vascular lesion (punctate or fern-like), a few mm\n- polyp: raised or protruding mucosal lesion, pedunculated or sessile\n- mass: large, irregular, ulcerated or infiltrating tumour-like lesion\n- varices: dilated, tortuous, bluish submucosal veins\n- active_bleeding: fresh red blood visibly flowing or oozing from a point\n- blood: fresh red blood in the lumen or on the mucosa without a visible active source\n- hematin: dark brown or black altered (digested) blood or clot\n- lymphangiectasia: scattered white spots or white-tipped, swollen villi (dilated lacteals)\n- inflammation_ibd: inflammatory bowel-disease type mucosa: oedema, aphthae, multiple ulcers, cobblestoning\n- esophagitis: inflamed oesophageal mucosa: red streaks, erosions or exudate in the oesophagus\n- celiac: villous atrophy: scalloped folds, mosaic pattern, fissured or flattened mucosa\n- foreign_body: an ingested non-food object (tablet, retained capsule, coin, plastic)\nNot findings - never list them: bubbles, mucus, bile, food residue, faecal material, debris, light reflections, blur, normal folds or villi.",
+  "instruction": "Read this frame."
+ },
+ "stage_info": {
+  "extract": {
+   "frames": 2982
+  },
+  "preprocess": {
+   "sampled": 2982,
+   "blurry": 299,
+   "redundant": 1089,
+   "kept": 1594,
+   "blur_mode": "p10",
+   "blur_threshold": 21.21601619720459
+  },
+  "segment": {
+   "anchors": 267,
+   "segments": 35
+  },
+  "analyse": {
+   "analysed": 1594,
+   "failed": 0
+  },
+  "report": {
+   "sections": 5,
+   "flagged_per_landmark": {
+    "esophagus": 7,
+    "stomach": 516,
+    "duodenum": 39,
+    "ileum": 2,
+    "cecum": 23
+   },
+   "observations_used": {
+    "esophagus": 7,
+    "stomach": 15,
+    "duodenum": 15,
+    "ileum": 2,
+    "cecum": 15
+   }
+  },
+  "summary": {
+   "impression_chars": 360
+  },
+  "galar_read": {
+   "read": 1594,
+   "failed": 0
+  }
+ }
+}

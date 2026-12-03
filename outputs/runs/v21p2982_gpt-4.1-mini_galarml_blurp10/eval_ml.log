@@ -1,0 +1,6 @@
+2026-11-19 13:59:43,582 INFO    eval_ml: any-pathology frames: {'sensitivity': 0.18181818181818182, 'specificity': 0.8130132659507264, 'ppv': 0.006711409395973154}
+2026-11-19 13:59:43,582 INFO    eval_ml: study: {'precision': 0.375, 'recall': 1.0}
+2026-11-19 13:59:43,582 INFO    eval_ml: anatomy accuracy 0.418; {'tables': {'calls': 1, 'total_s': 0.076, 'mean_s': 0.0758, 'max_s': 0.076}}
+2026-11-19 15:54:13,958 INFO    eval_ml: any-pathology frames: {'sensitivity': 0.18181818181818182, 'specificity': 0.8130132659507264, 'ppv': 0.006711409395973154}
+2026-11-19 15:54:13,958 INFO    eval_ml: study: {'precision': 0.375, 'recall': 1.0}
+2026-11-19 15:54:13,958 INFO    eval_ml: anatomy accuracy 0.418; {'tables': {'calls': 1, 'total_s': 0.092, 'mean_s': 0.0918, 'max_s': 0.092}}

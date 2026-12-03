@@ -1,0 +1,73 @@
+{
+ "video": 23,
+ "sections": [
+  {
+   "section": "mouth",
+   "repo_segments": [
+    "oropharynx"
+   ],
+   "lines": [
+    "Luminal blood in 4 episodes (frames 2,510-2,785; 13 positive frames; Saurin P2).",
+    "Erosion in 3 episodes (frames 2,635-2,790; 5 positive frames; Saurin P1)."
+   ]
+  },
+  {
+   "section": "esophagus",
+   "repo_segments": [
+    "esophagus"
+   ],
+   "lines": [
+    "Luminal blood in 1 episode (frames 2,830-2,835; 2 positive frames; Saurin P2).",
+    "Erosion in 1 episode (frames 2,825-2,835; 3 positive frames; Saurin P1)."
+   ]
+  },
+  {
+   "section": "stomach",
+   "repo_segments": [
+    "stomach"
+   ],
+   "lines": [
+    "Luminal blood in 5 episodes (frames 9,370-12,850; 88 positive frames; Saurin P2).",
+    "Polypoid lesion in 1 episode (frame 4,170; 1 positive frames; Saurin P2).",
+    "Erosion in 2 episodes (frames 2,975-13,160; 6 positive frames; Saurin P1)."
+   ]
+  },
+  {
+   "section": "small intestine",
+   "repo_segments": [
+    "duodenum",
+    "jejunum",
+    "ileum"
+   ],
+   "lines": [
+    "Luminal blood in 12 episodes (frames 3,075-52,120; 28 positive frames; Saurin P2).",
+    "Ulceration in 2 episodes (frames 15,560-24,855; 8 positive frames; Saurin P2).",
+    "Polypoid lesion in 2 episodes (frames 16,390-46,455; 3 positive frames; Saurin P2).",
+    "Erosion in 7 episodes (frames 3,075-38,735; 26 positive frames; Saurin P1)."
+   ]
+  },
+  {
+   "section": "colon",
+   "repo_segments": [
+    "cecum",
+    "ascending_colon",
+    "transverse_colon",
+    "descending_colon",
+    "sigmoid_colon",
+    "rectum"
+   ],
+   "lines": [
+    "Luminal blood in 1 episode (frames 54,075-54,090; 4 positive frames; Saurin P2)."
+   ]
+  }
+ ],
+ "impression": "Findings by bleeding potential - P2: blood (colon), blood (esophagus), blood (mouth), blood (small intestine), blood (stomach), polyp (small intestine), polyp (stomach), ulcer (small intestine); P1: erosion (esophagus), erosion (mouth), erosion (small intestine), erosion (stomach). Complete study: capsule reached the colon. Gastric transit 19 frames (0.2% of recording); small-bowel transit 9,835 frames (83.5%).",
+ "recommendation": "",
+ "study_labels": [
+  "blood",
+  "erosion",
+  "polyp",
+  "ulcer"
+ ],
+ "study_saurin_max": "P2"
+}

@@ -1,0 +1,31 @@
+{
+ "video": 72,
+ "sections": [
+  {
+   "section": "stomach",
+   "repo_segments": [
+    "stomach"
+   ],
+   "lines": [
+    "Erythema in 2 episodes (frames 1,065-1,175; 9 positive frames; Saurin P1)."
+   ]
+  },
+  {
+   "section": "small intestine",
+   "repo_segments": [
+    "duodenum",
+    "jejunum",
+    "ileum"
+   ],
+   "lines": [
+    "Erythema in 8 episodes (frames 2,585-36,530; 43 positive frames; Saurin P1)."
+   ]
+  }
+ ],
+ "impression": "Findings by bleeding potential - P1: erythema (small intestine), erythema (stomach). Complete study: capsule reached the colon. Gastric transit 261 frames (2.0% of recording); small-bowel transit 9,095 frames (68.5%).",
+ "recommendation": "",
+ "study_labels": [
+  "erythema"
+ ],
+ "study_saurin_max": "P1"
+}

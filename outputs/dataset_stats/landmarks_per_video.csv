@@ -1,0 +1,321 @@
+video,landmark,n_frames,n_events,first_row,boundary_section,boundary_row,offset_rows,offset_frac
+1,z-line,15,3,162.0,stomach,189.0,-27.0,-0.000974342318934719
+1,pylorus,0,0,,small intestine,625.0,,
+1,ampulla of vater,0,0,,small intestine,625.0,,
+1,ileocecal valve,0,0,,colon,13175.0,,
+2,z-line,0,0,,stomach,256.0,,
+2,pylorus,0,0,,small intestine,502.0,,
+2,ampulla of vater,0,0,,small intestine,502.0,,
+2,ileocecal valve,17,2,3719.0,colon,3740.0,-21.0,-0.004026073619631902
+3,z-line,0,0,,stomach,9.0,,
+3,pylorus,0,0,,small intestine,489.0,,
+3,ampulla of vater,0,0,,small intestine,489.0,,
+3,ileocecal valve,0,0,,colon,,,
+4,z-line,0,0,,stomach,,,
+4,pylorus,0,0,,small intestine,0.0,,
+4,ampulla of vater,0,0,,small intestine,0.0,,
+4,ileocecal valve,0,0,,colon,2820.0,,
+5,z-line,0,0,,stomach,40.0,,
+5,pylorus,11,1,647.0,small intestine,658.0,-11.0,-0.001442622950819672
+5,ampulla of vater,11,2,670.0,small intestine,658.0,12.0,0.0015737704918032786
+5,ileocecal valve,10,2,5495.0,colon,5515.0,-20.0,-0.002622950819672131
+6,z-line,39,1,40.0,stomach,79.0,-39.0,-0.006416584402764067
+6,pylorus,1,1,986.0,small intestine,987.0,-1.0,-0.00016452780519907864
+6,ampulla of vater,0,0,,small intestine,987.0,,
+6,ileocecal valve,184,1,5894.0,colon,5905.0,-11.0,-0.0018098058571898651
+7,z-line,0,0,,stomach,29.0,,
+7,pylorus,64,1,323.0,small intestine,387.0,-64.0,-0.0026099013131065983
+7,ampulla of vater,0,0,,small intestine,387.0,,
+7,ileocecal valve,0,0,,colon,14044.0,,
+8,z-line,0,0,,stomach,0.0,,
+8,pylorus,2,1,1855.0,small intestine,1857.0,-2.0,-0.000293728888236158
+8,ampulla of vater,0,0,,small intestine,1857.0,,
+8,ileocecal valve,0,0,,colon,5276.0,,
+9,z-line,6,1,104.0,stomach,110.0,-6.0,-0.0013828070984097719
+9,pylorus,36,1,416.0,small intestine,452.0,-36.0,-0.00829684259045863
+9,ampulla of vater,0,0,,small intestine,452.0,,
+9,ileocecal valve,0,0,,colon,3259.0,,
+10,z-line,0,0,,stomach,,,
+10,pylorus,1118,4,0.0,small intestine,0.0,0.0,0.0
+10,ampulla of vater,0,0,,small intestine,0.0,,
+10,ileocecal valve,0,0,,colon,7421.0,,
+11,z-line,0,0,,stomach,7.0,,
+11,pylorus,21,1,6288.0,small intestine,6309.0,-21.0,-0.0008623875816188247
+11,ampulla of vater,0,0,,small intestine,6309.0,,
+11,ileocecal valve,29,5,15944.0,colon,15864.0,80.0,0.00328528602521457
+12,z-line,0,0,,stomach,204.0,,
+12,pylorus,17,4,1661.0,small intestine,1670.0,-9.0,-0.0005072137060414788
+12,ampulla of vater,0,0,,small intestine,1670.0,,
+12,ileocecal valve,14,1,12120.0,colon,12137.0,-17.0,-0.0009580703336339045
+13,z-line,0,0,,stomach,21.0,,
+13,pylorus,39,1,77.0,small intestine,95.0,-18.0,-0.004437869822485207
+13,ampulla of vater,0,0,,small intestine,95.0,,
+13,ileocecal valve,31,1,351.0,colon,2296.0,-1945.0,-0.47953648915187375
+14,z-line,0,0,,stomach,13.0,,
+14,pylorus,11,3,72.0,small intestine,162.0,-90.0,-0.01674418604651163
+14,ampulla of vater,0,0,,small intestine,162.0,,
+14,ileocecal valve,40,1,1914.0,colon,1920.0,-6.0,-0.0011162790697674418
+15,z-line,0,0,,stomach,9.0,,
+15,pylorus,0,0,,small intestine,144.0,,
+15,ampulla of vater,0,0,,small intestine,144.0,,
+15,ileocecal valve,0,0,,colon,2164.0,,
+16,z-line,4,1,53.0,stomach,57.0,-4.0,-0.0002292132256031173
+16,pylorus,2,1,488.0,small intestine,490.0,-2.0,-0.00011460661280155865
+16,ampulla of vater,0,0,,small intestine,490.0,,
+16,ileocecal valve,15,3,14483.0,colon,14484.0,-1.0,-5.7303306400779325e-05
+17,z-line,3,1,405.0,stomach,408.0,-3.0,-0.00010811979673478214
+17,pylorus,20,1,2715.0,small intestine,2735.0,-20.0,-0.0007207986448985476
+17,ampulla of vater,0,0,,small intestine,2735.0,,
+17,ileocecal valve,10,1,23605.0,colon,23615.0,-10.0,-0.0003603993224492738
+18,z-line,1,1,33.0,stomach,34.0,-1.0,-8.302889405513119e-05
+18,pylorus,5,1,207.0,small intestine,212.0,-5.0,-0.0004151444702756559
+18,ampulla of vater,0,0,,small intestine,212.0,,
+18,ileocecal valve,72,1,7896.0,colon,7896.0,0.0,0.0
+19,z-line,0,0,,stomach,0.0,,
+19,pylorus,32,1,9087.0,small intestine,9117.0,-30.0,-0.0010209637898175878
+19,ampulla of vater,0,0,,small intestine,9117.0,,
+19,ileocecal valve,2280,2,26367.0,colon,26378.0,-11.0,-0.0003743533895997822
+20,z-line,0,0,,stomach,34.0,,
+20,pylorus,2,1,180.0,small intestine,189.0,-9.0,-0.000666716053040966
+20,ampulla of vater,0,0,,small intestine,189.0,,
+20,ileocecal valve,8,1,2203.0,colon,2211.0,-8.0,-0.0005926364915919697
+21,z-line,2,1,13.0,stomach,15.0,-2.0,-0.0002674511901577962
+21,pylorus,14,1,744.0,small intestine,758.0,-14.0,-0.0018721583311045735
+21,ampulla of vater,0,0,,small intestine,758.0,,
+21,ileocecal valve,11,1,5386.0,colon,5397.0,-11.0,-0.001470981545867879
+22,z-line,0,0,,stomach,21.0,,
+22,pylorus,4,1,22.0,small intestine,27.0,-5.0,-0.0006640988179041042
+22,ampulla of vater,0,0,,small intestine,27.0,,
+22,ileocecal valve,0,0,,colon,,,
+23,z-line,2,1,541.0,stomach,543.0,-2.0,-0.00016970725498515062
+23,pylorus,4,1,2879.0,small intestine,562.0,2317.0,0.196605854900297
+23,ampulla of vater,0,0,,small intestine,562.0,,
+23,ileocecal valve,8,1,10387.0,colon,10397.0,-10.0,-0.0008485362749257531
+24,z-line,0,0,,stomach,39.0,,
+24,pylorus,0,0,,small intestine,681.0,,
+24,ampulla of vater,0,0,,small intestine,681.0,,
+24,ileocecal valve,6,1,12404.0,colon,12411.0,-7.0,-0.000521687285735579
+25,z-line,1,1,43.0,stomach,44.0,-1.0,-4.4489923032433154e-05
+25,pylorus,0,0,,small intestine,126.0,,
+25,ampulla of vater,0,0,,small intestine,126.0,,
+25,ileocecal valve,2,1,21941.0,colon,21941.0,0.0,0.0
+26,z-line,0,0,,stomach,0.0,,
+26,pylorus,69,2,0.0,small intestine,147.0,-147.0,-0.01241449201925513
+26,ampulla of vater,8,1,273.0,small intestine,147.0,126.0,0.010640993159361541
+26,ileocecal valve,41,1,10181.0,colon,10187.0,-6.0,-0.0005067139599695972
+27,z-line,0,0,,stomach,2.0,,
+27,pylorus,7,1,2070.0,small intestine,2077.0,-7.0,-0.0004731008380643417
+27,ampulla of vater,0,0,,small intestine,2077.0,,
+27,ileocecal valve,0,0,,colon,10697.0,,
+28,z-line,0,0,,stomach,30.0,,
+28,pylorus,222,8,93.0,small intestine,120.0,-27.0,-0.0022470039946737683
+28,ampulla of vater,16,3,3169.0,small intestine,120.0,3049.0,0.2537450066577896
+28,ileocecal valve,17,1,9457.0,colon,9474.0,-17.0,-0.001414780292942743
+29,z-line,0,0,,stomach,149.0,,
+29,pylorus,16,2,940.0,small intestine,964.0,-24.0,-0.0014983143963041578
+29,ampulla of vater,2,1,1317.0,small intestine,964.0,353.0,0.022037707578973654
+29,ileocecal valve,14,2,9140.0,colon,9160.0,-20.0,-0.001248595330253465
+30,z-line,0,0,,stomach,0.0,,
+30,pylorus,657,6,113.0,small intestine,889.0,-776.0,-0.04577360939066832
+30,ampulla of vater,0,0,,small intestine,889.0,,
+30,ileocecal valve,0,0,,colon,,,
+31,z-line,0,0,,stomach,9.0,,
+31,pylorus,3,2,3167.0,small intestine,3229.0,-62.0,-0.0024880613186724987
+31,ampulla of vater,0,0,,small intestine,3229.0,,
+31,ileocecal valve,0,0,,colon,,,
+32,z-line,1,1,21.0,stomach,22.0,-1.0,-4.269672516118014e-05
+32,pylorus,27,2,173.0,small intestine,184.0,-11.0,-0.0004696639767729815
+32,ampulla of vater,0,0,,small intestine,184.0,,
+32,ileocecal valve,4,1,16442.0,colon,16446.0,-4.0,-0.00017078690064472056
+33,z-line,0,0,,stomach,0.0,,
+33,pylorus,136,8,8.0,small intestine,1901.0,-1893.0,-0.14236293900879898
+33,ampulla of vater,0,0,,small intestine,1901.0,,
+33,ileocecal valve,0,0,,colon,10774.0,,
+34,z-line,0,0,,stomach,11.0,,
+34,pylorus,0,0,,small intestine,282.0,,
+34,ampulla of vater,0,0,,small intestine,282.0,,
+34,ileocecal valve,0,0,,colon,9579.0,,
+35,z-line,0,0,,stomach,,,
+35,pylorus,0,0,,small intestine,0.0,,
+35,ampulla of vater,0,0,,small intestine,0.0,,
+35,ileocecal valve,0,0,,colon,8594.0,,
+36,z-line,0,0,,stomach,9.0,,
+36,pylorus,2,1,1564.0,small intestine,1577.0,-13.0,-0.0009755365450998049
+36,ampulla of vater,0,0,,small intestine,1577.0,,
+36,ileocecal valve,0,0,,colon,2225.0,,
+37,z-line,0,0,,stomach,27.0,,
+37,pylorus,247,24,453.0,small intestine,213.0,240.0,0.013241379310344827
+37,ampulla of vater,0,0,,small intestine,213.0,,
+37,ileocecal valve,4,1,12447.0,colon,12452.0,-5.0,-0.00027586206896551725
+38,z-line,2,2,32.0,stomach,41.0,-9.0,-0.0014495087775809308
+38,pylorus,2,1,518.0,small intestine,520.0,-2.0,-0.0003221130616846513
+38,ampulla of vater,0,0,,small intestine,520.0,,
+38,ileocecal valve,6,1,4936.0,colon,4945.0,-9.0,-0.0014495087775809308
+39,z-line,0,0,,stomach,8.0,,
+39,pylorus,17,2,13451.0,small intestine,13492.0,-41.0,-0.00031351318284700557
+39,ampulla of vater,0,0,,small intestine,13492.0,,
+39,ileocecal valve,445,1,60416.0,colon,60863.0,-447.0,-0.0034180583593319876
+40,z-line,1,1,62.0,stomach,63.0,-1.0,-7.62171885003506e-06
+40,pylorus,25,2,5387.0,small intestine,5441.0,-54.0,-0.0004115728179018932
+40,ampulla of vater,0,0,,small intestine,5441.0,,
+40,ileocecal valve,16,1,28620.0,colon,28642.0,-22.0,-0.0001676778147007713
+41,z-line,0,0,,stomach,69.0,,
+41,pylorus,3,1,9290.0,small intestine,9294.0,-4.0,-2.9903411979306838e-05
+41,ampulla of vater,0,0,,small intestine,9294.0,,
+41,ileocecal valve,23,2,36967.0,colon,37010.0,-43.0,-0.00032146167877754854
+42,z-line,0,0,,stomach,69.0,,
+42,pylorus,50,2,11473.0,small intestine,11634.0,-161.0,-0.0016086165897328298
+42,ampulla of vater,0,0,,small intestine,11634.0,,
+42,ileocecal valve,8,1,51847.0,colon,51875.0,-28.0,-0.00027975940691005733
+43,z-line,0,0,,stomach,12.0,,
+43,pylorus,28,4,1310.0,small intestine,1331.0,-21.0,-0.00017507878545345405
+43,ampulla of vater,147,14,1722.0,small intestine,1331.0,391.0,0.003259800243442883
+43,ileocecal valve,5,1,42918.0,colon,42923.0,-5.0,-4.168542510796525e-05
+44,z-line,0,0,,stomach,6.0,,
+44,pylorus,2,1,2211.0,small intestine,2214.0,-3.0,-2.2855575617671933e-05
+44,ampulla of vater,1336,80,2931.0,small intestine,2214.0,717.0,0.005462482572623591
+44,ileocecal valve,0,0,,colon,79145.0,,
+45,z-line,1,1,8.0,stomach,9.0,-1.0,-7.818241521117071e-06
+45,pylorus,2,1,82937.0,small intestine,82939.0,-2.0,-1.5636483042234142e-05
+45,ampulla of vater,0,0,,small intestine,82939.0,,
+45,ileocecal valve,0,0,,colon,,,
+46,z-line,0,0,,stomach,14.0,,
+46,pylorus,24,1,1993.0,small intestine,2035.0,-42.0,-0.0003248536225046214
+46,ampulla of vater,0,0,,small intestine,2035.0,,
+46,ileocecal valve,15,1,66655.0,colon,66673.0,-18.0,-0.0001392229810734092
+47,z-line,0,0,,stomach,6.0,,
+47,pylorus,0,0,,small intestine,9956.0,,
+47,ampulla of vater,4,1,10023.0,small intestine,9956.0,67.0,0.0006897332688209679
+47,ileocecal valve,3,1,55514.0,colon,55520.0,-6.0,-6.176715840187772e-05
+48,z-line,0,0,,stomach,14.0,,
+48,pylorus,58,1,7234.0,small intestine,7295.0,-61.0,-0.0004997501249375312
+48,ampulla of vater,0,0,,small intestine,7295.0,,
+48,ileocecal valve,6,1,40131.0,colon,42000.0,-1869.0,-0.015312016123085997
+49,z-line,0,0,,stomach,0.0,,
+49,pylorus,1,1,915.0,small intestine,917.0,-2.0,-1.604145110966738e-05
+49,ampulla of vater,0,0,,small intestine,917.0,,
+49,ileocecal valve,12,1,49258.0,colon,49276.0,-18.0,-0.00014437305998700643
+50,z-line,0,0,,stomach,17.0,,
+50,pylorus,13,1,969.0,small intestine,1145.0,-176.0,-0.0013882425322805827
+50,ampulla of vater,0,0,,small intestine,1145.0,,
+50,ileocecal valve,8,1,14930.0,colon,14942.0,-12.0,-9.465289992822156e-05
+51,z-line,1,1,6.0,stomach,7.0,-1.0,-7.585929617745007e-06
+51,pylorus,4,1,2617.0,small intestine,2622.0,-5.0,-3.7929648088725036e-05
+51,ampulla of vater,0,0,,small intestine,2622.0,,
+51,ileocecal valve,9,2,32328.0,colon,32346.0,-18.0,-0.00013654673311941013
+52,z-line,2,1,44.0,stomach,53.0,-9.0,-6.840309181975025e-05
+52,pylorus,19,2,3822.0,small intestine,3861.0,-39.0,-0.00029641339788558443
+52,ampulla of vater,0,0,,small intestine,3861.0,,
+52,ileocecal valve,13,1,10467.0,colon,10511.0,-44.0,-0.00033441511556322345
+53,z-line,0,0,,stomach,0.0,,
+53,pylorus,19,2,9338.0,small intestine,9442.0,-104.0,-0.0007936750206050246
+53,ampulla of vater,0,0,,small intestine,9442.0,,
+53,ileocecal valve,9,2,46965.0,colon,46980.0,-15.0,-0.00011447235874110931
+54,z-line,0,0,,stomach,6.0,,
+54,pylorus,3,1,8411.0,small intestine,8414.0,-3.0,-2.3949418827436454e-05
+54,ampulla of vater,0,0,,small intestine,8414.0,,
+54,ileocecal valve,5,2,29965.0,colon,29988.0,-23.0,-0.00018361221101034615
+55,z-line,0,0,,stomach,18.0,,
+55,pylorus,3,1,1184.0,small intestine,1188.0,-4.0,-3.292506255761886e-05
+55,ampulla of vater,0,0,,small intestine,1188.0,,
+55,ileocecal valve,27,1,27575.0,colon,27604.0,-29.0,-0.00023870670354273672
+56,z-line,0,0,,stomach,2.0,,
+56,pylorus,17,3,2150.0,small intestine,2163.0,-13.0,-9.983335509188509e-05
+56,ampulla of vater,0,0,,small intestine,2163.0,,
+56,ileocecal valve,10,1,27182.0,colon,27192.0,-10.0,-7.67948885322193e-05
+57,z-line,0,0,,stomach,,,
+57,pylorus,19,2,595.0,small intestine,650.0,-55.0,-0.00047697924706657763
+57,ampulla of vater,216,55,1095.0,small intestine,650.0,445.0,0.0038591957262659464
+57,ileocecal valve,4,1,47529.0,colon,47534.0,-5.0,-4.336174973332524e-05
+58,z-line,0,0,,stomach,0.0,,
+58,pylorus,1,1,1450.0,small intestine,1451.0,-1.0,-7.651753399291448e-06
+58,ampulla of vater,0,0,,small intestine,1451.0,,
+58,ileocecal valve,33,2,29533.0,colon,29589.0,-56.0,-0.00042849819036032107
+59,z-line,0,0,,stomach,74.0,,
+59,pylorus,11,1,8431.0,small intestine,8448.0,-17.0,-0.0001305362737268874
+59,ampulla of vater,0,0,,small intestine,8448.0,,
+59,ileocecal valve,11,1,25636.0,colon,25647.0,-11.0,-8.446464770563302e-05
+60,z-line,0,0,,stomach,46.0,,
+60,pylorus,9,1,8237.0,small intestine,8246.0,-9.0,-7.031414798784346e-05
+60,ampulla of vater,0,0,,small intestine,8246.0,,
+60,ileocecal valve,0,0,,colon,108326.0,,
+61,z-line,1,1,14.0,stomach,15.0,-1.0,-0.00010415581710238516
+61,pylorus,0,0,,small intestine,477.0,,
+61,ampulla of vater,0,0,,small intestine,477.0,,
+61,ileocecal valve,1,1,7742.0,colon,7743.0,-1.0,-0.00010415581710238516
+62,z-line,1,1,3.0,stomach,4.0,-1.0,-0.00021720243266724586
+62,pylorus,35,1,408.0,small intestine,404.0,4.0,0.0008688097306689834
+62,ampulla of vater,0,0,,small intestine,404.0,,
+62,ileocecal valve,0,0,,colon,,,
+63,z-line,0,0,,stomach,18.0,,
+63,pylorus,2,1,411.0,small intestine,413.0,-2.0,-0.00023234200743494423
+63,ampulla of vater,0,0,,small intestine,413.0,,
+63,ileocecal valve,1,1,8001.0,colon,8002.0,-1.0,-0.00011617100371747211
+64,z-line,0,0,,stomach,,,
+64,pylorus,0,0,,small intestine,0.0,,
+64,ampulla of vater,0,0,,small intestine,0.0,,
+64,ileocecal valve,0,0,,colon,,,
+65,z-line,9,1,11.0,stomach,25.0,-14.0,-0.0009735744089012518
+65,pylorus,0,0,,small intestine,2762.0,,
+65,ampulla of vater,0,0,,small intestine,2762.0,,
+65,ileocecal valve,3,1,10942.0,colon,10957.0,-15.0,-0.001043115438108484
+66,z-line,0,0,,stomach,5.0,,
+66,pylorus,0,0,,small intestine,301.0,,
+66,ampulla of vater,0,0,,small intestine,301.0,,
+66,ileocecal valve,0,0,,colon,5368.0,,
+67,z-line,0,0,,stomach,3.0,,
+67,pylorus,0,0,,small intestine,228.0,,
+67,ampulla of vater,0,0,,small intestine,228.0,,
+67,ileocecal valve,2,1,5435.0,colon,5437.0,-2.0,-0.00018969932656739068
+68,z-line,4,1,89.0,stomach,93.0,-4.0,-0.00049813200498132
+68,pylorus,0,0,,small intestine,191.0,,
+68,ampulla of vater,0,0,,small intestine,191.0,,
+68,ileocecal valve,1,1,5890.0,colon,5891.0,-1.0,-0.00012453300124533
+69,z-line,4,1,35.0,stomach,39.0,-4.0,-0.0004065453806281126
+69,pylorus,0,0,,small intestine,314.0,,
+69,ampulla of vater,0,0,,small intestine,314.0,,
+69,ileocecal valve,2,2,7080.0,colon,8562.0,-1482.0,-0.15062506352271574
+70,z-line,5,1,106.0,stomach,111.0,-5.0,-0.00034237195288961927
+70,pylorus,0,0,,small intestine,1371.0,,
+70,ampulla of vater,0,0,,small intestine,1371.0,,
+70,ileocecal valve,0,0,,colon,14487.0,,
+71,z-line,0,0,,stomach,26.0,,
+71,pylorus,1,1,840.0,small intestine,841.0,-1.0,-0.00011021712774165106
+71,ampulla of vater,0,0,,small intestine,841.0,,
+71,ileocecal valve,3,1,7937.0,colon,7940.0,-3.0,-0.0003306513832249532
+72,z-line,0,0,,stomach,46.0,,
+72,pylorus,0,0,,small intestine,307.0,,
+72,ampulla of vater,0,0,,small intestine,307.0,,
+72,ileocecal valve,1,1,9401.0,colon,9402.0,-1.0,-7.52671985548698e-05
+73,z-line,2,1,20.0,stomach,22.0,-2.0,-0.00036636746656896867
+73,pylorus,0,0,,small intestine,3765.0,,
+73,ampulla of vater,0,0,,small intestine,3765.0,,
+73,ileocecal valve,0,0,,colon,,,
+74,z-line,6,1,20.0,stomach,26.0,-6.0,-0.0002997302427814966
+74,pylorus,4,1,811.0,small intestine,815.0,-4.0,-0.0001998201618543311
+74,ampulla of vater,0,0,,small intestine,815.0,,
+74,ileocecal valve,0,0,,colon,,,
+75,z-line,2,1,54.0,stomach,56.0,-2.0,-0.00021498441363001182
+75,pylorus,0,0,,small intestine,106.0,,
+75,ampulla of vater,0,0,,small intestine,106.0,,
+75,ileocecal valve,94,1,6336.0,colon,6251.0,85.0,0.009136837579275503
+76,z-line,0,0,,stomach,25.0,,
+76,pylorus,7,1,331.0,small intestine,338.0,-7.0,-0.0004561746497230368
+76,ampulla of vater,0,0,,small intestine,338.0,,
+76,ileocecal valve,0,0,,colon,12886.0,,
+77,z-line,0,0,,stomach,81.0,,
+77,pylorus,1,1,1983.0,small intestine,1984.0,-1.0,-4.7966231772831926e-05
+77,ampulla of vater,0,0,,small intestine,1984.0,,
+77,ileocecal valve,72,1,15295.0,colon,15367.0,-72.0,-0.0034535686876438986
+78,z-line,0,0,,stomach,1.0,,
+78,pylorus,0,0,,small intestine,379.0,,
+78,ampulla of vater,0,0,,small intestine,379.0,,
+78,ileocecal valve,0,0,,colon,16198.0,,
+79,z-line,5,1,23.0,stomach,28.0,-5.0,-0.0006515506906437321
+79,pylorus,9,1,1346.0,small intestine,1355.0,-9.0,-0.0011727912431587178
+79,ampulla of vater,0,0,,small intestine,1355.0,,
+79,ileocecal valve,22,1,6715.0,colon,6737.0,-22.0,-0.0028668230388324213
+80,z-line,2,1,36.0,stomach,38.0,-2.0,-0.0001462095182396374
+80,pylorus,5,1,816.0,small intestine,821.0,-5.0,-0.0003655237955990935
+80,ampulla of vater,0,0,,small intestine,821.0,,
+80,ileocecal valve,5,1,12195.0,colon,12200.0,-5.0,-0.0003655237955990935

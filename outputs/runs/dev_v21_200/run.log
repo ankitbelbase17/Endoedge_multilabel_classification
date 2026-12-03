@@ -1,0 +1,40 @@
+2026-11-19 09:04:08,120 INFO    run: run dev_v21_200: {'video': 21, 'model': 'gpt-4.1-mini', 'backend': 'batch', 'vocab': 'galar', 'run_name': 'dev_v21_200', 'until': None, 'max_rows': 200, 'analysis_backend': 'online'}
+2026-11-19 09:04:13,823 INFO    run: stage extract done {'frames': 200}
+2026-11-19 09:04:13,826 INFO    run: stage preprocess done {'sampled': 200, 'blurry': 184, 'redundant': 4, 'kept': 12}
+2026-11-19 09:04:16,287 INFO    httpx2: HTTP Request: POST https://api.openai.com/v1/files "HTTP/1.1 200 OK"
+2026-11-19 09:04:18,113 INFO    httpx2: HTTP Request: POST https://api.openai.com/v1/batches "HTTP/1.1 200 OK"
+2026-11-19 09:04:18,120 INFO    vlm: segment: shard 0 (0.1 MB) -> batch batch_6afe6ab4d0408190a3de8e9a992c3977
+2026-11-19 09:04:19,011 INFO    httpx2: HTTP Request: GET https://api.openai.com/v1/batches/batch_6afe6ab4d0408190a3de8e9a992c3977 "HTTP/1.1 200 OK"
+2026-11-19 09:04:19,012 INFO    vlm: segment: batch batch_6afe6ab4d0408190a3de8e9a992c3977 validating BatchRequestCounts(completed=0, failed=0, total=0)
+2026-11-19 09:04:50,023 INFO    httpx2: HTTP Request: GET https://api.openai.com/v1/batches/batch_6afe6ab4d0408190a3de8e9a992c3977 "HTTP/1.1 200 OK"
+2026-11-19 09:04:50,037 INFO    vlm: segment: batch batch_6afe6ab4d0408190a3de8e9a992c3977 validating BatchRequestCounts(completed=0, failed=0, total=0)
+2026-11-19 09:05:21,714 INFO    httpx2: HTTP Request: GET https://api.openai.com/v1/batches/batch_6afe6ab4d0408190a3de8e9a992c3977 "HTTP/1.1 200 OK"
+2026-11-19 09:05:21,746 INFO    vlm: segment: batch batch_6afe6ab4d0408190a3de8e9a992c3977 in_progress BatchRequestCounts(completed=0, failed=0, total=3)
+2026-11-19 09:05:52,230 INFO    httpx2: HTTP Request: GET https://api.openai.com/v1/batches/batch_6afe6ab4d0408190a3de8e9a992c3977 "HTTP/1.1 200 OK"
+2026-11-19 09:05:52,256 INFO    vlm: segment: batch batch_6afe6ab4d0408190a3de8e9a992c3977 in_progress BatchRequestCounts(completed=0, failed=0, total=3)
+2026-11-19 09:06:22,869 INFO    httpx2: HTTP Request: GET https://api.openai.com/v1/batches/batch_6afe6ab4d0408190a3de8e9a992c3977 "HTTP/1.1 200 OK"
+2026-11-19 09:06:22,884 INFO    vlm: segment: batch batch_6afe6ab4d0408190a3de8e9a992c3977 completed (BatchRequestCounts(completed=3, failed=0, total=3))
+2026-11-19 09:06:24,634 INFO    httpx2: HTTP Request: GET https://api.openai.com/v1/files/file-G6d1bzV5Zv3PntrQr788r1/content "HTTP/1.1 200 OK"
+2026-11-19 09:06:24,644 INFO    vlm: segment: 3 calls, 0 failed, 1767+39 tokens, $0.0004
+2026-11-19 09:06:24,644 INFO    run: stage segment done {'anchors': 3, 'segments': 1}
+2026-11-19 09:06:26,255 INFO    httpx2: HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-19 09:06:26,553 INFO    httpx2: HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-19 09:06:26,836 INFO    httpx2: HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-19 09:06:27,005 INFO    httpx2: HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-19 09:06:27,154 INFO    httpx2: HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-19 09:06:27,170 INFO    httpx2: HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-19 09:06:27,246 INFO    httpx2: HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-19 09:06:27,291 INFO    httpx2: HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-19 09:06:27,773 INFO    httpx2: HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-19 09:06:27,964 INFO    httpx2: HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-19 09:06:27,964 INFO    httpx2: HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-19 09:06:28,091 INFO    httpx2: HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-19 09:06:28,224 INFO    vlm: analyse: 12 calls, 0 failed, 7740+392 tokens, $0.0037
+2026-11-19 09:06:28,430 INFO    run: stage analyse done {'analysed': 12, 'failed': 0}
+2026-11-19 09:06:30,552 INFO    httpx2: HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-19 09:06:30,563 INFO    vlm: report: 1 calls, 0 failed, 341+161 tokens, $0.0004
+2026-11-19 09:06:30,600 INFO    run: stage report done {'sections': 1, 'flagged_per_landmark': {'stomach': 5}, 'observations_used': {'stomach': 5}}
+2026-11-19 09:06:32,358 INFO    httpx2: HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-19 09:06:32,361 INFO    vlm: summary: 1 calls, 0 failed, 274+99 tokens, $0.0003
+2026-11-19 09:06:32,387 INFO    run: stage summary done {'impression_chars': 170}
+2026-11-19 09:06:32,391 INFO    run: finished in 144.3 s; cost so far $0.0048

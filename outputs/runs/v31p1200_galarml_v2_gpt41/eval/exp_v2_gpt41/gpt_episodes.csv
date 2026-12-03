@@ -1,0 +1,51 @@
+video,label,saurin,bleeding_sign,section,multi_section,start_row,end_row,start_frame,end_frame,span_rows,n_pos_frames,start_t,end_t,matches_gt
+31,ulcer,P2,False,small intestine,False,24,25,185,190,2,2,0.00096,0.001,False
+31,ulcer,P2,False,small intestine,False,72,72,425,425,1,1,0.00289,0.00289,False
+31,ulcer,P2,False,small intestine,False,121,121,670,670,1,1,0.00486,0.00486,False
+31,ulcer,P2,False,esophagus,False,138,138,755,755,1,1,0.00554,0.00554,False
+31,ulcer,P2,False,small intestine,False,192,192,1025,1025,1,1,0.00771,0.00771,False
+31,ulcer,P2,False,small intestine,False,327,329,1700,1710,3,3,0.01312,0.0132,False
+31,ulcer,P2,False,small intestine,False,334,343,1735,1780,10,9,0.0134,0.01377,False
+31,ulcer,P2,False,small intestine,False,378,378,1955,1955,1,1,0.01517,0.01517,False
+31,ulcer,P2,False,small intestine,False,402,412,2075,2125,11,7,0.01613,0.01653,False
+31,ulcer,P2,False,small intestine,False,418,418,2155,2155,1,1,0.01678,0.01678,False
+31,ulcer,P2,False,small intestine,False,446,451,2295,2320,6,3,0.0179,0.0181,False
+31,ulcer,P2,False,small intestine,False,457,467,2350,2400,11,7,0.01834,0.01874,False
+31,ulcer,P2,False,small intestine,False,483,488,2480,2505,6,4,0.01938,0.01958,False
+31,ulcer,P2,False,small intestine,False,566,570,2895,2915,5,5,0.02271,0.02288,False
+31,ulcer,P2,False,small intestine,False,612,613,3125,3130,2,2,0.02456,0.0246,False
+31,ulcer,P2,False,small intestine,False,629,633,3210,3230,5,5,0.02524,0.0254,False
+31,ulcer,P2,False,small intestine,False,647,656,3300,3345,10,10,0.02597,0.02633,False
+31,ulcer,P2,False,stomach,False,725,725,3690,3690,1,1,0.0291,0.0291,False
+31,ulcer,P2,False,small intestine,False,802,803,4075,4080,2,2,0.03219,0.03223,False
+31,ulcer,P2,False,small intestine,False,933,934,4730,4735,2,2,0.03744,0.03748,False
+31,ulcer,P2,False,small intestine,False,974,981,4935,4970,8,8,0.03909,0.03937,False
+31,ulcer,P2,False,small intestine,False,1071,1071,5420,5420,1,1,0.04298,0.04298,False
+31,ulcer,P2,False,small intestine,False,1090,1090,5515,5515,1,1,0.04374,0.04374,False
+31,ulcer,P2,False,small intestine,False,1193,1197,6030,6050,5,5,0.04788,0.04804,False
+31,polyp,P2,False,small intestine,False,122,123,675,680,2,2,0.0049,0.00494,False
+31,erosion,P1,False,esophagus,False,936,946,4745,4795,11,9,0.03756,0.03796,False
+31,esophagitis,P1,False,esophagus,False,9,9,110,110,1,1,0.00036,0.00036,False
+31,esophagitis,P1,False,esophagus,False,17,17,150,150,1,1,0.00068,0.00068,False
+31,esophagitis,P1,False,esophagus,False,27,28,200,205,2,2,0.00108,0.00112,False
+31,esophagitis,P1,False,esophagus,False,71,71,420,420,1,1,0.00285,0.00285,False
+31,esophagitis,P1,False,esophagus,False,354,359,1835,1860,6,5,0.01421,0.01441,False
+31,esophagitis,P1,False,esophagus,False,500,502,2565,2575,3,3,0.02007,0.02015,False
+31,esophagitis,P1,False,esophagus,False,541,548,2770,2805,8,5,0.02171,0.02199,False
+31,esophagitis,P1,False,esophagus,False,989,991,5010,5020,3,3,0.03969,0.03977,False
+31,esophagitis,P1,False,esophagus,False,1001,1004,5070,5085,4,4,0.04017,0.04029,False
+31,esophagitis,P1,False,esophagus,False,1054,1054,5335,5335,1,1,0.0423,0.0423,False
+31,esophagitis,P1,False,esophagus,False,1100,1100,5565,5565,1,1,0.04414,0.04414,False
+31,esophagitis,P1,False,esophagus,False,1174,1178,5935,5955,5,5,0.04711,0.04728,False
+31,hematin,P2,True,small intestine,False,420,424,2165,2185,5,5,0.01686,0.01702,False
+31,celiac,P0,False,small intestine,False,73,73,430,430,1,1,0.00293,0.00293,False
+31,celiac,P0,False,small intestine,False,817,820,4150,4165,4,4,0.03279,0.03291,False
+31,cancer,P2,False,small intestine,False,232,235,1225,1240,4,4,0.00931,0.00943,False
+31,cancer,P2,False,small intestine,False,451,451,2320,2320,1,1,0.0181,0.0181,False
+31,cancer,P2,False,stomach,False,593,594,3030,3035,2,2,0.0238,0.02384,False
+31,cancer,P2,False,small intestine,False,615,618,3140,3155,4,4,0.02468,0.0248,False
+31,cancer,P2,False,small intestine,True,715,718,3640,3655,4,4,0.02869,0.02881,False
+31,cancer,P2,False,small intestine,False,724,724,3685,3685,1,1,0.02906,0.02906,False
+31,cancer,P2,False,stomach,False,973,973,4930,4930,1,1,0.03905,0.03905,False
+31,cancer,P2,False,small intestine,False,1067,1070,5400,5415,4,4,0.04282,0.04294,False
+31,cancer,P2,False,small intestine,False,1191,1192,6020,6025,2,2,0.0478,0.04784,False

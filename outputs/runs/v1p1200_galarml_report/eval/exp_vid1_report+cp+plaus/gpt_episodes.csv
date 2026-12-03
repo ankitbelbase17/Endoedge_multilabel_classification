@@ -1,0 +1,43 @@
+video,label,saurin,bleeding_sign,section,multi_section,start_row,end_row,start_frame,end_frame,span_rows,n_pos_frames,start_t,end_t,matches_gt
+1,ulcer,P2,False,stomach,False,63,64,415,420,2,2,0.00227,0.00231,False
+1,ulcer,P2,False,stomach,False,103,103,615,615,1,1,0.00372,0.00372,False
+1,ulcer,P2,False,small intestine,False,1038,1038,5290,5290,1,1,0.03746,0.03746,False
+1,erythema,P1,False,stomach,False,2,7,110,135,6,4,7e-05,0.00025,False
+1,erythema,P1,False,stomach,False,44,45,320,325,2,2,0.00159,0.00162,False
+1,erythema,P1,False,stomach,False,52,68,360,440,17,8,0.00188,0.00245,False
+1,erythema,P1,False,stomach,False,105,105,625,625,1,1,0.00379,0.00379,False
+1,erythema,P1,False,stomach,False,132,132,760,760,1,1,0.00476,0.00476,False
+1,erythema,P1,False,stomach,False,205,205,1125,1125,1,1,0.0074,0.0074,False
+1,erythema,P1,False,stomach,False,226,229,1230,1245,4,4,0.00816,0.00826,False
+1,erythema,P1,False,stomach,False,236,236,1280,1280,1,1,0.00852,0.00852,False
+1,erythema,P1,False,stomach,False,242,244,1310,1320,3,3,0.00873,0.00881,False
+1,erythema,P1,False,stomach,False,348,348,1840,1840,1,1,0.01256,0.01256,False
+1,erythema,P1,False,stomach,False,356,356,1880,1880,1,1,0.01285,0.01285,False
+1,erythema,P1,False,stomach,False,393,396,2065,2080,4,4,0.01418,0.01429,False
+1,erythema,P1,False,stomach,False,402,405,2110,2125,4,4,0.01451,0.01462,False
+1,erythema,P1,False,stomach,False,410,411,2150,2155,2,2,0.0148,0.01483,False
+1,erythema,P1,False,stomach,False,428,428,2240,2240,1,1,0.01545,0.01545,False
+1,erythema,P1,False,stomach,False,437,438,2285,2290,2,2,0.01577,0.01581,False
+1,erythema,P1,False,stomach,False,453,455,2365,2375,3,2,0.01635,0.01642,False
+1,erythema,P1,False,stomach,False,466,466,2430,2430,1,1,0.01682,0.01682,False
+1,erythema,P1,False,stomach,False,497,498,2585,2590,2,2,0.01794,0.01797,False
+1,erythema,P1,False,stomach,False,525,530,2725,2750,6,6,0.01895,0.01913,False
+1,erythema,P1,False,stomach,False,539,542,2795,2810,4,4,0.01945,0.01956,False
+1,erythema,P1,False,stomach,False,603,608,3115,3140,6,4,0.02176,0.02194,False
+1,erythema,P1,False,stomach,False,614,615,3170,3175,2,2,0.02216,0.02219,False
+1,erosion,P1,False,stomach,False,2,3,110,115,2,2,7e-05,0.00011,False
+1,erosion,P1,False,stomach,False,8,10,140,150,3,3,0.00029,0.00036,False
+1,erosion,P1,False,stomach,False,55,56,375,380,2,2,0.00198,0.00202,False
+1,erosion,P1,False,stomach,False,151,152,855,860,2,2,0.00545,0.00549,False
+1,erosion,P1,False,stomach,False,166,166,930,930,1,1,0.00599,0.00599,False
+1,erosion,P1,False,stomach,False,205,205,1125,1125,1,1,0.0074,0.0074,False
+1,erosion,P1,False,stomach,False,336,337,1780,1785,2,2,0.01213,0.01216,False
+1,erosion,P1,False,stomach,False,614,614,3170,3170,1,1,0.02216,0.02216,False
+1,erosion,P1,False,stomach,False,624,624,3220,3220,1,1,0.02252,0.02252,False
+1,angiectasia,P2,False,stomach,False,117,118,685,690,2,2,0.00422,0.00426,False
+1,foreign body,P0,False,stomach,False,11,11,155,155,1,1,0.0004,0.0004,False
+1,foreign body,P0,False,stomach,False,62,62,410,410,1,1,0.00224,0.00224,False
+1,foreign body,P0,False,stomach,False,73,78,465,490,6,6,0.00263,0.00281,False
+1,hematin,P2,True,stomach,False,153,158,865,890,6,5,0.00552,0.0057,False
+1,hematin,P2,True,stomach,False,320,321,1700,1705,2,2,0.01155,0.01158,False
+1,hematin,P2,True,stomach,False,580,580,3000,3000,1,1,0.02093,0.02093,False

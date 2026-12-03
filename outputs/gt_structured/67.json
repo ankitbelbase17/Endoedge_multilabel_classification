@@ -1,0 +1,322 @@
+{
+ "video": 67,
+ "system": "PillCam SB3",
+ "split": "test",
+ "n_frames": 10543,
+ "event_gap_rows": 3,
+ "sections_visited": [
+  "mouth",
+  "stomach",
+  "small intestine",
+  "colon"
+ ],
+ "reached_colon": true,
+ "transit_rows": {
+  "gastric": 225,
+  "small_bowel": 5209
+ },
+ "landmarks_first_frame": {
+  "z-line": null,
+  "pylorus": null,
+  "ampulla of vater": null,
+  "ileocecal valve": 27235
+ },
+ "findings_by_section": {
+  "stomach": [
+   {
+    "label": "angiectasia",
+    "saurin": "P2",
+    "repo_finding_type": "other",
+    "n_events": 1,
+    "n_pos_frames": 18,
+    "frames": [
+     [
+      270,
+      355
+     ]
+    ]
+   },
+   {
+    "label": "erosion",
+    "saurin": "P1",
+    "repo_finding_type": "erosion",
+    "n_events": 2,
+    "n_pos_frames": 16,
+    "frames": [
+     [
+      295,
+      355
+     ],
+     [
+      1145,
+      1155
+     ]
+    ]
+   }
+  ],
+  "small intestine": [
+   {
+    "label": "hematin",
+    "saurin": "P2",
+    "repo_finding_type": "bleeding",
+    "n_events": 11,
+    "n_pos_frames": 55,
+    "frames": [
+     [
+      11015,
+      11035
+     ],
+     [
+      12055,
+      12070
+     ],
+     [
+      12200,
+      12215
+     ],
+     [
+      12360,
+      12375
+     ],
+     [
+      14200,
+      14205
+     ],
+     [
+      15075,
+      15135
+     ],
+     [
+      15255,
+      15265
+     ],
+     [
+      15545,
+      15575
+     ],
+     [
+      17505,
+      17535
+     ],
+     [
+      19430,
+      19445
+     ],
+     [
+      20565,
+      20570
+     ]
+    ]
+   },
+   {
+    "label": "angiectasia",
+    "saurin": "P2",
+    "repo_finding_type": "other",
+    "n_events": 9,
+    "n_pos_frames": 69,
+    "frames": [
+     [
+      12540,
+      12560
+     ],
+     [
+      12710,
+      12795
+     ],
+     [
+      12845,
+      12885
+     ],
+     [
+      14710,
+      14800
+     ],
+     [
+      15185,
+      15200
+     ],
+     [
+      20455,
+      20475
+     ],
+     [
+      24310,
+      24330
+     ],
+     [
+      27140,
+      27160
+     ],
+     [
+      27235,
+      27235
+     ]
+    ]
+   }
+  ],
+  "colon": [
+   {
+    "label": "angiectasia",
+    "saurin": "P2",
+    "repo_finding_type": "other",
+    "n_events": 12,
+    "n_pos_frames": 141,
+    "frames": [
+     [
+      27310,
+      27325
+     ],
+     [
+      27400,
+      27410
+     ],
+     [
+      28135,
+      28155
+     ],
+     [
+      28335,
+      28335
+     ],
+     [
+      29550,
+      29555
+     ],
+     [
+      36685,
+      36720
+     ],
+     [
+      37375,
+      37375
+     ],
+     [
+      37420,
+      37430
+     ],
+     [
+      39305,
+      39835
+     ],
+     [
+      39860,
+      39870
+     ],
+     [
+      40555,
+      40560
+     ],
+     [
+      42865,
+      42870
+     ]
+    ]
+   },
+   {
+    "label": "erosion",
+    "saurin": "P1",
+    "repo_finding_type": "erosion",
+    "n_events": 5,
+    "n_pos_frames": 38,
+    "frames": [
+     [
+      27315,
+      27325
+     ],
+     [
+      27405,
+      27410
+     ],
+     [
+      34975,
+      35040
+     ],
+     [
+      35230,
+      35265
+     ],
+     [
+      35540,
+      35590
+     ]
+    ]
+   },
+   {
+    "label": "erythema",
+    "saurin": "P1",
+    "repo_finding_type": "erythema",
+    "n_events": 15,
+    "n_pos_frames": 97,
+    "frames": [
+     [
+      36765,
+      36855
+     ],
+     [
+      37245,
+      37255
+     ],
+     [
+      37390,
+      37410
+     ],
+     [
+      37475,
+      37560
+     ],
+     [
+      37685,
+      37710
+     ],
+     [
+      39940,
+      39980
+     ],
+     [
+      40455,
+      40460
+     ],
+     [
+      40515,
+      40560
+     ],
+     [
+      40630,
+      40630
+     ],
+     [
+      42855,
+      42870
+     ],
+     [
+      43830,
+      43880
+     ],
+     [
+      44240,
+      44240
+     ],
+     [
+      45800,
+      45820
+     ],
+     [
+      45920,
+      45930
+     ],
+     [
+      45965,
+      45975
+     ]
+    ]
+   }
+  ]
+ },
+ "study_labels": [
+  "angiectasia",
+  "erosion",
+  "erythema",
+  "hematin"
+ ],
+ "study_saurin_max": "P2"
+}

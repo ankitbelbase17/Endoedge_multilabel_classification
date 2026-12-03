@@ -1,0 +1,59 @@
+{
+ "done": [
+  "extract",
+  "preprocess",
+  "segment",
+  "analyse",
+  "report",
+  "summary"
+ ],
+ "stage_info": {
+  "extract": {
+   "frames": 200
+  },
+  "preprocess": {
+   "sampled": 200,
+   "blurry": 184,
+   "redundant": 4,
+   "kept": 12,
+   "blur_threshold": 60.0,
+   "blur_mode": "repo"
+  },
+  "segment": {
+   "anchors": 3,
+   "segments": 1
+  },
+  "analyse": {
+   "analysed": 12,
+   "failed": 0
+  },
+  "report": {
+   "sections": 1,
+   "flagged_per_landmark": {
+    "stomach": 5
+   },
+   "observations_used": {
+    "stomach": 5
+   }
+  },
+  "summary": {
+   "impression_chars": 170
+  }
+ },
+ "config": {
+  "video": 21,
+  "model": "gpt-4.1-mini",
+  "backend": "batch",
+  "vocab": "galar",
+  "max_rows": 200,
+  "deviations": [
+   "Input is Galar's stored-frame PNG sequence, not a video: every stored frame is used (Galar frames are already de-duplicated captures; there is no fps to resample at). Frames are re-encoded to JPEG q85 with PIL (repo: ffmpeg mjpeg at -q:v from quality 85); 512 px frames need no resize.",
+   "No MongoDB/S3/Celery: state is kept in run-dir files; calls go through the same request shape.",
+   "Frame-analysis finding_type enum = Galar vocabulary (user-approved Approach 1); all prompt text verbatim.",
+   "VLM = gpt-4.1-mini: the repo default gpt-4.1-nano is deprecated by OpenAI (404).",
+   "Clinical indication is not in Galar; the summary prompt receives a fixed neutral indication.",
+   "Segmentation and frame analysis may be sent through the OpenAI Batch API (identical request bodies)."
+  ],
+  "blur": "repo"
+ }
+}

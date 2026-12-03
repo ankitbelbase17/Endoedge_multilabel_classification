@@ -1,0 +1,3 @@
+video,label,saurin,bleeding_sign,section,multi_section,start_row,end_row,start_frame,end_frame,span_rows,n_pos_frames,start_t,end_t,matches_gt
+1,erythema,P1,False,small intestine,False,893,893,4565,4565,1,1,0.03223,0.03223,False
+1,erosion,P1,False,small intestine,False,539,543,2795,2815,5,5,0.01945,0.0196,False

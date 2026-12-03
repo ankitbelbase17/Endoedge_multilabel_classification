@@ -1,0 +1,25 @@
+{
+ "video": 8,
+ "sections": [
+  {
+   "section": "colon",
+   "repo_segments": [
+    "cecum",
+    "ascending_colon",
+    "transverse_colon",
+    "descending_colon",
+    "sigmoid_colon",
+    "rectum"
+   ],
+   "lines": [
+    "Hematin (digested blood) in 1 episode (frames 26,450-34,105; 1532 positive frames; Saurin P2)."
+   ]
+  }
+ ],
+ "impression": "Findings by bleeding potential - P2: hematin (colon). Complete study: capsule reached the colon. Gastric transit 1,857 frames (27.3% of recording); small-bowel transit 3,419 frames (50.2%).",
+ "recommendation": "",
+ "study_labels": [
+  "hematin"
+ ],
+ "study_saurin_max": "P2"
+}

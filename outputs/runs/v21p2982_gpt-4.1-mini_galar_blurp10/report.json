@@ -1,0 +1,495 @@
+{
+ "video": 21,
+ "model": "gpt-4.1-mini",
+ "sections": [
+  {
+   "landmark": "esophagus",
+   "lines": [
+    {
+     "text": "A white foreign body is lodged in the esophageal lumen with surrounding mucosa appearing slightly inflamed.",
+     "citations": [
+      {
+       "span": [
+        2,
+        54
+       ],
+       "order": 744,
+       "row": 744,
+       "galar_frame": 3745,
+       "phrase": "white foreign body is lodged in the esophageal lumen"
+      },
+      {
+       "span": [
+        60,
+        106
+       ],
+       "order": 758,
+       "row": 758,
+       "galar_frame": 3815,
+       "phrase": "surrounding mucosa appearing slightly inflamed"
+      }
+     ],
+     "cited_orders": [
+      744,
+      758
+     ],
+     "confidence": 0.95
+    },
+    {
+     "text": "There is a patch of erythematous mucosa with some bubbles or foam on the right side of the esophageal lumen.",
+     "citations": [
+      {
+       "span": [
+        11,
+        65
+       ],
+       "order": 757,
+       "row": 757,
+       "galar_frame": 3810,
+       "phrase": "patch of erythematous mucosa with some bubbles or foam"
+      }
+     ],
+     "cited_orders": [
+      757
+     ],
+     "confidence": 0.85
+    },
+    {
+     "text": "The mucosa shows erythema and irregularity consistent with inflammation, and a white exudate patch suggestive of esophagitis is present.",
+     "citations": [
+      {
+       "span": [
+        4,
+        71
+       ],
+       "order": 862,
+       "row": 862,
+       "galar_frame": 4335,
+       "phrase": "mucosa shows erythema and irregularity consistent with inflammation"
+      },
+      {
+       "span": [
+        79,
+        124
+       ],
+       "order": 759,
+       "row": 759,
+       "galar_frame": 3820,
+       "phrase": "white exudate patch suggestive of esophagitis"
+      }
+     ],
+     "cited_orders": [
+      759,
+      862
+     ],
+     "confidence": 0.85
+    }
+   ],
+   "observation_orders": [
+    743,
+    744,
+    747,
+    757,
+    758,
+    759,
+    862
+   ]
+  },
+  {
+   "landmark": "stomach",
+   "lines": [
+    {
+     "text": "The gastric mucosa exhibits multiple ulcers and erosions, many of which are covered with white exudate or have a whitish base.",
+     "citations": [
+      {
+       "span": [
+        0,
+        126
+       ],
+       "order": 25,
+       "row": 25,
+       "galar_frame": 150,
+       "phrase": "multiple ulcers with white exudate"
+      }
+     ],
+     "cited_orders": [
+      25,
+      29,
+      53
+     ],
+     "confidence": 0.85
+    },
+    {
+     "text": "There is diffuse erythema and patchy areas of redness throughout the gastric mucosa, indicating inflammation.",
+     "citations": [
+      {
+       "span": [
+        9,
+        25
+       ],
+       "order": 40,
+       "row": 40,
+       "galar_frame": 225,
+       "phrase": "diffuse erythema"
+      },
+      {
+       "span": [
+        30,
+        53
+       ],
+       "order": 48,
+       "row": 48,
+       "galar_frame": 265,
+       "phrase": "patchy areas of redness"
+      }
+     ],
+     "cited_orders": [
+      40,
+      48
+     ],
+     "confidence": 0.85
+    },
+    {
+     "text": "White, stringy foreign material or residue is adherent to the gastric mucosa in several locations.",
+     "citations": [
+      {
+       "span": [
+        0,
+        98
+       ],
+       "order": 15,
+       "row": 15,
+       "galar_frame": 100,
+       "phrase": "white, stringy foreign material"
+      }
+     ],
+     "cited_orders": [
+      15,
+      17
+     ],
+     "confidence": 0.85
+    }
+   ],
+   "observation_orders": [
+    15,
+    17,
+    22,
+    25,
+    26,
+    29,
+    31,
+    40,
+    42,
+    48,
+    51,
+    52,
+    53,
+    54,
+    56
+   ]
+  },
+  {
+   "landmark": "duodenum",
+   "lines": [
+    {
+     "text": "Multiple white, irregular foreign material deposits are adherent to the duodenal mucosa.",
+     "citations": [
+      {
+       "span": [
+        9,
+        51
+       ],
+       "order": 338,
+       "row": 338,
+       "galar_frame": 1715,
+       "phrase": "white, irregular foreign material deposits"
+      },
+      {
+       "span": [
+        0,
+        88
+       ],
+       "order": 345,
+       "row": 345,
+       "galar_frame": 1750,
+       "phrase": "white foreign material adherent to the mucosa"
+      }
+     ],
+     "cited_orders": [
+      338,
+      339,
+      341,
+      345,
+      347,
+      348
+     ],
+     "confidence": 0.85
+    },
+    {
+     "text": "There are areas of patchy erythema with mucosal irregularity and discoloration on the duodenal mucosa.",
+     "citations": [
+      {
+       "span": [
+        19,
+        60
+       ],
+       "order": 732,
+       "row": 732,
+       "galar_frame": 3685,
+       "phrase": "patchy erythema with mucosal irregularity"
+      },
+      {
+       "span": [
+        19,
+        34
+       ],
+       "order": 828,
+       "row": 828,
+       "galar_frame": 4165,
+       "phrase": "patchy erythema"
+      },
+      {
+       "span": [
+        0,
+        102
+       ],
+       "order": 1007,
+       "row": 1007,
+       "galar_frame": 5060,
+       "phrase": "patchy erythematous mucosa"
+      }
+     ],
+     "cited_orders": [
+      732,
+      824,
+      825,
+      828,
+      831,
+      1007,
+      1124
+     ],
+     "confidence": 0.85
+    },
+    {
+     "text": "The mucosa exhibits a scalloped and mosaic pattern consistent with celiac disease changes, and a small, rounded polypoid lesion is present.",
+     "citations": [
+      {
+       "span": [
+        22,
+        89
+       ],
+       "order": 848,
+       "row": 848,
+       "galar_frame": 4265,
+       "phrase": "scalloped and mosaic pattern consistent with celiac disease changes"
+      },
+      {
+       "span": [
+        97,
+        127
+       ],
+       "order": 990,
+       "row": 990,
+       "galar_frame": 4975,
+       "phrase": "small, rounded polypoid lesion"
+      }
+     ],
+     "cited_orders": [
+      848,
+      990
+     ],
+     "confidence": 0.85
+    }
+   ],
+   "observation_orders": [
+    338,
+    339,
+    341,
+    345,
+    347,
+    348,
+    732,
+    824,
+    825,
+    828,
+    831,
+    848,
+    990,
+    1007,
+    1124
+   ]
+  },
+  {
+   "landmark": "ileum",
+   "lines": [
+    {
+     "text": "The ileum shows a patchy area of erythematous mucosa.",
+     "citations": [
+      {
+       "span": [
+        18,
+        52
+       ],
+       "order": 1815,
+       "row": 1815,
+       "galar_frame": 9100,
+       "phrase": "patchy area of erythematous mucosa"
+      }
+     ],
+     "cited_orders": [
+      1815
+     ],
+     "confidence": 0.85
+    },
+    {
+     "text": "A small, dark mucosal erosion is also present near the center-left.",
+     "citations": [
+      {
+       "span": [
+        2,
+        29
+       ],
+       "order": 1816,
+       "row": 1816,
+       "galar_frame": 9105,
+       "phrase": "small, dark mucosal erosion"
+      }
+     ],
+     "cited_orders": [
+      1816
+     ],
+     "confidence": 0.85
+    }
+   ],
+   "observation_orders": [
+    1815,
+    1816
+   ]
+  },
+  {
+   "landmark": "cecum",
+   "lines": [
+    {
+     "text": "A needle-like foreign body is embedded in the cecal mucosa, and a dark elongated foreign body is lodged between mucosal folds.",
+     "citations": [
+      {
+       "span": [
+        2,
+        26
+       ],
+       "order": 0,
+       "row": 0,
+       "galar_frame": 25,
+       "phrase": "needle-like foreign body"
+      },
+      {
+       "span": [
+        66,
+        93
+       ],
+       "order": 3,
+       "row": 3,
+       "galar_frame": 40,
+       "phrase": "dark elongated foreign body"
+      }
+     ],
+     "cited_orders": [
+      0,
+      3
+     ],
+     "confidence": 0.95
+    },
+    {
+     "text": "Multiple white, irregularly shaped foreign materials and plaque-like lesions are adherent to the mucosal surface, suggestive of debris or pseudomembranes.",
+     "citations": [
+      {
+       "span": [
+        9,
+        52
+       ],
+       "order": 61,
+       "row": 61,
+       "galar_frame": 330,
+       "phrase": "white, irregularly shaped foreign materials"
+      },
+      {
+       "span": [
+        57,
+        76
+       ],
+       "order": 63,
+       "row": 63,
+       "galar_frame": 340,
+       "phrase": "plaque-like lesions"
+      }
+     ],
+     "cited_orders": [
+      61,
+      63
+     ],
+     "confidence": 0.85
+    },
+    {
+     "text": "There is a small localized area of erythema and visible fecal material within the cecal lumen, along with a patch of erythematous mucosa.",
+     "citations": [
+      {
+       "span": [
+        11,
+        43
+       ],
+       "order": 67,
+       "row": 67,
+       "galar_frame": 360,
+       "phrase": "small localized area of erythema"
+      },
+      {
+       "span": [
+        48,
+        70
+       ],
+       "order": 70,
+       "row": 70,
+       "galar_frame": 375,
+       "phrase": "visible fecal material"
+      },
+      {
+       "span": [
+        108,
+        136
+       ],
+       "order": 304,
+       "row": 304,
+       "galar_frame": 1545,
+       "phrase": "patch of erythematous mucosa"
+      }
+     ],
+     "cited_orders": [
+      67,
+      70,
+      304
+     ],
+     "confidence": 0.85
+    }
+   ],
+   "observation_orders": [
+    0,
+    3,
+    59,
+    61,
+    62,
+    63,
+    66,
+    67,
+    68,
+    69,
+    70,
+    71,
+    72,
+    73,
+    304
+   ]
+  }
+ ],
+ "impression": "Findings are consistent with esophagitis with a lodged foreign body in the esophagus, multifocal gastric ulcers and erosions with inflammation, duodenal mucosal changes suggestive of celiac disease along with foreign material and a small polypoid lesion, patchy ileal erythema with erosion, and foreign bodies with inflammatory changes and debris in the cecum.",
+ "recommendation": "Endoscopic removal of the esophageal and cecal foreign bodies is recommended to prevent further mucosal injury. Biopsies should be obtained from the esophageal mucosa, gastric ulcers, duodenal mucosa including the polypoid lesion, and ileal erythematous areas to confirm esophagitis, characterize gastric ulcers, assess for celiac disease, and evaluate ileal inflammation. Histologic evaluation will guide specific treatment. Initiation of acid suppression therapy and consideration of gluten-free diet pending duodenal biopsy results are advised. Close clinical follow-up is warranted, with earlier review if symptoms worsen or complications such as bleeding or obstruction develop."
+}

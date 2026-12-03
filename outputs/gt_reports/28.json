@@ -1,0 +1,52 @@
+{
+ "video": 28,
+ "sections": [
+  {
+   "section": "stomach",
+   "repo_segments": [
+    "stomach"
+   ],
+   "lines": [
+    "Erythema in 4 episodes (frames 14,750-15,640; 46 positive frames; Saurin P1).",
+    "Lymphangiectasia in 12 episodes (frames 2,670-15,640; 2207 positive frames; Saurin P0)."
+   ]
+  },
+  {
+   "section": "small intestine",
+   "repo_segments": [
+    "duodenum",
+    "jejunum",
+    "ileum"
+   ],
+   "lines": [
+    "Polypoid lesion in 4 episodes (frames 17,205-47,415; 64 positive frames; Saurin P2).",
+    "Erosion in 1 episode (frames 25,465-25,490; 6 positive frames; Saurin P1)."
+   ]
+  },
+  {
+   "section": "colon",
+   "repo_segments": [
+    "cecum",
+    "ascending_colon",
+    "transverse_colon",
+    "descending_colon",
+    "sigmoid_colon",
+    "rectum"
+   ],
+   "lines": [
+    "Polypoid lesion in 1 episode (frame 47,465; 1 positive frames; Saurin P2).",
+    "Angiectasia in 1 episode (frames 53,535-53,620; 18 positive frames; Saurin P2)."
+   ]
+  }
+ ],
+ "impression": "Findings by bleeding potential - P2: angiectasia (colon), polyp (colon), polyp (small intestine); P1: erosion (small intestine), erythema (stomach); P0: lymphangioectasis (stomach). Complete study: capsule reached the colon. Gastric transit 90 frames (0.7% of recording); small-bowel transit 9,354 frames (77.8%).",
+ "recommendation": "",
+ "study_labels": [
+  "angiectasia",
+  "erosion",
+  "erythema",
+  "lymphangioectasis",
+  "polyp"
+ ],
+ "study_saurin_max": "P2"
+}

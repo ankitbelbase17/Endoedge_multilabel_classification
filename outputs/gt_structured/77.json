@@ -1,0 +1,106 @@
+{
+ "video": 77,
+ "system": "PillCam SB3",
+ "split": "test",
+ "n_frames": 20848,
+ "event_gap_rows": 3,
+ "sections_visited": [
+  "mouth",
+  "esophagus",
+  "stomach",
+  "small intestine",
+  "colon"
+ ],
+ "reached_colon": true,
+ "transit_rows": {
+  "gastric": 1903,
+  "small_bowel": 13383
+ },
+ "landmarks_first_frame": {
+  "z-line": null,
+  "pylorus": 9925,
+  "ampulla of vater": null,
+  "ileocecal valve": 76485
+ },
+ "findings_by_section": {
+  "small intestine": [
+   {
+    "label": "lymphangioectasis",
+    "saurin": "P0",
+    "repo_finding_type": "other",
+    "n_events": 8,
+    "n_pos_frames": 18,
+    "frames": [
+     [
+      14540,
+      14545
+     ],
+     [
+      22210,
+      22225
+     ],
+     [
+      31380,
+      31380
+     ],
+     [
+      31560,
+      31570
+     ],
+     [
+      31635,
+      31640
+     ],
+     [
+      31850,
+      31860
+     ],
+     [
+      34870,
+      34875
+     ],
+     [
+      34925,
+      34925
+     ]
+    ]
+   },
+   {
+    "label": "erythema",
+    "saurin": "P1",
+    "repo_finding_type": "erythema",
+    "n_events": 2,
+    "n_pos_frames": 12,
+    "frames": [
+     [
+      50205,
+      50255
+     ],
+     [
+      50340,
+      50340
+     ]
+    ]
+   },
+   {
+    "label": "polyp",
+    "saurin": "P2",
+    "repo_finding_type": "polyp",
+    "n_events": 1,
+    "n_pos_frames": 2,
+    "frames": [
+     [
+      62340,
+      62345
+     ]
+    ]
+   }
+  ]
+ },
+ "study_labels": [
+  "erythema",
+  "lymphangioectasis",
+  "polyp"
+ ],
+ "study_saurin_max": "P2"
+}

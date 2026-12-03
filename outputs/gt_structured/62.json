@@ -1,0 +1,440 @@
+{
+ "video": 62,
+ "system": "PillCam SB3",
+ "split": "test",
+ "n_frames": 4604,
+ "event_gap_rows": 3,
+ "sections_visited": [
+  "mouth",
+  "esophagus",
+  "stomach",
+  "small intestine"
+ ],
+ "reached_colon": false,
+ "transit_rows": {
+  "gastric": 400,
+  "small_bowel": null
+ },
+ "landmarks_first_frame": {
+  "z-line": 15,
+  "pylorus": 2040,
+  "ampulla of vater": null,
+  "ileocecal valve": null
+ },
+ "findings_by_section": {
+  "stomach": [
+   {
+    "label": "blood",
+    "saurin": "P2",
+    "repo_finding_type": "bleeding",
+    "n_events": 4,
+    "n_pos_frames": 23,
+    "frames": [
+     [
+      1060,
+      1090
+     ],
+     [
+      1115,
+      1205
+     ],
+     [
+      1240,
+      1240
+     ],
+     [
+      1330,
+      1330
+     ]
+    ]
+   },
+   {
+    "label": "angiectasia",
+    "saurin": "P2",
+    "repo_finding_type": "other",
+    "n_events": 6,
+    "n_pos_frames": 27,
+    "frames": [
+     [
+      1100,
+      1110
+     ],
+     [
+      1145,
+      1185
+     ],
+     [
+      1215,
+      1220
+     ],
+     [
+      1245,
+      1315
+     ],
+     [
+      1435,
+      1435
+     ],
+     [
+      1510,
+      1525
+     ]
+    ]
+   },
+   {
+    "label": "hematin",
+    "saurin": "P2",
+    "repo_finding_type": "bleeding",
+    "n_events": 3,
+    "n_pos_frames": 42,
+    "frames": [
+     [
+      1170,
+      1350
+     ],
+     [
+      1425,
+      1435
+     ],
+     [
+      1465,
+      1495
+     ]
+    ]
+   }
+  ],
+  "small intestine": [
+   {
+    "label": "blood",
+    "saurin": "P2",
+    "repo_finding_type": "bleeding",
+    "n_events": 1,
+    "n_pos_frames": 34,
+    "frames": [
+     [
+      2040,
+      2205
+     ]
+    ]
+   },
+   {
+    "label": "active bleeding",
+    "saurin": "P2",
+    "repo_finding_type": "bleeding",
+    "n_events": 1,
+    "n_pos_frames": 21,
+    "frames": [
+     [
+      2045,
+      2155
+     ]
+    ]
+   },
+   {
+    "label": "angiectasia",
+    "saurin": "P2",
+    "repo_finding_type": "other",
+    "n_events": 32,
+    "n_pos_frames": 1100,
+    "frames": [
+     [
+      2080,
+      2080
+     ],
+     [
+      2485,
+      2500
+     ],
+     [
+      2570,
+      2635
+     ],
+     [
+      3420,
+      3430
+     ],
+     [
+      6255,
+      6255
+     ],
+     [
+      7610,
+      7610
+     ],
+     [
+      9045,
+      9080
+     ],
+     [
+      9235,
+      9250
+     ],
+     [
+      9290,
+      9290
+     ],
+     [
+      9375,
+      9395
+     ],
+     [
+      10065,
+      10400
+     ],
+     [
+      11020,
+      11020
+     ],
+     [
+      11660,
+      11670
+     ],
+     [
+      12505,
+      12530
+     ],
+     [
+      13450,
+      13465
+     ],
+     [
+      13575,
+      13585
+     ],
+     [
+      13610,
+      13615
+     ],
+     [
+      13740,
+      13750
+     ],
+     [
+      13850,
+      13855
+     ],
+     [
+      14095,
+      14125
+     ],
+     [
+      14240,
+      14750
+     ],
+     [
+      14955,
+      17425
+     ],
+     [
+      17900,
+      17925
+     ],
+     [
+      18015,
+      18145
+     ],
+     [
+      18255,
+      18260
+     ],
+     [
+      18365,
+      18385
+     ],
+     [
+      18505,
+      18515
+     ],
+     [
+      18655,
+      18665
+     ],
+     [
+      18810,
+      18865
+     ],
+     [
+      20565,
+      21955
+     ],
+     [
+      22740,
+      22765
+     ],
+     [
+      22880,
+      23010
+     ]
+    ]
+   },
+   {
+    "label": "erosion",
+    "saurin": "P1",
+    "repo_finding_type": "erosion",
+    "n_events": 1,
+    "n_pos_frames": 1,
+    "frames": [
+     [
+      2845,
+      2845
+     ]
+    ]
+   },
+   {
+    "label": "hematin",
+    "saurin": "P2",
+    "repo_finding_type": "bleeding",
+    "n_events": 16,
+    "n_pos_frames": 1117,
+    "frames": [
+     [
+      5225,
+      5420
+     ],
+     [
+      6345,
+      6375
+     ],
+     [
+      6555,
+      6570
+     ],
+     [
+      6725,
+      7610
+     ],
+     [
+      7915,
+      8285
+     ],
+     [
+      8315,
+      8320
+     ],
+     [
+      8345,
+      8390
+     ],
+     [
+      9040,
+      9040
+     ],
+     [
+      9100,
+      9110
+     ],
+     [
+      9285,
+      9345
+     ],
+     [
+      9860,
+      9885
+     ],
+     [
+      10860,
+      11045
+     ],
+     [
+      14150,
+      14200
+     ],
+     [
+      18250,
+      18555
+     ],
+     [
+      18735,
+      18855
+     ],
+     [
+      19015,
+      22250
+     ]
+    ]
+   },
+   {
+    "label": "erythema",
+    "saurin": "P1",
+    "repo_finding_type": "erythema",
+    "n_events": 16,
+    "n_pos_frames": 1466,
+    "frames": [
+     [
+      10405,
+      10560
+     ],
+     [
+      10630,
+      11190
+     ],
+     [
+      11225,
+      11655
+     ],
+     [
+      11680,
+      11790
+     ],
+     [
+      12145,
+      12335
+     ],
+     [
+      12390,
+      12400
+     ],
+     [
+      12605,
+      12625
+     ],
+     [
+      12735,
+      13270
+     ],
+     [
+      13540,
+      13735
+     ],
+     [
+      13860,
+      13955
+     ],
+     [
+      14780,
+      14790
+     ],
+     [
+      17420,
+      18665
+     ],
+     [
+      18780,
+      21955
+     ],
+     [
+      22200,
+      22205
+     ],
+     [
+      22420,
+      22765
+     ],
+     [
+      22790,
+      23010
+     ]
+    ]
+   }
+  ]
+ },
+ "study_labels": [
+  "active bleeding",
+  "angiectasia",
+  "blood",
+  "erosion",
+  "erythema",
+  "hematin"
+ ],
+ "study_saurin_max": "P2"
+}

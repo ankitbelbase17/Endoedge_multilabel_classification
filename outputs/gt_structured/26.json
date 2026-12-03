@@ -1,0 +1,91 @@
+{
+ "video": 26,
+ "system": "PillCam SB3",
+ "split": "trainval",
+ "n_frames": 11841,
+ "event_gap_rows": 3,
+ "sections_visited": [
+  "stomach",
+  "small intestine",
+  "colon"
+ ],
+ "reached_colon": true,
+ "transit_rows": {
+  "gastric": 147,
+  "small_bowel": 10040
+ },
+ "landmarks_first_frame": {
+  "z-line": null,
+  "pylorus": 4970,
+  "ampulla of vater": 6335,
+  "ileocecal valve": 55875
+ },
+ "findings_by_section": {
+  "stomach": [
+   {
+    "label": "ulcer",
+    "saurin": "P2",
+    "repo_finding_type": "ulcer",
+    "n_events": 3,
+    "n_pos_frames": 106,
+    "frames": [
+     [
+      5040,
+      5350
+     ],
+     [
+      5405,
+      5565
+     ],
+     [
+      5675,
+      5725
+     ]
+    ]
+   }
+  ],
+  "small intestine": [
+   {
+    "label": "polyp",
+    "saurin": "P2",
+    "repo_finding_type": "polyp",
+    "n_events": 2,
+    "n_pos_frames": 2399,
+    "frames": [
+     [
+      43830,
+      45805
+     ],
+     [
+      45835,
+      55870
+     ]
+    ]
+   }
+  ],
+  "colon": [
+   {
+    "label": "polyp",
+    "saurin": "P2",
+    "repo_finding_type": "polyp",
+    "n_events": 2,
+    "n_pos_frames": 23,
+    "frames": [
+     [
+      57695,
+      57750
+     ],
+     [
+      59895,
+      59945
+     ]
+    ]
+   }
+  ]
+ },
+ "study_labels": [
+  "polyp",
+  "ulcer"
+ ],
+ "study_saurin_max": "P2"
+}

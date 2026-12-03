@@ -1,0 +1,781 @@
+{
+ "run": "v1p1200_galarml_v1",
+ "video": 1,
+ "model": "gpt-4.1-mini",
+ "source_run": "v1p1200_gpt-4.1-mini_galar_blurp10",
+ "max_rows": 1200,
+ "blur": "p10",
+ "coverage": {
+  "frames": 1200,
+  "kept": 717,
+  "represented": 363,
+  "blurry": 120
+ },
+ "per_label": [
+  {
+   "label": "ulcer",
+   "tier": "P2",
+   "gt_events": 0,
+   "gt_pos_frames": 0,
+   "gt_pos_frames_kept": 0,
+   "gt_sections": "",
+   "gpt_frames_kept": 13,
+   "gpt_episodes": 10,
+   "gpt_sections": "small intestine, stomach",
+   "frame_tp": 0,
+   "frame_fp": 13,
+   "frame_fn": 0,
+   "frame_precision": 0.0,
+   "frame_recall": null,
+   "gt_events_seen": 0,
+   "gt_events_detected": 0,
+   "event_recall": null,
+   "gpt_episodes_matching_gt": 0,
+   "gpt_false_episodes": 10,
+   "episode_precision": 0.0
+  },
+  {
+   "label": "polyp",
+   "tier": "P2",
+   "gt_events": 0,
+   "gt_pos_frames": 0,
+   "gt_pos_frames_kept": 0,
+   "gt_sections": "",
+   "gpt_frames_kept": 1,
+   "gpt_episodes": 1,
+   "gpt_sections": "stomach",
+   "frame_tp": 0,
+   "frame_fp": 1,
+   "frame_fn": 0,
+   "frame_precision": 0.0,
+   "frame_recall": null,
+   "gt_events_seen": 0,
+   "gt_events_detected": 0,
+   "event_recall": null,
+   "gpt_episodes_matching_gt": 0,
+   "gpt_false_episodes": 1,
+   "episode_precision": 0.0
+  },
+  {
+   "label": "blood",
+   "tier": "P2",
+   "gt_events": 0,
+   "gt_pos_frames": 0,
+   "gt_pos_frames_kept": 0,
+   "gt_sections": "",
+   "gpt_frames_kept": 2,
+   "gpt_episodes": 1,
+   "gpt_sections": "stomach",
+   "frame_tp": 0,
+   "frame_fp": 2,
+   "frame_fn": 0,
+   "frame_precision": 0.0,
+   "frame_recall": null,
+   "gt_events_seen": 0,
+   "gt_events_detected": 0,
+   "event_recall": null,
+   "gpt_episodes_matching_gt": 0,
+   "gpt_false_episodes": 1,
+   "episode_precision": 0.0
+  },
+  {
+   "label": "erythema",
+   "tier": "P1",
+   "gt_events": 0,
+   "gt_pos_frames": 0,
+   "gt_pos_frames_kept": 0,
+   "gt_sections": "",
+   "gpt_frames_kept": 32,
+   "gpt_episodes": 20,
+   "gpt_sections": "esophagus, small intestine, stomach",
+   "frame_tp": 0,
+   "frame_fp": 32,
+   "frame_fn": 0,
+   "frame_precision": 0.0,
+   "frame_recall": null,
+   "gt_events_seen": 0,
+   "gt_events_detected": 0,
+   "event_recall": null,
+   "gpt_episodes_matching_gt": 0,
+   "gpt_false_episodes": 20,
+   "episode_precision": 0.0
+  },
+  {
+   "label": "erosion",
+   "tier": "P1",
+   "gt_events": 0,
+   "gt_pos_frames": 0,
+   "gt_pos_frames_kept": 0,
+   "gt_sections": "",
+   "gpt_frames_kept": 4,
+   "gpt_episodes": 4,
+   "gpt_sections": "esophagus, stomach",
+   "frame_tp": 0,
+   "frame_fp": 4,
+   "frame_fn": 0,
+   "frame_precision": 0.0,
+   "frame_recall": null,
+   "gt_events_seen": 0,
+   "gt_events_detected": 0,
+   "event_recall": null,
+   "gpt_episodes_matching_gt": 0,
+   "gpt_false_episodes": 4,
+   "episode_precision": 0.0
+  },
+  {
+   "label": "angiectasia",
+   "tier": "P2",
+   "gt_events": 6,
+   "gt_pos_frames": 52,
+   "gt_pos_frames_kept": 27,
+   "gt_sections": "small intestine, stomach",
+   "gpt_frames_kept": 3,
+   "gpt_episodes": 1,
+   "gpt_sections": "stomach",
+   "frame_tp": 0,
+   "frame_fp": 3,
+   "frame_fn": 27,
+   "frame_precision": 0.0,
+   "frame_recall": 0.0,
+   "gt_events_seen": 6,
+   "gt_events_detected": 0,
+   "event_recall": 0.0,
+   "gpt_episodes_matching_gt": 0,
+   "gpt_false_episodes": 1,
+   "episode_precision": 0.0
+  },
+  {
+   "label": "foreign body",
+   "tier": "P0",
+   "gt_events": 0,
+   "gt_pos_frames": 0,
+   "gt_pos_frames_kept": 0,
+   "gt_sections": "",
+   "gpt_frames_kept": 27,
+   "gpt_episodes": 17,
+   "gpt_sections": "esophagus, small intestine, stomach",
+   "frame_tp": 0,
+   "frame_fp": 27,
+   "frame_fn": 0,
+   "frame_precision": 0.0,
+   "frame_recall": null,
+   "gt_events_seen": 0,
+   "gt_events_detected": 0,
+   "event_recall": null,
+   "gpt_episodes_matching_gt": 0,
+   "gpt_false_episodes": 17,
+   "episode_precision": 0.0
+  },
+  {
+   "label": "esophagitis",
+   "tier": "P1",
+   "gt_events": 0,
+   "gt_pos_frames": 0,
+   "gt_pos_frames_kept": 0,
+   "gt_sections": "",
+   "gpt_frames_kept": 4,
+   "gpt_episodes": 4,
+   "gpt_sections": "esophagus",
+   "frame_tp": 0,
+   "frame_fp": 4,
+   "frame_fn": 0,
+   "frame_precision": 0.0,
+   "frame_recall": null,
+   "gt_events_seen": 0,
+   "gt_events_detected": 0,
+   "event_recall": null,
+   "gpt_episodes_matching_gt": 0,
+   "gpt_false_episodes": 4,
+   "episode_precision": 0.0
+  },
+  {
+   "label": "hematin",
+   "tier": "P2",
+   "gt_events": 0,
+   "gt_pos_frames": 0,
+   "gt_pos_frames_kept": 0,
+   "gt_sections": "",
+   "gpt_frames_kept": 68,
+   "gpt_episodes": 32,
+   "gpt_sections": "colon, esophagus, small intestine, stomach",
+   "frame_tp": 0,
+   "frame_fp": 68,
+   "frame_fn": 0,
+   "frame_precision": 0.0,
+   "frame_recall": null,
+   "gt_events_seen": 0,
+   "gt_events_detected": 0,
+   "event_recall": null,
+   "gpt_episodes_matching_gt": 0,
+   "gpt_false_episodes": 32,
+   "episode_precision": 0.0
+  },
+  {
+   "label": "lymphangioectasis",
+   "tier": "P0",
+   "gt_events": 0,
+   "gt_pos_frames": 0,
+   "gt_pos_frames_kept": 0,
+   "gt_sections": "",
+   "gpt_frames_kept": 11,
+   "gpt_episodes": 11,
+   "gpt_sections": "small intestine",
+   "frame_tp": 0,
+   "frame_fp": 11,
+   "frame_fn": 0,
+   "frame_precision": 0.0,
+   "frame_recall": null,
+   "gt_events_seen": 0,
+   "gt_events_detected": 0,
+   "event_recall": null,
+   "gpt_episodes_matching_gt": 0,
+   "gpt_false_episodes": 11,
+   "episode_precision": 0.0
+  },
+  {
+   "label": "bleeding sign",
+   "tier": "P2",
+   "gt_events": 0,
+   "gt_pos_frames": 0,
+   "gt_pos_frames_kept": 0,
+   "gt_sections": "",
+   "gpt_frames_kept": 70,
+   "gpt_episodes": 33,
+   "gpt_sections": "colon, esophagus, small intestine, stomach",
+   "frame_tp": 0,
+   "frame_fp": 70,
+   "frame_fn": 0,
+   "frame_precision": 0.0,
+   "frame_recall": null,
+   "gt_events_seen": 0,
+   "gt_events_detected": 0,
+   "event_recall": null,
+   "gpt_episodes_matching_gt": 0,
+   "gpt_false_episodes": 33,
+   "episode_precision": 0.0
+  },
+  {
+   "label": "_any",
+   "tier": "-",
+   "gt_events": 6,
+   "gt_pos_frames": 52,
+   "gt_pos_frames_kept": 27,
+   "gt_sections": "small intestine, stomach",
+   "gpt_frames_kept": 165,
+   "gpt_episodes": 46,
+   "gpt_sections": "esophagus, small intestine, stomach",
+   "frame_tp": 12,
+   "frame_fp": 153,
+   "frame_fn": 15,
+   "frame_precision": 0.07272727272727272,
+   "frame_recall": 0.4444444444444444,
+   "gt_events_seen": 6,
+   "gt_events_detected": 5,
+   "event_recall": 0.8333333333333334,
+   "gpt_episodes_matching_gt": 6,
+   "gpt_false_episodes": 40,
+   "episode_precision": 0.13043478260869565
+  }
+ ],
+ "any_frame": {
+  "kept_frames": 717,
+  "tp": 12,
+  "fp": 153,
+  "fn": 15,
+  "tn": 537,
+  "sensitivity": 0.4444444444444444,
+  "specificity": 0.7782608695652173,
+  "ppv": 0.07272727272727272,
+  "npv": 0.9728260869565217,
+  "accuracy": 0.7656903765690377,
+  "all_normal_baseline_accuracy": 0.9623430962343096,
+  "gt_abnormal_frames_kept": 27,
+  "gpt_abnormal_frames_kept": 165,
+  "false_positive_frames_per_1000_kept": 213.38912133891213
+ },
+ "tiers": {
+  "P0": {
+   "gt_events": 0,
+   "detected": 0,
+   "event_recall": null,
+   "gpt_episodes": 28,
+   "gpt_false_episodes": 28
+  },
+  "P1": {
+   "gt_events": 0,
+   "detected": 0,
+   "event_recall": null,
+   "gpt_episodes": 28,
+   "gpt_false_episodes": 28
+  },
+  "P2": {
+   "gt_events": 6,
+   "detected": 0,
+   "event_recall": 0.0,
+   "gpt_episodes": 45,
+   "gpt_false_episodes": 45
+  }
+ },
+ "study": {
+  "any_frame": {
+   "tp": 1,
+   "fp": 9,
+   "fn": 0,
+   "precision": 0.1,
+   "recall": 1.0,
+   "f1": 0.18181818181818182,
+   "gt": [
+    "angiectasia"
+   ],
+   "gpt": [
+    "angiectasia",
+    "blood",
+    "erosion",
+    "erythema",
+    "esophagitis",
+    "foreign body",
+    "hematin",
+    "lymphangioectasis",
+    "polyp",
+    "ulcer"
+   ],
+   "missed": [],
+   "not_in_gt": [
+    "blood",
+    "erosion",
+    "erythema",
+    "esophagitis",
+    "foreign body",
+    "hematin",
+    "lymphangioectasis",
+    "polyp",
+    "ulcer"
+   ]
+  },
+  "min_3_frames": {
+   "tp": 1,
+   "fp": 7,
+   "fn": 0,
+   "precision": 0.125,
+   "recall": 1.0,
+   "f1": 0.2222222222222222,
+   "gt": [
+    "angiectasia"
+   ],
+   "gpt": [
+    "angiectasia",
+    "erosion",
+    "erythema",
+    "esophagitis",
+    "foreign body",
+    "hematin",
+    "lymphangioectasis",
+    "ulcer"
+   ],
+   "missed": [],
+   "not_in_gt": [
+    "erosion",
+    "erythema",
+    "esophagitis",
+    "foreign body",
+    "hematin",
+    "lymphangioectasis",
+    "ulcer"
+   ]
+  }
+ },
+ "pairs": {
+  "gpt_section": {
+   "tp": 1,
+   "fp": 18,
+   "fn": 1,
+   "precision": 0.05263157894736842,
+   "recall": 0.5,
+   "f1": 0.09523809523809525,
+   "gt": [
+    "small intestine: angiectasia",
+    "stomach: angiectasia"
+   ],
+   "gpt": [
+    "colon: hematin",
+    "esophagus: erosion",
+    "esophagus: erythema",
+    "esophagus: esophagitis",
+    "esophagus: foreign body",
+    "esophagus: hematin",
+    "small intestine: erythema",
+    "small intestine: foreign body",
+    "small intestine: hematin",
+    "small intestine: lymphangioectasis",
+    "small intestine: ulcer",
+    "stomach: angiectasia",
+    "stomach: blood",
+    "stomach: erosion",
+    "stomach: erythema",
+    "stomach: foreign body",
+    "stomach: hematin",
+    "stomach: polyp",
+    "stomach: ulcer"
+   ],
+   "missed": [
+    "small intestine: angiectasia"
+   ],
+   "not_in_gt": [
+    "colon: hematin",
+    "esophagus: erosion",
+    "esophagus: erythema",
+    "esophagus: esophagitis",
+    "esophagus: foreign body",
+    "esophagus: hematin",
+    "small intestine: erythema",
+    "small intestine: foreign body",
+    "small intestine: hematin",
+    "small intestine: lymphangioectasis",
+    "small intestine: ulcer",
+    "stomach: blood",
+    "stomach: erosion",
+    "stomach: erythema",
+    "stomach: foreign body",
+    "stomach: hematin",
+    "stomach: polyp",
+    "stomach: ulcer"
+   ]
+  },
+  "gt_section": {
+   "tp": 0,
+   "fp": 26,
+   "fn": 2,
+   "precision": 0.0,
+   "recall": 0.0,
+   "f1": 0.0,
+   "gt": [
+    "small intestine: angiectasia",
+    "stomach: angiectasia"
+   ],
+   "gpt": [
+    "esophagus: erosion",
+    "esophagus: erythema",
+    "esophagus: esophagitis",
+    "esophagus: foreign body",
+    "esophagus: hematin",
+    "esophagus: lymphangioectasis",
+    "esophagus: ulcer",
+    "mouth: angiectasia",
+    "mouth: blood",
+    "mouth: erosion",
+    "mouth: erythema",
+    "mouth: esophagitis",
+    "mouth: foreign body",
+    "mouth: hematin",
+    "mouth: lymphangioectasis",
+    "mouth: ulcer",
+    "small intestine: erythema",
+    "small intestine: hematin",
+    "small intestine: polyp",
+    "stomach: erosion",
+    "stomach: erythema",
+    "stomach: esophagitis",
+    "stomach: foreign body",
+    "stomach: hematin",
+    "stomach: lymphangioectasis",
+    "stomach: ulcer"
+   ],
+   "missed": [
+    "small intestine: angiectasia",
+    "stomach: angiectasia"
+   ],
+   "not_in_gt": [
+    "esophagus: erosion",
+    "esophagus: erythema",
+    "esophagus: esophagitis",
+    "esophagus: foreign body",
+    "esophagus: hematin",
+    "esophagus: lymphangioectasis",
+    "esophagus: ulcer",
+    "mouth: angiectasia",
+    "mouth: blood",
+    "mouth: erosion",
+    "mouth: erythema",
+    "mouth: esophagitis",
+    "mouth: foreign body",
+    "mouth: hematin",
+    "mouth: lymphangioectasis",
+    "mouth: ulcer",
+    "small intestine: erythema",
+    "small intestine: hematin",
+    "small intestine: polyp",
+    "stomach: erosion",
+    "stomach: erythema",
+    "stomach: esophagitis",
+    "stomach: foreign body",
+    "stomach: hematin",
+    "stomach: lymphangioectasis",
+    "stomach: ulcer"
+   ]
+  }
+ },
+ "anatomy": {
+  "frame_accuracy": 0.3193863319386332,
+  "per_section": {
+   "mouth": {
+    "tp": 13,
+    "fp": 0,
+    "fn": 76,
+    "precision": 1.0,
+    "recall": 0.14606741573033707,
+    "f1": 0.25490196078431376,
+    "gt_kept_frames": 89,
+    "gpt_kept_frames": 13
+   },
+   "esophagus": {
+    "tp": 11,
+    "fp": 18,
+    "fn": 11,
+    "precision": 0.3793103448275862,
+    "recall": 0.5,
+    "f1": 0.4313725490196078,
+    "gt_kept_frames": 22,
+    "gpt_kept_frames": 29
+   },
+   "stomach": {
+    "tp": 96,
+    "fp": 305,
+    "fn": 152,
+    "precision": 0.23940149625935161,
+    "recall": 0.3870967741935484,
+    "f1": 0.2958397534668721,
+    "gt_kept_frames": 248,
+    "gpt_kept_frames": 401
+   },
+   "small intestine": {
+    "tp": 109,
+    "fp": 154,
+    "fn": 249,
+    "precision": 0.4144486692015209,
+    "recall": 0.30446927374301674,
+    "f1": 0.35104669887278583,
+    "gt_kept_frames": 358,
+    "gpt_kept_frames": 263
+   },
+   "colon": {
+    "tp": 0,
+    "fp": 11,
+    "fn": 0,
+    "precision": 0.0,
+    "recall": null,
+    "f1": null,
+    "gt_kept_frames": 0,
+    "gpt_kept_frames": 11
+   }
+  },
+  "confusion": {
+   "mouth": {
+    "mouth": 13,
+    "esophagus": 3,
+    "stomach": 53,
+    "small intestine": 19,
+    "colon": 1
+   },
+   "esophagus": {
+    "mouth": 0,
+    "esophagus": 11,
+    "stomach": 5,
+    "small intestine": 6,
+    "colon": 0
+   },
+   "stomach": {
+    "mouth": 0,
+    "esophagus": 14,
+    "stomach": 96,
+    "small intestine": 129,
+    "colon": 9
+   },
+   "small intestine": {
+    "mouth": 0,
+    "esophagus": 1,
+    "stomach": 247,
+    "small intestine": 109,
+    "colon": 1
+   },
+   "colon": {
+    "mouth": 0,
+    "esophagus": 0,
+    "stomach": 0,
+    "small intestine": 0,
+    "colon": 0
+   }
+  },
+  "entry_row_gt": {
+   "mouth": 0,
+   "esophagus": 145,
+   "stomach": 189,
+   "small intestine": 625,
+   "colon": null
+  },
+  "entry_row_gpt": {
+   "mouth": 0,
+   "esophagus": 143,
+   "stomach": 8,
+   "small intestine": 107,
+   "colon": null
+  },
+  "entry_abs_err": {
+   "mouth": 0,
+   "esophagus": 2,
+   "stomach": 181,
+   "small intestine": 518,
+   "colon": null
+  },
+  "sections_visited_gt": [
+   "mouth",
+   "esophagus",
+   "stomach",
+   "small intestine"
+  ],
+  "sections_visited_gpt": [
+   "mouth",
+   "esophagus",
+   "stomach",
+   "small intestine",
+   "colon"
+  ]
+ },
+ "reports": {
+  "gt": {
+   "video": 1,
+   "sections": [
+    {
+     "section": "stomach",
+     "repo_segments": [
+      "stomach"
+     ],
+     "lines": [
+      "Angiectasia in 2 episodes (frames 2,795-3,220; 34 positive frames; Saurin P2)."
+     ]
+    },
+    {
+     "section": "small intestine",
+     "repo_segments": [
+      "duodenum",
+      "jejunum",
+      "ileum"
+     ],
+     "lines": [
+      "Angiectasia in 4 episodes (frames 3,755-5,870; 18 positive frames; Saurin P2)."
+     ]
+    }
+   ],
+   "impression": "Findings by bleeding potential - P2: angiectasia (small intestine), angiectasia (stomach). Partial recording: first 1,200 stored frames only. Gastric transit 436 frames (36.3% of recording).",
+   "recommendation": "",
+   "study_labels": [
+    "angiectasia"
+   ],
+   "study_saurin_max": "P2"
+  },
+  "gpt": {
+   "video": 1,
+   "sections": [
+    {
+     "section": "esophagus",
+     "repo_segments": [
+      "esophagus"
+     ],
+     "lines": [
+      "Hematin (digested blood) in 2 episodes (frames 1,585-1,670; 3 positive frames; Saurin P2).",
+      "Esophagitis in 4 episodes (frames 815-2,415; 4 positive frames; Saurin P1).",
+      "Erythema in 1 episode (frame 990; 1 positive frames; Saurin P1).",
+      "Erosion in 1 episode (frames 855-860; 2 positive frames; Saurin P1).",
+      "Foreign body in 3 episodes (frames 830-2,490; 6 positive frames; Saurin P0)."
+     ]
+    },
+    {
+     "section": "stomach",
+     "repo_segments": [
+      "stomach"
+     ],
+     "lines": [
+      "Hematin (digested blood) in 18 episodes (frames 260-5,435; 49 positive frames; Saurin P2).",
+      "Ulceration in 7 episodes (frames 130-2,290; 15 positive frames; Saurin P2).",
+      "Polypoid lesion in 1 episode (frames 5,845-5,850; 2 positive frames; Saurin P2).",
+      "Luminal blood in 1 episode (frames 385-400; 4 positive frames; Saurin P2).",
+      "Angiectasia in 1 episode (frames 720-745; 4 positive frames; Saurin P2).",
+      "Erythema in 12 episodes (frames 365-5,640; 37 positive frames; Saurin P1).",
+      "Erosion in 3 episodes (frames 320-2,060; 6 positive frames; Saurin P1).",
+      "Foreign body in 9 episodes (frames 110-1,960; 26 positive frames; Saurin P0)."
+     ]
+    },
+    {
+     "section": "small intestine",
+     "repo_segments": [
+      "duodenum",
+      "jejunum",
+      "ileum"
+     ],
+     "lines": [
+      "Hematin (digested blood) in 10 episodes (frames 845-3,590; 47 positive frames; Saurin P2).",
+      "Ulceration in 3 episodes (frames 1,235-2,750; 11 positive frames; Saurin P2).",
+      "Erythema in 7 episodes (frames 660-2,945; 20 positive frames; Saurin P1).",
+      "Lymphangiectasia in 11 episodes (frames 355-2,825; 12 positive frames; Saurin P0).",
+      "Foreign body in 5 episodes (frames 235-2,615; 11 positive frames; Saurin P0)."
+     ]
+    },
+    {
+     "section": "colon",
+     "repo_segments": [
+      "cecum",
+      "ascending_colon",
+      "transverse_colon",
+      "descending_colon",
+      "sigmoid_colon",
+      "rectum"
+     ],
+     "lines": [
+      "Hematin (digested blood) in 2 episodes (frames 1,895-2,430; 4 positive frames; Saurin P2)."
+     ]
+    }
+   ],
+   "impression": "Findings by bleeding potential - P2: angiectasia (stomach), blood (stomach), hematin (colon), hematin (esophagus), hematin (small intestine), hematin (stomach), polyp (stomach), ulcer (small intestine), ulcer (stomach); P1: erosion (esophagus), erosion (stomach), erythema (esophagus), erythema (small intestine), erythema (stomach), esophagitis (esophagus); P0: foreign body (esophagus), foreign body (small intestine), foreign body (stomach), lymphangioectasis (small intestine). Partial recording: first 1,200 stored frames only. Gastric transit 99 frames (8.2% of recording).",
+   "recommendation": "",
+   "study_labels": [
+    "angiectasia",
+    "blood",
+    "erosion",
+    "erythema",
+    "esophagitis",
+    "foreign body",
+    "hematin",
+    "lymphangioectasis",
+    "polyp",
+    "ulcer"
+   ],
+   "study_saurin_max": "P2"
+  }
+ },
+ "cost": {
+  "calls": 717,
+  "failed": 0,
+  "prompt_tokens": 744963,
+  "completion_tokens": 9726,
+  "cost_usd": 0.31355
+ },
+ "post": {},
+ "headline": {
+  "gt_events": 6,
+  "events_found_right_label": 0,
+  "event_recall": 0.0,
+  "gpt_episodes": 101,
+  "gpt_episodes_matching": 0,
+  "episode_precision": 0.0,
+  "event_f1": 0.0,
+  "any_sens": 0.4444444444444444,
+  "any_spec": 0.7782608695652173,
+  "any_ppv": 0.07272727272727272,
+  "flagged_frames": 165,
+  "gt_abnormal_frames": 27,
+  "study_precision": 0.1,
+  "study_recall": 1.0,
+  "pair_f1_gtsec": 0.0,
+  "anatomy_acc": 0.3193863319386332,
+  "cost_usd": 0.31355
+ }
+}

@@ -1,0 +1,7 @@
+label,tier,gt_events,gt_pos_frames,gt_pos_frames_kept,gt_sections,gpt_frames_kept,gpt_episodes,gpt_sections,frame_tp,frame_fp,frame_fn,frame_precision,frame_recall,gt_events_seen,gt_events_detected,event_recall,gpt_episodes_matching_gt,gpt_false_episodes,episode_precision
+ulcer,P2,1,7,1,stomach,20,17,"esophagus, small intestine",0,20,1,0.0,0.0,1,0,0.0,0,17,0.0
+polyp,P2,1,3,0,stomach,2,2,"colon, small intestine",0,2,0,0.0,,1,0,0.0,0,2,0.0
+erosion,P1,8,53,9,stomach,1,1,small intestine,0,1,9,0.0,0.0,8,0,0.0,0,1,0.0
+esophagitis,P1,0,0,0,,9,8,esophagus,0,9,0,0.0,,0,0,,0,8,0.0
+cancer,P2,0,0,0,,2,2,"small intestine, stomach",0,2,0,0.0,,0,0,,0,2,0.0
+_any,-,9,63,10,stomach,34,27,"esophagus, small intestine",1,33,9,0.029411764705882353,0.1,9,1,0.1111111111111111,3,24,0.1111111111111111

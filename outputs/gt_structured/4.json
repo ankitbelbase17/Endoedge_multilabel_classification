@@ -1,0 +1,169 @@
+{
+ "video": 4,
+ "system": "PillCam SB3",
+ "split": "trainval",
+ "n_frames": 4539,
+ "event_gap_rows": 3,
+ "sections_visited": [
+  "small intestine",
+  "colon"
+ ],
+ "reached_colon": true,
+ "transit_rows": {
+  "gastric": null,
+  "small_bowel": 2820
+ },
+ "landmarks_first_frame": {
+  "z-line": null,
+  "pylorus": null,
+  "ampulla of vater": null,
+  "ileocecal valve": null
+ },
+ "findings_by_section": {
+  "small intestine": [
+   {
+    "label": "angiectasia",
+    "saurin": "P2",
+    "repo_finding_type": "other",
+    "n_events": 21,
+    "n_pos_frames": 73,
+    "frames": [
+     [
+      0,
+      10
+     ],
+     [
+      5030,
+      5035
+     ],
+     [
+      6475,
+      6480
+     ],
+     [
+      6565,
+      6585
+     ],
+     [
+      6895,
+      6900
+     ],
+     [
+      7055,
+      7075
+     ],
+     [
+      7235,
+      7250
+     ],
+     [
+      7295,
+      7310
+     ],
+     [
+      7420,
+      7430
+     ],
+     [
+      7455,
+      7465
+     ],
+     [
+      7500,
+      7505
+     ],
+     [
+      7605,
+      7610
+     ],
+     [
+      7660,
+      7665
+     ],
+     [
+      7705,
+      7720
+     ],
+     [
+      7805,
+      7815
+     ],
+     [
+      7850,
+      7855
+     ],
+     [
+      9330,
+      9335
+     ],
+     [
+      9520,
+      9540
+     ],
+     [
+      10975,
+      10990
+     ],
+     [
+      11800,
+      11815
+     ],
+     [
+      11865,
+      11910
+     ]
+    ]
+   },
+   {
+    "label": "polyp",
+    "saurin": "P2",
+    "repo_finding_type": "polyp",
+    "n_events": 1,
+    "n_pos_frames": 12,
+    "frames": [
+     [
+      560,
+      615
+     ]
+    ]
+   },
+   {
+    "label": "erosion",
+    "saurin": "P1",
+    "repo_finding_type": "erosion",
+    "n_events": 2,
+    "n_pos_frames": 75,
+    "frames": [
+     [
+      875,
+      1155
+     ],
+     [
+      1250,
+      1335
+     ]
+    ]
+   },
+   {
+    "label": "blood",
+    "saurin": "P2",
+    "repo_finding_type": "bleeding",
+    "n_events": 1,
+    "n_pos_frames": 18,
+    "frames": [
+     [
+      1250,
+      1335
+     ]
+    ]
+   }
+  ]
+ },
+ "study_labels": [
+  "angiectasia",
+  "blood",
+  "erosion",
+  "polyp"
+ ],
+ "study_saurin_max": "P2"
+}

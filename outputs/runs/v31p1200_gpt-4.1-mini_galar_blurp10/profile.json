@@ -1,0 +1,17 @@
+{
+  "timings": {
+    "stage_extract": {
+      "calls": 1,
+      "total_s": 12.025,
+      "mean_s": 12.025,
+      "max_s": 12.025
+    },
+    "stage_preprocess": {
+      "calls": 1,
+      "total_s": 0.01,
+      "mean_s": 0.0104,
+      "max_s": 0.01
+    }
+  },
+  "counters": {}
+}

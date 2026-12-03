@@ -1,0 +1,8 @@
+[{"name":"v1vid1|raw","run":"v1p1200_galarml_v1"},
+ {"name":"v1vid1|colour_cp","run":"v1p1200_galarml_v1","post":{"anatomy":"colour_cp"}},
+ {"name":"v2vid1|colour_cp","run":"v1p1200_galarml_v2","post":{"anatomy":"colour_cp"}},
+ {"name":"v1vid31|raw","run":"v31p1200_galarml_v1"},
+ {"name":"v1vid31|colour_cp","run":"v31p1200_galarml_v1","post":{"anatomy":"colour_cp"}},
+ {"name":"v2vid31|colour_cp","run":"v31p1200_galarml_v2","post":{"anatomy":"colour_cp"}},
+ {"name":"v2vid31|colour_cp+plausible","run":"v31p1200_galarml_v2","post":{"anatomy":"colour_cp","section_plausible":true}},
+ {"name":"v2vid1|colour_cp+plausible","run":"v1p1200_galarml_v2","post":{"anatomy":"colour_cp","section_plausible":true}}]

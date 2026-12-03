@@ -1,0 +1,27 @@
+{
+ "video": 3,
+ "system": "PillCam SB3",
+ "split": "trainval",
+ "n_frames": 14607,
+ "event_gap_rows": 3,
+ "sections_visited": [
+  "mouth",
+  "esophagus",
+  "stomach",
+  "small intestine"
+ ],
+ "reached_colon": false,
+ "transit_rows": {
+  "gastric": 480,
+  "small_bowel": null
+ },
+ "landmarks_first_frame": {
+  "z-line": null,
+  "pylorus": null,
+  "ampulla of vater": null,
+  "ileocecal valve": null
+ },
+ "findings_by_section": {},
+ "study_labels": [],
+ "study_saurin_max": "none"
+}

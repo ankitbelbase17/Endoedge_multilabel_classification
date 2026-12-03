@@ -1,0 +1,66 @@
+[
+ {
+  "landmark": "cecum",
+  "start_order": 0,
+  "end_order": 4,
+  "start_row": 0,
+  "end_row": 4,
+  "confidence": 0.8499999999999998
+ },
+ {
+  "landmark": "esophagus",
+  "start_order": 6,
+  "end_order": 15,
+  "start_row": 6,
+  "end_row": 15,
+  "confidence": 0.8499999999999998
+ },
+ {
+  "landmark": "stomach",
+  "start_order": 17,
+  "end_order": 57,
+  "start_row": 17,
+  "end_row": 57,
+  "confidence": 0.8499999999999998
+ },
+ {
+  "landmark": "cecum",
+  "start_order": 58,
+  "end_order": 72,
+  "start_row": 58,
+  "end_row": 72,
+  "confidence": 0.8499999999999998
+ },
+ {
+  "landmark": "stomach",
+  "start_order": 73,
+  "end_order": 165,
+  "start_row": 73,
+  "end_row": 165,
+  "confidence": 0.8499999999999998
+ },
+ {
+  "landmark": "ileum",
+  "start_order": 167,
+  "end_order": 173,
+  "start_row": 167,
+  "end_row": 173,
+  "confidence": 0.8499999999999998
+ },
+ {
+  "landmark": "cecum",
+  "start_order": 176,
+  "end_order": 194,
+  "start_row": 176,
+  "end_row": 194,
+  "confidence": 0.8499999999999998
+ },
+ {
+  "landmark": "stomach",
+  "start_order": 195,
+  "end_order": 197,
+  "start_row": 195,
+  "end_row": 197,
+  "confidence": 0.8499999999999998
+ }
+]

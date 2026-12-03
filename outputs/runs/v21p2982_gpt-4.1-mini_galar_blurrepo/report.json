@@ -1,0 +1,398 @@
+{
+ "video": 21,
+ "model": "gpt-4.1-mini",
+ "sections": [
+  {
+   "landmark": "esophagus",
+   "lines": [
+    {
+     "text": "A foreign body resembling a thin wire or filament is present within the esophageal lumen.",
+     "citations": [
+      {
+       "span": [
+        2,
+        37
+       ],
+       "order": 9,
+       "row": 9,
+       "galar_frame": 70,
+       "phrase": "foreign body resembling a thin wire"
+      }
+     ],
+     "cited_orders": [
+      9
+     ],
+     "confidence": 0.95
+    },
+    {
+     "text": "The esophageal mucosa shows multiple white plaques and irregular white exudate adherent to its surface, consistent with esophagitis.",
+     "citations": [
+      {
+       "span": [
+        37,
+        50
+       ],
+       "order": 15,
+       "row": 15,
+       "galar_frame": 100,
+       "phrase": "white plaques"
+      },
+      {
+       "span": [
+        55,
+        78
+       ],
+       "order": 17,
+       "row": 17,
+       "galar_frame": 110,
+       "phrase": "irregular white exudate"
+      },
+      {
+       "span": [
+        0,
+        132
+       ],
+       "order": 732,
+       "row": 732,
+       "galar_frame": 3685,
+       "phrase": "white plaque-like lesion"
+      },
+      {
+       "span": [
+        65,
+        78
+       ],
+       "order": 759,
+       "row": 759,
+       "galar_frame": 3820,
+       "phrase": "white exudate"
+      }
+     ],
+     "cited_orders": [
+      15,
+      17,
+      725,
+      732,
+      759,
+      779
+     ],
+     "confidence": 0.85
+    },
+    {
+     "text": "There is erythema, mucosal irregularity, and a round ulcer with white exudate, indicating inflammation and ulceration of the esophageal mucosa.",
+     "citations": [
+      {
+       "span": [
+        47,
+        77
+       ],
+       "order": 162,
+       "row": 162,
+       "galar_frame": 835,
+       "phrase": "round ulcer with white exudate"
+      },
+      {
+       "span": [
+        9,
+        17
+       ],
+       "order": 728,
+       "row": 728,
+       "galar_frame": 3665,
+       "phrase": "erythema"
+      },
+      {
+       "span": [
+        0,
+        143
+       ],
+       "order": 758,
+       "row": 758,
+       "galar_frame": 3815,
+       "phrase": "erythema and irregularity"
+      }
+     ],
+     "cited_orders": [
+      162,
+      728,
+      758,
+      766
+     ],
+     "confidence": 0.85
+    }
+   ],
+   "observation_orders": [
+    9,
+    15,
+    17,
+    162,
+    725,
+    728,
+    732,
+    758,
+    759,
+    760,
+    766,
+    779
+   ]
+  },
+  {
+   "landmark": "stomach",
+   "lines": [
+    {
+     "text": "The gastric mucosa shows multiple ulcers with white exudate bases and necrotic areas, accompanied by surrounding erythema.",
+     "citations": [
+      {
+       "span": [
+        34,
+        65
+       ],
+       "order": 368,
+       "row": 368,
+       "galar_frame": 1865,
+       "phrase": "ulcers with white exudate bases"
+      },
+      {
+       "span": [
+        70,
+        121
+       ],
+       "order": 487,
+       "row": 487,
+       "galar_frame": 2460,
+       "phrase": "necrotic areas, accompanied by surrounding erythema"
+      }
+     ],
+     "cited_orders": [
+      368,
+      374,
+      487
+     ],
+     "confidence": 0.9
+    },
+    {
+     "text": "There is visible mucosal erosion and irregularity with loss of surface integrity, as well as peeling or sloughing of the mucosal layer.",
+     "citations": [
+      {
+       "span": [
+        17,
+        49
+       ],
+       "order": 4,
+       "row": 4,
+       "galar_frame": 45,
+       "phrase": "mucosal erosion and irregularity"
+      },
+      {
+       "span": [
+        93,
+        134
+       ],
+       "order": 2,
+       "row": 2,
+       "galar_frame": 35,
+       "phrase": "peeling or sloughing of the mucosal layer"
+      }
+     ],
+     "cited_orders": [
+      2,
+      4
+     ],
+     "confidence": 0.85
+    },
+    {
+     "text": "Foreign material including a dark elongated object and white irregular substances are lodged between mucosal folds, along with adherent debris and foamy bubbly substances partially obscuring the view.",
+     "citations": [
+      {
+       "span": [
+        29,
+        50
+       ],
+       "order": 3,
+       "row": 3,
+       "galar_frame": 40,
+       "phrase": "dark elongated object"
+      },
+      {
+       "span": [
+        55,
+        81
+       ],
+       "order": 442,
+       "row": 442,
+       "galar_frame": 2235,
+       "phrase": "white irregular substances"
+      },
+      {
+       "span": [
+        127,
+        142
+       ],
+       "order": 890,
+       "row": 890,
+       "galar_frame": 4475,
+       "phrase": "adherent debris"
+      },
+      {
+       "span": [
+        147,
+        199
+       ],
+       "order": 509,
+       "row": 509,
+       "galar_frame": 2570,
+       "phrase": "foamy bubbly substances partially obscuring the view"
+      }
+     ],
+     "cited_orders": [
+      3,
+      442,
+      509,
+      890
+     ],
+     "confidence": 0.85
+    }
+   ],
+   "observation_orders": [
+    2,
+    3,
+    4,
+    368,
+    374,
+    442,
+    487,
+    498,
+    499,
+    509,
+    510,
+    514,
+    721,
+    887,
+    890
+   ]
+  },
+  {
+   "landmark": "duodenum",
+   "lines": [
+    {
+     "text": "The duodenal mucosa shows multiple areas of patchy erythema with some regions exhibiting irregular surface texture and vascular patterns.",
+     "citations": [
+      {
+       "span": [
+        35,
+        59
+       ],
+       "order": 313,
+       "row": 313,
+       "galar_frame": 1590,
+       "phrase": "areas of patchy erythema"
+      },
+      {
+       "span": [
+        89,
+        114
+       ],
+       "order": 828,
+       "row": 828,
+       "galar_frame": 4165,
+       "phrase": "irregular surface texture"
+      },
+      {
+       "span": [
+        0,
+        137
+       ],
+       "order": 1271,
+       "row": 1271,
+       "galar_frame": 6380,
+       "phrase": "irregular vascular patterns"
+      }
+     ],
+     "cited_orders": [
+      313,
+      828,
+      1271
+     ],
+     "confidence": 0.85
+    },
+    {
+     "text": "There is mild erythema present without evidence of ulceration or erosion.",
+     "citations": [
+      {
+       "span": [
+        9,
+        22
+       ],
+       "order": 1248,
+       "row": 1248,
+       "galar_frame": 6265,
+       "phrase": "mild erythema"
+      }
+     ],
+     "cited_orders": [
+      1248
+     ],
+     "confidence": 0.85
+    },
+    {
+     "text": "Foreign bodies are noted embedded in the duodenal mucosa, including a white curved object and a metallic item with a circular pattern, along with visible suture material.",
+     "citations": [
+      {
+       "span": [
+        70,
+        89
+       ],
+       "order": 824,
+       "row": 824,
+       "galar_frame": 4145,
+       "phrase": "white curved object"
+      },
+      {
+       "span": [
+        96,
+        133
+       ],
+       "order": 1859,
+       "row": 1859,
+       "galar_frame": 9320,
+       "phrase": "metallic item with a circular pattern"
+      },
+      {
+       "span": [
+        146,
+        169
+       ],
+       "order": 319,
+       "row": 319,
+       "galar_frame": 1620,
+       "phrase": "visible suture material"
+      }
+     ],
+     "cited_orders": [
+      319,
+      824,
+      1859
+     ],
+     "confidence": 0.95
+    }
+   ],
+   "observation_orders": [
+    313,
+    319,
+    824,
+    825,
+    828,
+    831,
+    1007,
+    1248,
+    1259,
+    1271,
+    1857,
+    1859,
+    1862
+   ]
+  }
+ ],
+ "impression": "Findings are consistent with severe esophagitis with ulceration and presence of a foreign body in the esophagus, extensive gastric ulceration with mucosal necrosis and foreign material, and duodenitis with embedded foreign bodies and mucosal erythema.",
+ "recommendation": "Urgent endoscopic evaluation with removal of foreign bodies is recommended, along with biopsy of ulcerated and inflamed mucosa to assess for infection or malignancy. Initiation of proton pump inhibitor therapy and close clinical monitoring for complications such as bleeding or perforation is advised. Early review is warranted if symptoms worsen or signs of obstruction or bleeding develop."
+}

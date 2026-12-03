@@ -1,0 +1,97 @@
+2026-11-19 11:12:48,091 INFO    run: run v21p2982_gpt-4.1-mini_galar_blurp10: {'video': 21, 'model': 'gpt-4.1-mini', 'backend': 'batch', 'vocab': 'galar', 'run_name': 'v21p2982_gpt-4.1-mini_galar_blurp10', 'until': None, 'blur': 'p10', 'max_rows': 2982, 'analysis_backend': None}
+2026-11-19 11:13:03,704 INFO    stages: extract: 1000/2982
+2026-11-19 11:13:19,719 INFO    stages: extract: 2000/2982
+2026-11-19 11:13:35,791 INFO    run: stage extract done {'frames': 2982}
+2026-11-19 11:13:35,815 INFO    run: stage preprocess done {'sampled': 2982, 'blurry': 299, 'redundant': 1089, 'kept': 1594, 'blur_mode': 'p10', 'blur_threshold': 21.21601619720459}
+2026-11-19 11:13:44,471 INFO    vlm: segment: shard 0 (11.0 MB) -> batch batch_6afe890b99b081908e162da408c11622
+2026-11-19 11:13:45,369 INFO    vlm: segment: batch batch_6afe890b99b081908e162da408c11622 validating BatchRequestCounts(completed=0, failed=0, total=0)
+2026-11-19 11:14:15,780 INFO    vlm: segment: batch batch_6afe890b99b081908e162da408c11622 in_progress BatchRequestCounts(completed=0, failed=0, total=267)
+2026-11-19 11:14:46,139 INFO    vlm: segment: batch batch_6afe890b99b081908e162da408c11622 in_progress BatchRequestCounts(completed=263, failed=0, total=267)
+2026-11-19 11:15:16,490 INFO    vlm: segment: batch batch_6afe890b99b081908e162da408c11622 in_progress BatchRequestCounts(completed=263, failed=0, total=267)
+2026-11-19 11:15:46,869 INFO    vlm: segment: batch batch_6afe890b99b081908e162da408c11622 in_progress BatchRequestCounts(completed=263, failed=0, total=267)
+2026-11-19 11:16:17,269 INFO    vlm: segment: batch batch_6afe890b99b081908e162da408c11622 in_progress BatchRequestCounts(completed=263, failed=0, total=267)
+2026-11-19 11:16:47,650 INFO    vlm: segment: batch batch_6afe890b99b081908e162da408c11622 in_progress BatchRequestCounts(completed=263, failed=0, total=267)
+2026-11-19 11:17:18,026 INFO    vlm: segment: batch batch_6afe890b99b081908e162da408c11622 in_progress BatchRequestCounts(completed=263, failed=0, total=267)
+2026-11-19 11:17:48,424 INFO    vlm: segment: batch batch_6afe890b99b081908e162da408c11622 in_progress BatchRequestCounts(completed=263, failed=0, total=267)
+2026-11-19 11:18:18,784 INFO    vlm: segment: batch batch_6afe890b99b081908e162da408c11622 in_progress BatchRequestCounts(completed=263, failed=0, total=267)
+2026-11-19 11:18:49,748 INFO    vlm: segment: batch batch_6afe890b99b081908e162da408c11622 in_progress BatchRequestCounts(completed=263, failed=0, total=267)
+2026-11-19 11:19:20,084 INFO    vlm: segment: batch batch_6afe890b99b081908e162da408c11622 in_progress BatchRequestCounts(completed=263, failed=0, total=267)
+2026-11-19 11:19:50,489 INFO    vlm: segment: batch batch_6afe890b99b081908e162da408c11622 in_progress BatchRequestCounts(completed=263, failed=0, total=267)
+2026-11-19 11:20:20,870 INFO    vlm: segment: batch batch_6afe890b99b081908e162da408c11622 in_progress BatchRequestCounts(completed=263, failed=0, total=267)
+2026-11-19 11:20:51,258 INFO    vlm: segment: batch batch_6afe890b99b081908e162da408c11622 in_progress BatchRequestCounts(completed=263, failed=0, total=267)
+2026-11-19 11:21:21,620 INFO    vlm: segment: batch batch_6afe890b99b081908e162da408c11622 in_progress BatchRequestCounts(completed=263, failed=0, total=267)
+2026-11-19 11:21:52,055 INFO    vlm: segment: batch batch_6afe890b99b081908e162da408c11622 in_progress BatchRequestCounts(completed=263, failed=0, total=267)
+2026-11-19 11:22:22,430 INFO    vlm: segment: batch batch_6afe890b99b081908e162da408c11622 in_progress BatchRequestCounts(completed=263, failed=0, total=267)
+2026-11-19 11:22:52,804 INFO    vlm: segment: batch batch_6afe890b99b081908e162da408c11622 in_progress BatchRequestCounts(completed=263, failed=0, total=267)
+2026-11-19 11:23:23,193 INFO    vlm: segment: batch batch_6afe890b99b081908e162da408c11622 in_progress BatchRequestCounts(completed=263, failed=0, total=267)
+2026-11-19 11:23:53,596 INFO    vlm: segment: batch batch_6afe890b99b081908e162da408c11622 in_progress BatchRequestCounts(completed=263, failed=0, total=267)
+2026-11-19 11:24:23,972 INFO    vlm: segment: batch batch_6afe890b99b081908e162da408c11622 in_progress BatchRequestCounts(completed=263, failed=0, total=267)
+2026-11-19 11:24:54,345 INFO    vlm: segment: batch batch_6afe890b99b081908e162da408c11622 in_progress BatchRequestCounts(completed=263, failed=0, total=267)
+2026-11-19 11:25:24,734 INFO    vlm: segment: batch batch_6afe890b99b081908e162da408c11622 in_progress BatchRequestCounts(completed=263, failed=0, total=267)
+2026-11-19 11:25:55,082 INFO    vlm: segment: batch batch_6afe890b99b081908e162da408c11622 in_progress BatchRequestCounts(completed=263, failed=0, total=267)
+2026-11-19 11:26:25,476 INFO    vlm: segment: batch batch_6afe890b99b081908e162da408c11622 in_progress BatchRequestCounts(completed=263, failed=0, total=267)
+2026-11-19 11:26:55,860 INFO    vlm: segment: batch batch_6afe890b99b081908e162da408c11622 in_progress BatchRequestCounts(completed=263, failed=0, total=267)
+2026-11-19 11:27:26,274 INFO    vlm: segment: batch batch_6afe890b99b081908e162da408c11622 in_progress BatchRequestCounts(completed=263, failed=0, total=267)
+2026-11-19 11:27:56,653 INFO    vlm: segment: batch batch_6afe890b99b081908e162da408c11622 in_progress BatchRequestCounts(completed=263, failed=0, total=267)
+2026-11-19 11:28:27,020 INFO    vlm: segment: batch batch_6afe890b99b081908e162da408c11622 in_progress BatchRequestCounts(completed=263, failed=0, total=267)
+2026-11-19 11:28:57,392 INFO    vlm: segment: batch batch_6afe890b99b081908e162da408c11622 in_progress BatchRequestCounts(completed=263, failed=0, total=267)
+2026-11-19 11:29:27,793 INFO    vlm: segment: batch batch_6afe890b99b081908e162da408c11622 in_progress BatchRequestCounts(completed=263, failed=0, total=267)
+2026-11-19 11:29:58,898 INFO    vlm: segment: batch batch_6afe890b99b081908e162da408c11622 in_progress BatchRequestCounts(completed=263, failed=0, total=267)
+2026-11-19 11:30:29,289 INFO    vlm: segment: batch batch_6afe890b99b081908e162da408c11622 in_progress BatchRequestCounts(completed=263, failed=0, total=267)
+2026-11-19 11:30:59,678 INFO    vlm: segment: batch batch_6afe890b99b081908e162da408c11622 in_progress BatchRequestCounts(completed=263, failed=0, total=267)
+2026-11-19 11:31:30,051 INFO    vlm: segment: batch batch_6afe890b99b081908e162da408c11622 in_progress BatchRequestCounts(completed=263, failed=0, total=267)
+2026-11-19 11:32:00,432 INFO    vlm: segment: batch batch_6afe890b99b081908e162da408c11622 in_progress BatchRequestCounts(completed=263, failed=0, total=267)
+2026-11-19 11:32:30,847 INFO    vlm: segment: batch batch_6afe890b99b081908e162da408c11622 in_progress BatchRequestCounts(completed=263, failed=0, total=267)
+2026-11-19 11:33:01,292 INFO    vlm: segment: batch batch_6afe890b99b081908e162da408c11622 in_progress BatchRequestCounts(completed=263, failed=0, total=267)
+2026-11-19 11:33:31,720 INFO    vlm: segment: batch batch_6afe890b99b081908e162da408c11622 in_progress BatchRequestCounts(completed=263, failed=0, total=267)
+2026-11-19 11:34:02,091 INFO    vlm: segment: batch batch_6afe890b99b081908e162da408c11622 in_progress BatchRequestCounts(completed=263, failed=0, total=267)
+2026-11-19 11:34:32,476 INFO    vlm: segment: batch batch_6afe890b99b081908e162da408c11622 in_progress BatchRequestCounts(completed=263, failed=0, total=267)
+2026-11-19 11:35:02,873 INFO    vlm: segment: batch batch_6afe890b99b081908e162da408c11622 in_progress BatchRequestCounts(completed=263, failed=0, total=267)
+2026-11-19 11:35:33,258 INFO    vlm: segment: batch batch_6afe890b99b081908e162da408c11622 in_progress BatchRequestCounts(completed=263, failed=0, total=267)
+2026-11-19 11:36:04,231 INFO    vlm: segment: batch batch_6afe890b99b081908e162da408c11622 in_progress BatchRequestCounts(completed=263, failed=0, total=267)
+2026-11-19 11:36:34,626 INFO    vlm: segment: batch batch_6afe890b99b081908e162da408c11622 in_progress BatchRequestCounts(completed=263, failed=0, total=267)
+2026-11-19 11:37:05,023 INFO    vlm: segment: batch batch_6afe890b99b081908e162da408c11622 in_progress BatchRequestCounts(completed=263, failed=0, total=267)
+2026-11-19 11:37:35,423 INFO    vlm: segment: batch batch_6afe890b99b081908e162da408c11622 in_progress BatchRequestCounts(completed=263, failed=0, total=267)
+2026-11-19 11:38:05,819 INFO    vlm: segment: batch batch_6afe890b99b081908e162da408c11622 in_progress BatchRequestCounts(completed=263, failed=0, total=267)
+2026-11-19 11:38:36,228 INFO    vlm: segment: batch batch_6afe890b99b081908e162da408c11622 in_progress BatchRequestCounts(completed=263, failed=0, total=267)
+2026-11-19 11:39:06,620 INFO    vlm: segment: batch batch_6afe890b99b081908e162da408c11622 in_progress BatchRequestCounts(completed=263, failed=0, total=267)
+2026-11-19 11:39:37,030 INFO    vlm: segment: batch batch_6afe890b99b081908e162da408c11622 in_progress BatchRequestCounts(completed=263, failed=0, total=267)
+2026-11-19 11:40:07,428 INFO    vlm: segment: batch batch_6afe890b99b081908e162da408c11622 in_progress BatchRequestCounts(completed=263, failed=0, total=267)
+2026-11-19 11:40:37,826 INFO    vlm: segment: batch batch_6afe890b99b081908e162da408c11622 in_progress BatchRequestCounts(completed=263, failed=0, total=267)
+2026-11-19 11:41:08,279 INFO    vlm: segment: batch batch_6afe890b99b081908e162da408c11622 in_progress BatchRequestCounts(completed=263, failed=0, total=267)
+2026-11-19 11:41:38,771 INFO    vlm: segment: batch batch_6afe890b99b081908e162da408c11622 in_progress BatchRequestCounts(completed=263, failed=0, total=267)
+2026-11-19 11:42:09,142 INFO    vlm: segment: batch batch_6afe890b99b081908e162da408c11622 in_progress BatchRequestCounts(completed=263, failed=0, total=267)
+2026-11-19 11:42:39,496 INFO    vlm: segment: batch batch_6afe890b99b081908e162da408c11622 in_progress BatchRequestCounts(completed=263, failed=0, total=267)
+2026-11-19 11:43:09,858 INFO    vlm: segment: batch batch_6afe890b99b081908e162da408c11622 in_progress BatchRequestCounts(completed=263, failed=0, total=267)
+2026-11-19 11:43:40,229 INFO    vlm: segment: batch batch_6afe890b99b081908e162da408c11622 in_progress BatchRequestCounts(completed=263, failed=0, total=267)
+2026-11-19 11:44:10,643 INFO    vlm: segment: batch batch_6afe890b99b081908e162da408c11622 in_progress BatchRequestCounts(completed=263, failed=0, total=267)
+2026-11-19 11:44:41,023 INFO    vlm: segment: batch batch_6afe890b99b081908e162da408c11622 in_progress BatchRequestCounts(completed=263, failed=0, total=267)
+2026-11-19 11:45:11,407 INFO    vlm: segment: batch batch_6afe890b99b081908e162da408c11622 in_progress BatchRequestCounts(completed=263, failed=0, total=267)
+2026-11-19 11:45:41,799 INFO    vlm: segment: batch batch_6afe890b99b081908e162da408c11622 in_progress BatchRequestCounts(completed=263, failed=0, total=267)
+2026-11-19 13:14:29,077 INFO    run: run v21p2982_gpt-4.1-mini_galar_blurp10: {'video': 21, 'model': 'gpt-4.1-mini', 'backend': 'batch', 'vocab': 'galar', 'run_name': 'v21p2982_gpt-4.1-mini_galar_blurp10', 'until': None, 'blur': 'p10', 'max_rows': 2982, 'analysis_backend': 'online'}
+2026-11-19 13:14:29,305 INFO    vlm: segment: resuming 1 batch(es) from batch_state_segment.json
+2026-11-19 13:14:29,906 INFO    vlm: segment: batch batch_6afe890b99b081908e162da408c11622 completed (BatchRequestCounts(completed=267, failed=0, total=267))
+2026-11-19 13:14:31,998 INFO    vlm: segment: 267 calls, 0 failed, 157263+3523 tokens, $0.0343
+2026-11-19 13:14:32,077 INFO    run: stage segment done {'anchors': 267, 'segments': 35}
+2026-11-19 13:14:50,555 INFO    vlm: analyse: 100/1594 online calls done
+2026-11-19 13:15:06,153 INFO    vlm: analyse: 200/1594 online calls done
+2026-11-19 13:15:19,870 INFO    vlm: analyse: 300/1594 online calls done
+2026-11-19 13:15:33,470 INFO    vlm: analyse: 400/1594 online calls done
+2026-11-19 13:15:48,184 INFO    vlm: analyse: 500/1594 online calls done
+2026-11-19 13:16:02,281 INFO    vlm: analyse: 600/1594 online calls done
+2026-11-19 13:16:16,071 INFO    vlm: analyse: 700/1594 online calls done
+2026-11-19 13:16:30,223 INFO    vlm: analyse: 800/1594 online calls done
+2026-11-19 13:16:43,595 INFO    vlm: analyse: 900/1594 online calls done
+2026-11-19 13:16:57,414 INFO    vlm: analyse: 1000/1594 online calls done
+2026-11-19 13:17:11,923 INFO    vlm: analyse: 1100/1594 online calls done
+2026-11-19 13:17:26,611 INFO    vlm: analyse: 1200/1594 online calls done
+2026-11-19 13:17:40,551 INFO    vlm: analyse: 1300/1594 online calls done
+2026-11-19 13:17:54,375 INFO    vlm: analyse: 1400/1594 online calls done
+2026-11-19 13:18:08,112 INFO    vlm: analyse: 1500/1594 online calls done
+2026-11-19 13:18:22,101 INFO    vlm: analyse: 1594 calls, 0 failed, 1028660+51266 tokens, $0.4935
+2026-11-19 13:18:22,144 INFO    run: stage analyse done {'analysed': 1594, 'failed': 0}
+2026-11-19 13:18:26,050 INFO    vlm: report: 5 calls, 0 failed, 2346+1039 tokens, $0.0026
+2026-11-19 13:18:26,089 INFO    run: stage report done {'sections': 5, 'flagged_per_landmark': {'esophagus': 7, 'stomach': 516, 'duodenum': 39, 'ileum': 2, 'cecum': 23}, 'observations_used': {'esophagus': 7, 'stomach': 15, 'duodenum': 15, 'ileum': 2, 'cecum': 15}}
+2026-11-19 13:18:29,114 INFO    vlm: summary: 1 calls, 0 failed, 583+217 tokens, $0.0006
+2026-11-19 13:18:29,241 INFO    run: stage summary done {'impression_chars': 360}
+2026-11-19 13:18:29,241 INFO    run: finished in 240.2 s; cost so far $0.5309

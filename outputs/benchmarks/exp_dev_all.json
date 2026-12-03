@@ -1,0 +1,134 @@
+[
+ {
+  "name": "vid31|v1",
+  "run": "v31p1200_galarml_v1"
+ },
+ {
+  "name": "vid31|v1+cp+plaus",
+  "run": "v31p1200_galarml_v1",
+  "post": {
+   "anatomy": "colour_cp",
+   "section_plausible": true
+  }
+ },
+ {
+  "name": "vid31|names",
+  "run": "v31p1200_galarml_names"
+ },
+ {
+  "name": "vid31|names+cp+plaus",
+  "run": "v31p1200_galarml_names",
+  "post": {
+   "anatomy": "colour_cp",
+   "section_plausible": true
+  }
+ },
+ {
+  "name": "vid31|report",
+  "run": "v31p1200_galarml_report"
+ },
+ {
+  "name": "vid31|report+cp+plaus",
+  "run": "v31p1200_galarml_report",
+  "post": {
+   "anatomy": "colour_cp",
+   "section_plausible": true
+  }
+ },
+ {
+  "name": "vid31|v2",
+  "run": "v31p1200_galarml_v2"
+ },
+ {
+  "name": "vid31|v2+cp+plaus",
+  "run": "v31p1200_galarml_v2",
+  "post": {
+   "anatomy": "colour_cp",
+   "section_plausible": true
+  }
+ },
+ {
+  "name": "vid31|v2+fewshot",
+  "run": "v31p1200_galarml_v2fsE1"
+ },
+ {
+  "name": "vid31|v2+fewshot+cp+plaus",
+  "run": "v31p1200_galarml_v2fsE1",
+  "post": {
+   "anatomy": "colour_cp",
+   "section_plausible": true
+  }
+ },
+ {
+  "name": "vid31|v2+cp+plaus+verify41",
+  "run": "v31p1200_galarml_v2",
+  "post": {
+   "anatomy": "colour_cp",
+   "section_plausible": true,
+   "verifier": "v31p1200_galarml_v2_verify_gpt-4.1_c1"
+  },
+  "extra_runs": [
+   "v31p1200_galarml_v2_verify_gpt-4.1_c1"
+  ]
+ },
+ {
+  "name": "vid1|v1",
+  "run": "v1p1200_galarml_v1"
+ },
+ {
+  "name": "vid1|v1+cp+plaus",
+  "run": "v1p1200_galarml_v1",
+  "post": {
+   "anatomy": "colour_cp",
+   "section_plausible": true
+  }
+ },
+ {
+  "name": "vid1|names",
+  "run": "v1p1200_galarml_names"
+ },
+ {
+  "name": "vid1|names+cp+plaus",
+  "run": "v1p1200_galarml_names",
+  "post": {
+   "anatomy": "colour_cp",
+   "section_plausible": true
+  }
+ },
+ {
+  "name": "vid1|report",
+  "run": "v1p1200_galarml_report"
+ },
+ {
+  "name": "vid1|report+cp+plaus",
+  "run": "v1p1200_galarml_report",
+  "post": {
+   "anatomy": "colour_cp",
+   "section_plausible": true
+  }
+ },
+ {
+  "name": "vid1|v2",
+  "run": "v1p1200_galarml_v2"
+ },
+ {
+  "name": "vid1|v2+cp+plaus",
+  "run": "v1p1200_galarml_v2",
+  "post": {
+   "anatomy": "colour_cp",
+   "section_plausible": true
+  }
+ },
+ {
+  "name": "vid1|v2+fewshot",
+  "run": "v1p1200_galarml_v2fsE31"
+ },
+ {
+  "name": "vid1|v2+fewshot+cp+plaus",
+  "run": "v1p1200_galarml_v2fsE31",
+  "post": {
+   "anatomy": "colour_cp",
+   "section_plausible": true
+  }
+ }
+]

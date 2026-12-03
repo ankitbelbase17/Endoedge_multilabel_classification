@@ -1,0 +1,26 @@
+{
+ "summary": "gpt-4.1-mini, run through the endostudio pipeline on the first 2,982 stored frames of Galar video 21 (mouth to proximal small bowel; 7 GT lesion events: 3 erosion, 3 luminal-blood, 1 lymphangiectasia), does not produce a usable report. With the repo blur gate (A) every GT lesion frame is discarded before the model sees it. With the label-free p10 gate (B) all 7 events reach the model and 6 are flagged abnormal, but none with the right finding type, no bleeding sign is named anywhere in the report, and 99% of flagged frames are false alarms. Both impressions centre on foreign bodies that are not in the ground truth and recommend urgent endoscopic removal.",
+ "backend_note": "Segmentation went through the OpenAI Batch API; frame analysis, report and summary used direct (online) calls with identical request bodies, after the background batch job was stopped by the host for low memory.",
+ "findings": [
+  "<b>The blur gate decides everything downstream (A vs B).</b> Threshold 60 keeps 24% of frames and 0 of 7 GT events, so every event metric for A is 0. The p10 gate (threshold 21.2) keeps 53% and all 7 events. Any later model comparison must use p10 or the comparison measures the gate, not the model.",
+ "<b>Detection without recognition.</b> In B, 6/7 events are flagged abnormal (86%) but 0/7 with the correct finding type: erosions were called erythema or foreign body, blood was called erythema or erosion, lymphangiectasia was called erythema/erosion. The 'erosion' that does appear in both reports is supported by non-GT frames (rows 2-4 in A).",
+ "<b>P2 findings are missed.</b> Luminal blood in 3 small-bowel episodes (the only P2 findings in these frames) is not named in either report or impression: P2 study recall 0% for both variants. The 22 frames B labelled 'blood' are elsewhere.",
+ "<b>False-alarm burden is the dominant failure.</b> B flags 587 of 1,594 kept frames (364 per 1,000) and 581 of them have no GT pathology; A flags 183, all false. The 15-observation cap then discards 533 (B) / 143 (A) flagged frames, so what reaches the report writer is mostly noise. Citation precision (any pathology) is 5.6% (B) and 0% (A).",
+ "<b>Hallucinated, clinically consequential findings.</b> 'Foreign body' is predicted on 162 (B) / 55 (A) frames; inspected examples are mucus strands with specular highlights and a fibre near the mouth. Both impressions are built around foreign bodies, ulcers and esophagitis that are absent from the GT, and both recommend urgent endoscopic foreign-body removal. Study-level precision is 17% (A) and 13% (B).",
+ "<b>Anatomy is wrong for most of the recording.</b> Frame-level section accuracy is 9% (A) and 26% (B). The model labels most small-bowel frames as stomach (B: 1,320 of 1,594 kept frames called stomach vs 245 GT), alternates between stomach, esophagus and small bowel (16 / 35 segment runs vs 4 GT sections), and B places 34 frames in the cecum although no colon is in these frames (its first cecum frame precedes the small bowel, so predicted small-bowel transit is invalid). Gastric transit is under-estimated (162 / 332 predicted vs 743 GT rows).",
+ "<b>Cost and validity are not the problem.</b> 100% schema-valid responses at every stage, no failed calls; $0.24 (A) and $0.53 (B) for 2,982 frames."
+ ],
+ "caveats": [
+  "Partial video: 2,982 of 7,478 labelled stored frames (40%), stopped by low disk/memory. The 16-episode polyp cluster and the colon are outside these frames, so this run covers 7 of the video's 31 GT events and cannot test polyp, colon or completeness reporting.",
+  "One video, one model, one seed (temperature 0): numbers are a smoke test of the pipeline and metrics, not an estimate of model performance. Confidence intervals are meaningless at n = 7 events.",
+  "Report text is mapped to Galar categories with a fixed lexicon and negation rule; a finding phrased outside the lexicon is not counted. Section-level scores depend on the model's own (often wrong) landmark headings.",
+  "Galar annotates 15 pathologies per frame. Findings outside that list (e.g. mucus, residue) and the recommendation are not scored; 'not in GT' means 'not annotated in these frames'.",
+  "gpt-4.1-mini replaces the deprecated repo default gpt-4.1-nano with the same call shape; results for nano may differ.",
+  "The p10 threshold is per-video and label-free; it was not tuned on GT."
+ ],
+ "next": [
+  "Run base and fine-tuned Qwen3-VL-8B on exactly these 2,982 frames with the p10 gate (frames.json fixes the kept set), so all three models are compared on identical inputs.",
+  "If disk allows, finish video 21 (polyp cluster, colon) or pick a test-split video that fits in the remaining space.",
+  "Report P2 study recall, P2 event 'cited' recall, false alarms per 1,000 kept frames and section accuracy as the headline numbers for the model comparison: they are the ones that separate a usable report from an unusable one here."
+ ]
+}

@@ -1,0 +1,4 @@
+label,category,tier,section,start_frame,end_frame,n_pos,kept,kept_or_represented,flagged_any,flagged_type,flagged_via_rep,observed,cited,first_flag_offset
+erosion,erosion,P1,stomach,325,330,2,False,False,False,False,False,False,False,
+erosion,erosion,P1,stomach,360,360,1,False,False,False,False,False,False,False,
+erosion,erosion,P1,stomach,855,865,3,False,False,False,False,False,False,False,

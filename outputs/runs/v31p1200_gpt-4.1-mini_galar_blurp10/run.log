@@ -1,0 +1,6 @@
+2026-11-19 16:01:58,665 INFO    run: run v31p1200_gpt-4.1-mini_galar_blurp10: {'video': 31, 'model': 'gpt-4.1-mini', 'backend': 'batch', 'vocab': 'galar', 'run_name': 'v31p1200_gpt-4.1-mini_galar_blurp10', 'until': 'preprocess', 'blur': 'p10', 'max_rows': 1200, 'analysis_backend': None}
+2026-11-19 16:02:08,600 INFO    stages: extract: 1000/1200
+2026-11-19 16:02:10,819 INFO    run: stage extract done {'frames': 1200}
+2026-11-19 16:02:10,829 INFO    run: stage preprocess done {'sampled': 1200, 'blurry': 120, 'redundant': 735, 'kept': 345, 'blur_mode': 'p10', 'blur_threshold': 14.960969352722168}
+2026-11-19 16:02:10,829 INFO    run: stopping before segment (--until preprocess)
+2026-11-19 16:02:10,834 INFO    run: finished in 12.2 s; cost so far $0.0000

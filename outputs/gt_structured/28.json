@@ -1,0 +1,187 @@
+{
+ "video": 28,
+ "system": "PillCam SB3",
+ "split": "trainval",
+ "n_frames": 12016,
+ "event_gap_rows": 3,
+ "sections_visited": [
+  "mouth",
+  "esophagus",
+  "stomach",
+  "small intestine",
+  "colon"
+ ],
+ "reached_colon": true,
+ "transit_rows": {
+  "gastric": 90,
+  "small_bowel": 9354
+ },
+ "landmarks_first_frame": {
+  "z-line": null,
+  "pylorus": 520,
+  "ampulla of vater": 15900,
+  "ileocecal valve": 47340
+ },
+ "findings_by_section": {
+  "stomach": [
+   {
+    "label": "lymphangioectasis",
+    "saurin": "P0",
+    "repo_finding_type": "other",
+    "n_events": 12,
+    "n_pos_frames": 2207,
+    "frames": [
+     [
+      2670,
+      3725
+     ],
+     [
+      3800,
+      6075
+     ],
+     [
+      6190,
+      6615
+     ],
+     [
+      6665,
+      7100
+     ],
+     [
+      7155,
+      7355
+     ],
+     [
+      8445,
+      12135
+     ],
+     [
+      12280,
+      12575
+     ],
+     [
+      12750,
+      12820
+     ],
+     [
+      12895,
+      14745
+     ],
+     [
+      14880,
+      15110
+     ],
+     [
+      15135,
+      15465
+     ],
+     [
+      15495,
+      15640
+     ]
+    ]
+   },
+   {
+    "label": "erythema",
+    "saurin": "P1",
+    "repo_finding_type": "erythema",
+    "n_events": 4,
+    "n_pos_frames": 46,
+    "frames": [
+     [
+      14750,
+      14775
+     ],
+     [
+      14960,
+      15030
+     ],
+     [
+      15275,
+      15335
+     ],
+     [
+      15585,
+      15640
+     ]
+    ]
+   }
+  ],
+  "small intestine": [
+   {
+    "label": "polyp",
+    "saurin": "P2",
+    "repo_finding_type": "polyp",
+    "n_events": 4,
+    "n_pos_frames": 64,
+    "frames": [
+     [
+      17205,
+      17310
+     ],
+     [
+      47010,
+      47065
+     ],
+     [
+      47185,
+      47310
+     ],
+     [
+      47400,
+      47415
+     ]
+    ]
+   },
+   {
+    "label": "erosion",
+    "saurin": "P1",
+    "repo_finding_type": "erosion",
+    "n_events": 1,
+    "n_pos_frames": 6,
+    "frames": [
+     [
+      25465,
+      25490
+     ]
+    ]
+   }
+  ],
+  "colon": [
+   {
+    "label": "polyp",
+    "saurin": "P2",
+    "repo_finding_type": "polyp",
+    "n_events": 1,
+    "n_pos_frames": 1,
+    "frames": [
+     [
+      47465,
+      47465
+     ]
+    ]
+   },
+   {
+    "label": "angiectasia",
+    "saurin": "P2",
+    "repo_finding_type": "other",
+    "n_events": 1,
+    "n_pos_frames": 18,
+    "frames": [
+     [
+      53535,
+      53620
+     ]
+    ]
+   }
+  ]
+ },
+ "study_labels": [
+  "angiectasia",
+  "erosion",
+  "erythema",
+  "lymphangioectasis",
+  "polyp"
+ ],
+ "study_saurin_max": "P2"
+}

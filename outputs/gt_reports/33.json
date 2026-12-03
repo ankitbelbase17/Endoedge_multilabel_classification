@@ -1,0 +1,41 @@
+{
+ "video": 33,
+ "sections": [
+  {
+   "section": "small intestine",
+   "repo_segments": [
+    "duodenum",
+    "jejunum",
+    "ileum"
+   ],
+   "lines": [
+    "Hematin (digested blood) in 3 episodes (frames 14,165-19,275; 20 positive frames; Saurin P2).",
+    "Erythema in 5 episodes (frames 16,805-32,810; 21 positive frames; Saurin P1).",
+    "Lymphangiectasia in 11 episodes (frames 22,095-45,830; 85 positive frames; Saurin P0)."
+   ]
+  },
+  {
+   "section": "colon",
+   "repo_segments": [
+    "cecum",
+    "ascending_colon",
+    "transverse_colon",
+    "descending_colon",
+    "sigmoid_colon",
+    "rectum"
+   ],
+   "lines": [
+    "Erosion in 1 episode (frames 55,110-55,285; 36 positive frames; Saurin P1)."
+   ]
+  }
+ ],
+ "impression": "Findings by bleeding potential - P2: hematin (small intestine); P1: erosion (colon), erythema (small intestine); P0: lymphangioectasis (small intestine). Complete study: capsule reached the colon. Gastric transit 1,901 frames (14.3% of recording); small-bowel transit 8,873 frames (66.7%).",
+ "recommendation": "",
+ "study_labels": [
+  "erosion",
+  "erythema",
+  "hematin",
+  "lymphangioectasis"
+ ],
+ "study_saurin_max": "P2"
+}

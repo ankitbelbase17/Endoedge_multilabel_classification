@@ -1,0 +1,204 @@
+{
+ "video": 16,
+ "system": "PillCam SB3",
+ "split": "trainval",
+ "n_frames": 17451,
+ "event_gap_rows": 3,
+ "sections_visited": [
+  "mouth",
+  "esophagus",
+  "stomach",
+  "small intestine",
+  "colon"
+ ],
+ "reached_colon": true,
+ "transit_rows": {
+  "gastric": 433,
+  "small_bowel": 13994
+ },
+ "landmarks_first_frame": {
+  "z-line": 265,
+  "pylorus": 2440,
+  "ampulla of vater": null,
+  "ileocecal valve": 72415
+ },
+ "findings_by_section": {
+  "small intestine": [
+   {
+    "label": "lymphangioectasis",
+    "saurin": "P0",
+    "repo_finding_type": "other",
+    "n_events": 24,
+    "n_pos_frames": 150,
+    "frames": [
+     [
+      3440,
+      3475
+     ],
+     [
+      4150,
+      4230
+     ],
+     [
+      4295,
+      4320
+     ],
+     [
+      7430,
+      7445
+     ],
+     [
+      9370,
+      9385
+     ],
+     [
+      9495,
+      9535
+     ],
+     [
+      9630,
+      9630
+     ],
+     [
+      9665,
+      9735
+     ],
+     [
+      10755,
+      10850
+     ],
+     [
+      10895,
+      10905
+     ],
+     [
+      11000,
+      11000
+     ],
+     [
+      11245,
+      11285
+     ],
+     [
+      11655,
+      11675
+     ],
+     [
+      11720,
+      11730
+     ],
+     [
+      24995,
+      25080
+     ],
+     [
+      25120,
+      25130
+     ],
+     [
+      25165,
+      25185
+     ],
+     [
+      25220,
+      25235
+     ],
+     [
+      30670,
+      30680
+     ],
+     [
+      31530,
+      31555
+     ],
+     [
+      31600,
+      31605
+     ],
+     [
+      31750,
+      31775
+     ],
+     [
+      34220,
+      34245
+     ],
+     [
+      34345,
+      34390
+     ]
+    ]
+   }
+  ],
+  "colon": [
+   {
+    "label": "erythema",
+    "saurin": "P1",
+    "repo_finding_type": "erythema",
+    "n_events": 8,
+    "n_pos_frames": 247,
+    "frames": [
+     [
+      76515,
+      76525
+     ],
+     [
+      81420,
+      81425
+     ],
+     [
+      81520,
+      82190
+     ],
+     [
+      82290,
+      82530
+     ],
+     [
+      83240,
+      83285
+     ],
+     [
+      83400,
+      83400
+     ],
+     [
+      85140,
+      85325
+     ],
+     [
+      85390,
+      85465
+     ]
+    ]
+   },
+   {
+    "label": "angiectasia",
+    "saurin": "P2",
+    "repo_finding_type": "other",
+    "n_events": 3,
+    "n_pos_frames": 964,
+    "frames": [
+     [
+      76530,
+      76610
+     ],
+     [
+      76755,
+      81480
+     ],
+     [
+      85470,
+      85470
+     ]
+    ]
+   }
+  ]
+ },
+ "study_labels": [
+  "angiectasia",
+  "erythema",
+  "lymphangioectasis"
+ ],
+ "study_saurin_max": "P2"
+}

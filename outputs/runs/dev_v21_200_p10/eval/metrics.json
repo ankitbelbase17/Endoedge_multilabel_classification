@@ -1,0 +1,503 @@
+{
+ "video": 21,
+ "model": "gpt-4.1-mini",
+ "vocab": "galar",
+ "blur": "p10",
+ "n_frames": 200,
+ "n_kept": 82,
+ "preprocess": {
+  "sampled": 200,
+  "blurry": 20,
+  "redundant": 98,
+  "kept": 82,
+  "blur_mode": "p10",
+  "blur_threshold": 18.71009464263916
+ },
+ "R1_anatomy": {
+  "frame_section_accuracy": 0.6463414634146342,
+  "section_macro_f1_gt_sections": 0.49322493224932246,
+  "per_section": {
+   "mouth": {
+    "tp": 0,
+    "fp": 0,
+    "fn": 6,
+    "precision": null,
+    "recall": 0.0,
+    "f1": null,
+    "gt_kept_frames": 6
+   },
+   "esophagus": {
+    "tp": 3,
+    "fp": 3,
+    "fn": 0,
+    "precision": 0.5,
+    "recall": 1.0,
+    "f1": 0.6666666666666666,
+    "gt_kept_frames": 3
+   },
+   "stomach": {
+    "tp": 50,
+    "fp": 0,
+    "fn": 23,
+    "precision": 1.0,
+    "recall": 0.684931506849315,
+    "f1": 0.8130081300813007,
+    "gt_kept_frames": 73
+   },
+   "small intestine": {
+    "tp": 0,
+    "fp": 6,
+    "fn": 0,
+    "precision": 0.0,
+    "recall": null,
+    "f1": null,
+    "gt_kept_frames": 0
+   },
+   "colon": {
+    "tp": 0,
+    "fp": 20,
+    "fn": 0,
+    "precision": 0.0,
+    "recall": null,
+    "f1": null,
+    "gt_kept_frames": 0
+   }
+  },
+  "sections_visited": {
+   "gt": [
+    "mouth",
+    "esophagus",
+    "stomach"
+   ],
+   "pred": [
+    "esophagus",
+    "stomach",
+    "small intestine",
+    "colon"
+   ],
+   "tp": 2,
+   "fp": 2,
+   "fn": 1,
+   "precision": 0.5,
+   "recall": 0.6666666666666666,
+   "f1": 0.5714285714285715
+  },
+  "segment_runs_pred": 8,
+  "segment_sequence_pred": [
+   "colon",
+   "esophagus",
+   "stomach",
+   "colon",
+   "stomach",
+   "small intestine",
+   "colon",
+   "stomach"
+  ],
+  "transitions": {
+   "stomach": {
+    "gt_row": 15,
+    "pred_row": 17,
+    "abs_err_rows": 2,
+    "abs_err_frac": 0.01
+   },
+   "small intestine": {
+    "gt_row": null,
+    "pred_row": 167,
+    "abs_err_rows": null,
+    "abs_err_frac": null
+   },
+   "colon": {
+    "gt_row": null,
+    "pred_row": 0,
+    "abs_err_rows": null,
+    "abs_err_frac": null
+   }
+  },
+  "gtt_rows": {
+   "gt": null,
+   "pred": 150
+  },
+  "sbtt_rows": {
+   "gt": null,
+   "pred": -167
+  },
+  "completeness_reached_colon": {
+   "gt": false,
+   "pred": true
+  },
+  "landmark_counts_pred": {
+   "stomach": 50,
+   "cecum": 20,
+   "esophagus": 6,
+   "ileum": 6
+  }
+ },
+ "R2_findings": {
+  "gt_study_categories": [
+   "erosion"
+  ],
+  "study_level_text": {
+   "tp": 1,
+   "fp": 7,
+   "fn": 0,
+   "precision": 0.125,
+   "recall": 1.0,
+   "f1": 0.2222222222222222,
+   "missed": [],
+   "hallucinated": [
+    "bleeding sign",
+    "erythema",
+    "foreign body",
+    "inflammation",
+    "mass",
+    "polyp",
+    "ulcer"
+   ]
+  },
+  "section_level_text": {
+   "tp": 1,
+   "fp": 11,
+   "fn": 0,
+   "precision": 0.08333333333333333,
+   "recall": 1.0,
+   "f1": 0.15384615384615385,
+   "missed": [],
+   "hallucinated": [
+    "('colon', 'bleeding sign')",
+    "('colon', 'erythema')",
+    "('colon', 'foreign body')",
+    "('colon', 'inflammation')",
+    "('colon', 'polyp')",
+    "('esophagus', 'foreign body')",
+    "('small intestine', 'erythema')",
+    "('small intestine', 'mass')",
+    "('stomach', 'erythema')",
+    "('stomach', 'inflammation')",
+    "('stomach', 'ulcer')"
+   ]
+  },
+  "section_level_structured_citations": {
+   "tp": 1,
+   "fp": 10,
+   "fn": 0,
+   "precision": 0.09090909090909091,
+   "recall": 1.0,
+   "f1": 0.16666666666666669,
+   "missed": [],
+   "hallucinated": [
+    "('colon', 'bleeding sign')",
+    "('colon', 'foreign body')",
+    "('colon', 'inflammation')",
+    "('colon', 'polyp')",
+    "('esophagus', 'foreign body')",
+    "('small intestine', 'erythema')",
+    "('small intestine', 'mass')",
+    "('stomach', 'erythema')",
+    "('stomach', 'foreign body')",
+    "('stomach', 'ulcer')"
+   ]
+  },
+  "p2_study_recall": null,
+  "per_category": {
+   "bleeding sign": {
+    "gt": false,
+    "reported": true,
+    "tier": "P2"
+   },
+   "erosion": {
+    "gt": true,
+    "reported": true,
+    "tier": "P1"
+   },
+   "erythema": {
+    "gt": false,
+    "reported": true,
+    "tier": "P1"
+   },
+   "foreign body": {
+    "gt": false,
+    "reported": true,
+    "tier": "P0"
+   },
+   "inflammation": {
+    "gt": false,
+    "reported": true,
+    "tier": "P1"
+   },
+   "mass": {
+    "gt": false,
+    "reported": true,
+    "tier": "P2"
+   },
+   "polyp": {
+    "gt": false,
+    "reported": true,
+    "tier": "P2"
+   },
+   "ulcer": {
+    "gt": false,
+    "reported": true,
+    "tier": "P2"
+   }
+  },
+  "lines": [
+   {
+    "landmark": "esophagus",
+    "section": "esophagus",
+    "text": "A foreign body with reflective surfaces is lodged in the esophageal mucosa.",
+    "categories": [
+     "foreign body"
+    ],
+    "negated": [],
+    "cited_frames": [
+     100
+    ]
+   },
+   {
+    "landmark": "stomach",
+    "section": "stomach",
+    "text": "The gastric mucosa exhibits multiple ulcers with white exudate and several mucosal erosions.",
+    "categories": [
+     "erosion",
+     "ulcer"
+    ],
+    "negated": [],
+    "cited_frames": [
+     150,
+     155
+    ]
+   },
+   {
+    "landmark": "stomach",
+    "section": "stomach",
+    "text": "There is patchy and diffuse erythema indicating localized and mild inflammation of the gastric lining.",
+    "categories": [
+     "erythema",
+     "inflammation"
+    ],
+    "negated": [],
+    "cited_frames": [
+     120,
+     235
+    ]
+   },
+   {
+    "landmark": "stomach",
+    "section": "stomach",
+    "text": "Clusters of white foreign material are adherent to the gastric mucosa.",
+    "categories": [],
+    "negated": [],
+    "cited_frames": [
+     110
+    ]
+   },
+   {
+    "landmark": "ileum",
+    "section": "small intestine",
+    "text": "The ileal mucosa shows areas of patchy erythema, indicating mild mucosal redness.",
+    "categories": [
+     "erythema"
+    ],
+    "negated": [],
+    "cited_frames": [
+     860
+    ]
+   },
+   {
+    "landmark": "ileum",
+    "section": "small intestine",
+    "text": "Additionally, there is a prominent, raised, dark-colored mass lesion present on the ileal mucosa.",
+    "categories": [
+     "mass"
+    ],
+    "negated": [],
+    "cited_frames": [
+     890
+    ]
+   },
+   {
+    "landmark": "cecum",
+    "section": "colon",
+    "text": "A smooth, rounded sessile polyp is present in the cecal mucosa.",
+    "categories": [
+     "polyp"
+    ],
+    "negated": [],
+    "cited_frames": [
+     25
+    ]
+   },
+   {
+    "landmark": "cecum",
+    "section": "colon",
+    "text": "Multiple areas of white, irregular foreign material and deposits are adherent to the cecal mucosa, some with surrounding erythema suggesting inflammation.",
+    "categories": [
+     "erythema",
+     "inflammation"
+    ],
+    "negated": [],
+    "cited_frames": [
+     315,
+     330,
+     340
+    ]
+   },
+   {
+    "landmark": "cecum",
+    "section": "colon",
+    "text": "A dark elongated foreign body is lodged between mucosal folds, and there is also fecal material and debris adherent to the mucosa, along with a visible area of dark blood.",
+    "categories": [
+     "bleeding sign",
+     "foreign body"
+    ],
+    "negated": [],
+    "cited_frames": [
+     40,
+     375,
+     385
+    ]
+   }
+  ]
+ },
+ "R3_impression": {
+  "categories": [
+   "bleeding sign",
+   "foreign body",
+   "inflammation",
+   "mass",
+   "polyp",
+   "ulcer"
+  ],
+  "tp": 0,
+  "fp": 6,
+  "fn": 1,
+  "precision": 0.0,
+  "recall": 0.0,
+  "f1": 0.0,
+  "missed": [
+   "erosion"
+  ],
+  "hallucinated": [
+   "bleeding sign",
+   "foreign body",
+   "inflammation",
+   "mass",
+   "polyp",
+   "ulcer"
+  ],
+  "p2_recall": null,
+  "text": "The capsule endoscopy reveals a foreign body lodged in the esophagus, multiple gastric ulcers with associated mucosal inflammation, a raised dark mass lesion in the ileum, and a sessile polyp in the cecum accompanied by foreign material and evidence of mucosal inflammation and bleeding.",
+  "recommendation": "Endoscopic retrieval of the esophageal foreign body is advised to prevent further mucosal injury. Gastric ulcers warrant biopsy to exclude malignancy and Helicobacter pylori testing, with initiation of appropriate medical therapy based on results. The ileal mass requires targeted biopsy to determine its nature, and the cecal polyp should be resected and sent for histopathological evaluation. Close clinical follow-up is recommended, with earlier review if symptoms worsen or bleeding persists."
+ },
+ "R4_evidence": {
+  "event_recall": {
+   "all": {
+    "kept": 1.0,
+    "kept_or_represented": 1.0,
+    "flagged_any": 1.0,
+    "flagged_type": 0.0,
+    "flagged_via_rep": 1.0,
+    "observed": 1.0,
+    "cited": 0.6666666666666666,
+    "n_events": 3
+   },
+   "P0": {
+    "kept": null,
+    "kept_or_represented": null,
+    "flagged_any": null,
+    "flagged_type": null,
+    "flagged_via_rep": null,
+    "observed": null,
+    "cited": null,
+    "n_events": 0
+   },
+   "P1": {
+    "kept": 1.0,
+    "kept_or_represented": 1.0,
+    "flagged_any": 1.0,
+    "flagged_type": 0.0,
+    "flagged_via_rep": 1.0,
+    "observed": 1.0,
+    "cited": 0.6666666666666666,
+    "n_events": 3
+   },
+   "P2": {
+    "kept": null,
+    "kept_or_represented": null,
+    "flagged_any": null,
+    "flagged_type": null,
+    "flagged_via_rep": null,
+    "observed": null,
+    "cited": null,
+    "n_events": 0
+   },
+   "P2_lesion_only": {
+    "kept": null,
+    "kept_or_represented": null,
+    "flagged_any": null,
+    "flagged_type": null,
+    "flagged_via_rep": null,
+    "observed": null,
+    "cited": null,
+    "n_events": 0
+   },
+   "label:erosion": {
+    "kept": 1.0,
+    "kept_or_represented": 1.0,
+    "flagged_any": 1.0,
+    "flagged_type": 0.0,
+    "flagged_via_rep": 1.0,
+    "observed": 1.0,
+    "cited": 0.6666666666666666,
+    "n_events": 3
+   }
+  },
+  "flagged_frames": 61,
+  "flag_precision_any": 0.04918032786885246,
+  "flag_precision_type": 0.0,
+  "flag_recall_frames": 1.0,
+  "kept_gt_positive_frames": 3,
+  "false_alarm_frames": 58,
+  "false_alarm_events": 10,
+  "false_alarm_frames_per_1000_kept": 707.3170731707318,
+  "review_reduction_vs_kept": 0.25609756097560976,
+  "review_reduction_vs_all": 0.6950000000000001,
+  "observations_passed_to_writer": 33,
+  "flagged_dropped_by_max_observations": 28,
+  "cited_frames": 15,
+  "citation_precision_any": 0.13333333333333333,
+  "citation_precision_type": 0.0,
+  "median_first_flag_offset_rows": 1.0,
+  "predicted_finding_types": {
+   "foreign_body": 25,
+   "erythema": 13,
+   "ulcer": 10,
+   "erosion": 8,
+   "blood": 2,
+   "polyp": 1,
+   "mass": 1,
+   "inflammation": 1
+  }
+ },
+ "R5_cost": {
+  "schema_valid_rate": {
+   "analyse": 1.0,
+   "report": 1.0,
+   "segment": 1.0,
+   "summary": 1.0
+  },
+  "calls": 102,
+  "prompt_tokens": 63835,
+  "completion_tokens": 4280,
+  "cost_usd": 0.03238,
+  "stage_wall_s": {
+   "extract": 28.315,
+   "preprocess": 0.011,
+   "segment": 3.467,
+   "analyse": 21.893,
+   "report": 5.882,
+   "summary": 4.006
+  },
+  "errors": {}
+ }
+}

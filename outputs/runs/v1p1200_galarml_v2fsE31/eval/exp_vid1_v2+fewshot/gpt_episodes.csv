@@ -1,0 +1,30 @@
+video,label,saurin,bleeding_sign,section,multi_section,start_row,end_row,start_frame,end_frame,span_rows,n_pos_frames,start_t,end_t,matches_gt
+1,ulcer,P2,False,stomach,False,103,103,615,615,1,1,0.00372,0.00372,False
+1,ulcer,P2,False,small intestine,False,1038,1038,5290,5290,1,1,0.03746,0.03746,False
+1,polyp,P2,False,small intestine,False,127,127,735,735,1,1,0.00458,0.00458,False
+1,polyp,P2,False,small intestine,False,1149,1150,5845,5850,2,2,0.04147,0.0415,False
+1,erythema,P1,False,small intestine,False,566,569,2930,2945,4,4,0.02043,0.02053,False
+1,erythema,P1,False,small intestine,False,756,756,3880,3880,1,1,0.02728,0.02728,False
+1,erosion,P1,False,stomach,False,55,55,375,375,1,1,0.00198,0.00198,False
+1,erosion,P1,False,small intestine,False,143,143,815,815,1,1,0.00516,0.00516,False
+1,erosion,P1,False,small intestine,False,205,205,1125,1125,1,1,0.0074,0.0074,False
+1,erosion,P1,False,stomach,False,539,542,2795,2810,4,4,0.01945,0.01956,False
+1,erosion,P1,False,small intestine,False,624,624,3220,3220,1,1,0.02252,0.02252,False
+1,angiectasia,P2,False,small intestine,False,117,118,685,690,2,2,0.00422,0.00426,False
+1,angiectasia,P2,False,small intestine,False,126,129,730,745,4,2,0.00455,0.00466,False
+1,foreign body,P0,False,stomach,False,8,10,140,150,3,3,0.00029,0.00036,False
+1,foreign body,P0,False,stomach,False,20,20,200,200,1,1,0.00072,0.00072,False
+1,foreign body,P0,False,small intestine,False,27,27,235,235,1,1,0.00097,0.00097,False
+1,foreign body,P0,False,stomach,False,44,44,320,320,1,1,0.00159,0.00159,False
+1,foreign body,P0,False,small intestine,False,61,61,405,405,1,1,0.0022,0.0022,False
+1,foreign body,P0,False,stomach,True,66,72,430,460,7,7,0.00238,0.0026,False
+1,foreign body,P0,False,small intestine,False,128,128,740,740,1,1,0.00462,0.00462,False
+1,foreign body,P0,False,esophagus,False,146,146,830,830,1,1,0.00527,0.00527,False
+1,foreign body,P0,False,small intestine,False,213,214,1165,1170,2,2,0.00769,0.00772,False
+1,foreign body,P0,False,colon,False,273,273,1465,1465,1,1,0.00985,0.00985,False
+1,varices,P2,False,esophagus,False,119,119,695,695,1,1,0.00429,0.00429,False
+1,varices,P2,False,small intestine,False,133,139,765,795,7,7,0.0048,0.00502,False
+1,hematin,P2,True,stomach,False,153,158,865,890,6,5,0.00552,0.0057,False
+1,hematin,P2,True,stomach,False,260,267,1400,1435,8,6,0.00938,0.00964,False
+1,hematin,P2,True,small intestine,False,425,425,2225,2225,1,1,0.01534,0.01534,False
+1,hematin,P2,True,stomach,False,580,580,3000,3000,1,1,0.02093,0.02093,False

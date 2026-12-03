@@ -1,0 +1,7 @@
+video,label,saurin,bleeding_sign,section,multi_section,start_row,end_row,start_frame,end_frame,span_rows,n_pos_frames,start_t,end_t,seen_by_model,detected_same_label,gpt_labels_on_event
+1,angiectasia,P2,False,stomach,False,539,543,2795,2815,5,5,0.01945,0.0196,True,False,erythema
+1,angiectasia,P2,False,stomach,False,596,624,3080,3220,29,29,0.02151,0.02252,True,False,erythema
+1,angiectasia,P2,False,small intestine,False,731,737,3755,3785,7,5,0.02638,0.0266,True,False,
+1,angiectasia,P2,False,small intestine,False,756,756,3880,3880,1,1,0.02728,0.02728,True,False,erythema
+1,angiectasia,P2,False,small intestine,False,896,898,4580,4590,3,2,0.03233,0.03241,True,False,erythema
+1,angiectasia,P2,False,small intestine,False,1145,1154,5825,5870,10,10,0.04132,0.04165,True,False,polyp

@@ -1,0 +1,53 @@
+{
+  "timings": {
+    "load_csv": {
+      "calls": 80,
+      "total_s": 5.611,
+      "mean_s": 0.0701,
+      "max_s": 0.209
+    },
+    "anatomy": {
+      "calls": 80,
+      "total_s": 0.624,
+      "mean_s": 0.0078,
+      "max_s": 0.033
+    },
+    "events": {
+      "calls": 80,
+      "total_s": 6.046,
+      "mean_s": 0.0756,
+      "max_s": 0.281
+    },
+    "joint": {
+      "calls": 80,
+      "total_s": 2.471,
+      "mean_s": 0.0309,
+      "max_s": 0.098
+    },
+    "sampling": {
+      "calls": 80,
+      "total_s": 11.146,
+      "mean_s": 0.1393,
+      "max_s": 0.673
+    },
+    "video_total": {
+      "calls": 80,
+      "total_s": 26.467,
+      "mean_s": 0.3308,
+      "max_s": 1.191
+    },
+    "quality": {
+      "calls": 6,
+      "total_s": 0.211,
+      "mean_s": 0.0352,
+      "max_s": 0.042
+    },
+    "summarise": {
+      "calls": 1,
+      "total_s": 0.659,
+      "mean_s": 0.6592,
+      "max_s": 0.659
+    }
+  },
+  "counters": {}
+}

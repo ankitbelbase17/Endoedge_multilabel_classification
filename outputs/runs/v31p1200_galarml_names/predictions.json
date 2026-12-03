@@ -1,0 +1,8906 @@
+[
+{
+"order": 0,
+"row": 0,
+"galar_frame": 65,
+"jpeg": "C:\\Users\\acer\\galar_data\\jpeg\\31\\000065.jpg",
+"status": "success",
+"section": "small intestine",
+"findings": [],
+"p_any": 0.0,
+"section_probs": {
+"mouth": 0.01315288119303618,
+"esophagus": 0.08576755917098067,
+"stomach": 0.18156992418979465,
+"small intestine": 0.559274739746175,
+"colon": 0.16023489570001356
+},
+"first_label_probs": null
+},
+{
+"order": 1,
+"row": 1,
+"galar_frame": 70,
+"jpeg": "C:\\Users\\acer\\galar_data\\jpeg\\31\\000070.jpg",
+"status": "success",
+"section": "stomach",
+"findings": [],
+"p_any": 0.0,
+"section_probs": {
+"mouth": 6.959887661214237e-06,
+"esophagus": 6.603357558033185e-05,
+"stomach": 0.9996528358970623,
+"small intestine": 0.0002611678577089871,
+"colon": 1.3002781987245904e-05
+},
+"first_label_probs": null
+},
+{
+"order": 2,
+"row": 2,
+"galar_frame": 75,
+"jpeg": "C:\\Users\\acer\\galar_data\\jpeg\\31\\000075.jpg",
+"status": "success",
+"section": "stomach",
+"findings": [],
+"p_any": 0.0,
+"section_probs": {
+"mouth": 0.0,
+"esophagus": 0.030830307066138728,
+"stomach": 0.6192432709301431,
+"small intestine": 0.2278068684589571,
+"colon": 0.12211955354476112
+},
+"first_label_probs": null
+},
+{
+"order": 3,
+"row": 3,
+"galar_frame": 80,
+"jpeg": "C:\\Users\\acer\\galar_data\\jpeg\\31\\000080.jpg",
+"status": "success",
+"section": "stomach",
+"findings": [],
+"p_any": 0.0,
+"section_probs": {
+"mouth": 0.0030525851819359516,
+"esophagus": 0.10108773794221604,
+"stomach": 0.8463972670968478,
+"small intestine": 0.04213963860332396,
+"colon": 0.007322771175676213
+},
+"first_label_probs": null
+},
+{
+"order": 4,
+"row": 4,
+"galar_frame": 85,
+"jpeg": "C:\\Users\\acer\\galar_data\\jpeg\\31\\000085.jpg",
+"status": "success",
+"section": "stomach",
+"findings": [],
+"p_any": 0.0,
+"section_probs": {
+"mouth": 0.0002579158895655688,
+"esophagus": 0.28283911658317523,
+"stomach": 0.5987704145052962,
+"small intestine": 0.09182441706418376,
+"colon": 0.026308135957779342
+},
+"first_label_probs": null
+},
+{
+"order": 5,
+"row": 5,
+"galar_frame": 90,
+"jpeg": "C:\\Users\\acer\\galar_data\\jpeg\\31\\000090.jpg",
+"status": "success",
+"section": "stomach",
+"findings": [
+{
+"label": "erythema",
+"confidence": 0.7
+}
+],
+"p_any": 0.9999999999515263,
+"section_probs": {
+"mouth": 4.3982290976172044e-05,
+"esophagus": 0.02278339078395181,
+"stomach": 0.7544822829620694,
+"small intestine": 0.21616279321466017,
+"colon": 0.00652755074834244
+},
+"first_label_probs": {
+"erosion": 0.001169571437555022,
+"erythema": 0.9988284077458756,
+"cancer": 2.8420010555561544e-08,
+"IBD": 1.9923965588948634e-06
+}
+},
+{
+"order": 6,
+"row": 6,
+"galar_frame": 95,
+"jpeg": "C:\\Users\\acer\\galar_data\\jpeg\\31\\000095.jpg",
+"status": "success",
+"section": "esophagus",
+"findings": [],
+"p_any": 0.0,
+"section_probs": {
+"mouth": 0.01537779591832911,
+"esophagus": 0.5092426619640024,
+"stomach": 0.3499970218708341,
+"small intestine": 0.08849310554268669,
+"colon": 0.036889414704147784
+},
+"first_label_probs": null
+},
+{
+"order": 7,
+"row": 7,
+"galar_frame": 100,
+"jpeg": "C:\\Users\\acer\\galar_data\\jpeg\\31\\000100.jpg",
+"status": "success",
+"section": "esophagus",
+"findings": [],
+"p_any": 0.0,
+"section_probs": {
+"mouth": 6.774032977752828e-05,
+"esophagus": 0.9049923011789877,
+"stomach": 0.08417739663374646,
+"small intestine": 0.005381280928744118,
+"colon": 0.005381280928744118
+},
+"first_label_probs": null
+},
+{
+"order": 8,
+"row": 8,
+"galar_frame": 105,
+"jpeg": "C:\\Users\\acer\\galar_data\\jpeg\\31\\000105.jpg",
+"status": "success",
+"section": "esophagus",
+"findings": [
+{
+"label": "foreign body",
+"confidence": 0.9
+}
+],
+"p_any": 0.9999999998973812,
+"section_probs": {
+"mouth": 3.45477839494977e-05,
+"esophagus": 0.6715497686030962,
+"stomach": 0.008453564010049411,
+"small intestine": 0.3172176491890707,
+"colon": 0.002744470413834287
+},
+"first_label_probs": {
+"erosion": 0.000230501143077242,
+"erythema": 3.2879222211454846e-06,
+"IBD": 1.9942256338751977e-06,
+"esophagitis": 1.892068601230251e-05,
+"foreign body": 0.9997452960230554
+}
+},
+{
+"order": 9,
+"row": 9,
+"galar_frame": 110,
+"jpeg": "C:\\Users\\acer\\galar_data\\jpeg\\31\\000110.jpg",
+"status": "success",
+"section": "stomach",
+"findings": [
+{
+"label": "erythema",
+"confidence": 0.8
+}
+],
+"p_any": 1.0,
+"section_probs": {
+"mouth": 1.1010769751243084e-05,
+"esophagus": 0.00011837693078446507,
+"stomach": 0.9592182052353025,
+"small intestine": 0.037192926045765,
+"colon": 0.0034594810183968135
+},
+"first_label_probs": {
+"ulcer": 0.000197343285620664,
+"erosion": 0.029293253018471396,
+"erythema": 0.9699015435825182,
+"IBD": 0.0006078601133896128
+}
+},
+{
+"order": 10,
+"row": 10,
+"galar_frame": 115,
+"jpeg": "C:\\Users\\acer\\galar_data\\jpeg\\31\\000115.jpg",
+"status": "success",
+"section": "stomach",
+"findings": [],
+"p_any": 0.0,
+"section_probs": {
+"mouth": 1.0156812280902138e-06,
+"esophagus": 0.0007655232202241843,
+"stomach": 0.9512760264496206,
+"small intestine": 0.04736124456555721,
+"colon": 0.0005961900833699384
+},
+"first_label_probs": null
+},
+{
+"order": 14,
+"row": 14,
+"galar_frame": 135,
+"jpeg": "C:\\Users\\acer\\galar_data\\jpeg\\31\\000135.jpg",
+"status": "success",
+"section": "stomach",
+"findings": [
+{
+"label": "erythema",
+"confidence": 0.7
+}
+],
+"p_any": 0.9999999530398888,
+"section_probs": {
+"mouth": 2.7235986977553812e-05,
+"esophagus": 0.006664426280660786,
+"stomach": 0.9890885579191021,
+"small intestine": 0.004042178868615398,
+"colon": 0.00017760094464429484
+},
+"first_label_probs": {
+"ulcer": 0.0023627612224421508,
+"erosion": 0.041880944765530295,
+"erythema": 0.9532059092812568,
+"active bleeding": 0.00046525527041859326,
+"IBD": 0.00208512946035219
+}
+},
+{
+"order": 17,
+"row": 17,
+"galar_frame": 150,
+"jpeg": "C:\\Users\\acer\\galar_data\\jpeg\\31\\000150.jpg",
+"status": "success",
+"section": "stomach",
+"findings": [
+{
+"label": "erythema",
+"confidence": 0.7
+},
+{
+"label": "ulcer",
+"confidence": 0.8
+}
+],
+"p_any": 1.0,
+"section_probs": {
+"mouth": 8.62631489723526e-05,
+"esophagus": 0.37414641963986167,
+"stomach": 0.616863160416536,
+"small intestine": 0.006047513629030542,
+"colon": 0.0028566431655994606
+},
+"first_label_probs": {
+"ulcer": 0.673394880433761,
+"erosion": 0.07097529822164776,
+"erythema": 0.24772813230168222,
+"active bleeding": 0.006601731110661079,
+"IBD": 0.0012999579322479176
+}
+},
+{
+"order": 18,
+"row": 18,
+"galar_frame": 155,
+"jpeg": "C:\\Users\\acer\\galar_data\\jpeg\\31\\000155.jpg",
+"status": "success",
+"section": "stomach",
+"findings": [],
+"p_any": 0.0,
+"section_probs": {
+"mouth": 0.00019076011669006868,
+"esophagus": 0.05993504701902875,
+"stomach": 0.9375418774801764,
+"small intestine": 0.0023239339695198514,
+"colon": 8.381414585005e-06
+},
+"first_label_probs": null
+},
+{
+"order": 19,
+"row": 19,
+"galar_frame": 160,
+"jpeg": "C:\\Users\\acer\\galar_data\\jpeg\\31\\000160.jpg",
+"status": "success",
+"section": "small intestine",
+"findings": [
+{
+"label": "ulcer",
+"confidence": 0.8
+}
+],
+"p_any": 0.9999999993308415,
+"section_probs": {
+"mouth": 2.6297158258535585e-05,
+"esophagus": 0.04754637751109588,
+"stomach": 0.27361051125973107,
+"small intestine": 0.6563574956306754,
+"colon": 0.02245931844023927
+},
+"first_label_probs": {
+"ulcer": 0.45975014329889574,
+"erosion": 0.04276342474347613,
+"erythema": 0.21717059031228692,
+"angiectasia": 0.0014632839272842929,
+"lymphangioectasis": 0.278852557718057
+}
+},
+{
+"order": 22,
+"row": 22,
+"galar_frame": 175,
+"jpeg": "C:\\Users\\acer\\galar_data\\jpeg\\31\\000175.jpg",
+"status": "success",
+"section": "esophagus",
+"findings": [
+{
+"label": "erosion",
+"confidence": 0.8
+}
+],
+"p_any": 0.9999999993308415,
+"section_probs": {
+"mouth": 1.0671008908523897e-05,
+"esophagus": 0.7239883763465698,
+"stomach": 0.2074261426943128,
+"small intestine": 0.0673414090203338,
+"colon": 0.0012334009298749803
+},
+"first_label_probs": {
+"erosion": 0.6920959506221638,
+"erythema": 0.13628177303904943,
+"IBD": 0.016276536674705074,
+"esophagitis": 0.15442748030040318,
+"foreign body": 0.0009182593636785098
+}
+},
+{
+"order": 24,
+"row": 24,
+"galar_frame": 185,
+"jpeg": "C:\\Users\\acer\\galar_data\\jpeg\\31\\000185.jpg",
+"status": "success",
+"section": "stomach",
+"findings": [],
+"p_any": 0.0,
+"section_probs": {
+"mouth": 6.936590140504551e-06,
+"esophagus": 0.001923324195058344,
+"stomach": 0.9963065990351379,
+"small intestine": 0.0016973276448049987,
+"colon": 6.581253485819625e-05
+},
+"first_label_probs": null
+},
+{
+"order": 26,
+"row": 26,
+"galar_frame": 195,
+"jpeg": "C:\\Users\\acer\\galar_data\\jpeg\\31\\000195.jpg",
+"status": "success",
+"section": "stomach",
+"findings": [
+{
+"label": "erythema",
+"confidence": 0.8
+}
+],
+"p_any": 0.9999999927630893,
+"section_probs": {
+"mouth": 0.0,
+"esophagus": 0.0382033826980252,
+"stomach": 0.7673354537718541,
+"small intestine": 0.15109730964578616,
+"colon": 0.04336385388433451
+},
+"first_label_probs": {
+"ulcer": 0.005823015789275766,
+"erosion": 0.013986001172050557,
+"erythema": 0.9792979946453719,
+"IBD": 0.00089298839330188
+}
+},
+{
+"order": 27,
+"row": 27,
+"galar_frame": 200,
+"jpeg": "C:\\Users\\acer\\galar_data\\jpeg\\31\\000200.jpg",
+"status": "success",
+"section": "stomach",
+"findings": [
+{
+"label": "erythema",
+"confidence": 0.8
+}
+],
+"p_any": 0.9999999999705993,
+"section_probs": {
+"mouth": 7.068745965389407e-05,
+"esophagus": 0.004955573506776104,
+"stomach": 0.5727864182026023,
+"small intestine": 0.39366996426773077,
+"colon": 0.028517356563236874
+},
+"first_label_probs": {
+"ulcer": 0.2074080418616561,
+"erosion": 0.06733553254035053,
+"erythema": 0.723925198232782,
+"active bleeding": 0.0002428498494040159,
+"IBD": 0.001088377515807223
+}
+},
+{
+"order": 29,
+"row": 29,
+"galar_frame": 210,
+"jpeg": "C:\\Users\\acer\\galar_data\\jpeg\\31\\000210.jpg",
+"status": "success",
+"section": "stomach",
+"findings": [
+{
+"label": "erosion",
+"confidence": 0.8
+}
+],
+"p_any": 0.9999999999740539,
+"section_probs": {
+"mouth": 7.50182004568351e-06,
+"esophagus": 0.007260076637261814,
+"stomach": 0.9508823898110136,
+"small intestine": 0.04177885644479352,
+"colon": 7.11752868853442e-05
+},
+"first_label_probs": {
+"ulcer": 0.21861022222861634,
+"erosion": 0.46279784408968133,
+"erythema": 0.31807599649041385,
+"IBD": 0.00029004776487539,
+"foreign body": 0.00022588942641306445
+}
+},
+{
+"order": 30,
+"row": 30,
+"galar_frame": 215,
+"jpeg": "C:\\Users\\acer\\galar_data\\jpeg\\31\\000215.jpg",
+"status": "success",
+"section": "stomach",
+"findings": [],
+"p_any": 0.0,
+"section_probs": {
+"mouth": 1.6667408670853863e-05,
+"esophagus": 0.0019264905061428877,
+"stomach": 0.9979467887838211,
+"small intestine": 0.00010868515714725978,
+"colon": 1.3681442178109983e-06
+},
+"first_label_probs": null
+},
+{
+"order": 31,
+"row": 31,
+"galar_frame": 220,
+"jpeg": "C:\\Users\\acer\\galar_data\\jpeg\\31\\000220.jpg",
+"status": "success",
+"section": "stomach",
+"findings": [],
+"p_any": 0.0,
+"section_probs": {
+"mouth": 0.00015842136839185693,
+"esophagus": 2.7529505912268682e-05,
+"stomach": 0.999747845577682,
+"small intestine": 6.60398515880625e-05,
+"colon": 1.6369642587063316e-07
+},
+"first_label_probs": null
+},
+{
+"order": 32,
+"row": 32,
+"galar_frame": 225,
+"jpeg": "C:\\Users\\acer\\galar_data\\jpeg\\31\\000225.jpg",
+"status": "success",
+"section": "stomach",
+"findings": [],
+"p_any": 0.0,
+"section_probs": {
+"mouth": 3.116275873840333e-05,
+"esophagus": 8.470916080325509e-05,
+"stomach": 0.99871402130807,
+"small intestine": 0.0011693738945480216,
+"colon": 7.328778401818965e-07
+},
+"first_label_probs": null
+},
+{
+"order": 33,
+"row": 33,
+"galar_frame": 230,
+"jpeg": "C:\\Users\\acer\\galar_data\\jpeg\\31\\000230.jpg",
+"status": "success",
+"section": "stomach",
+"findings": [],
+"p_any": 0.0,
+"section_probs": {
+"mouth": 6.58563870603241e-05,
+"esophagus": 0.001030167220007263,
+"stomach": 0.9969704579558789,
+"small intestine": 0.0019246057442577598,
+"colon": 8.912692795748956e-06
+},
+"first_label_probs": null
+},
+{
+"order": 35,
+"row": 35,
+"galar_frame": 240,
+"jpeg": "C:\\Users\\acer\\galar_data\\jpeg\\31\\000240.jpg",
+"status": "success",
+"section": "stomach",
+"findings": [],
+"p_any": 0.0,
+"section_probs": {
+"mouth": 0.0019130588665247441,
+"esophagus": 0.00278348422645273,
+"stomach": 0.9909890272052994,
+"small intestine": 0.003154100845340823,
+"colon": 0.0011603288563823556
+},
+"first_label_probs": null
+},
+{
+"order": 40,
+"row": 40,
+"galar_frame": 265,
+"jpeg": "C:\\Users\\acer\\galar_data\\jpeg\\31\\000265.jpg",
+"status": "success",
+"section": "stomach",
+"findings": [],
+"p_any": 0.0,
+"section_probs": {
+"mouth": 0.0016441277939029115,
+"esophagus": 0.13060924815106068,
+"stomach": 0.7516043289211903,
+"small intestine": 0.11526225694221384,
+"colon": 0.0008800381916322484
+},
+"first_label_probs": null
+},
+{
+"order": 71,
+"row": 71,
+"galar_frame": 420,
+"jpeg": "C:\\Users\\acer\\galar_data\\jpeg\\31\\000420.jpg",
+"status": "success",
+"section": "stomach",
+"findings": [
+{
+"label": "erythema",
+"confidence": 0.7
+}
+],
+"p_any": 0.9999999999094393,
+"section_probs": {
+"mouth": 1.8664106943023376e-05,
+"esophagus": 0.009668246757467552,
+"stomach": 0.9861879801095099,
+"small intestine": 0.004030324870068115,
+"colon": 9.478415601141483e-05
+},
+"first_label_probs": {
+"ulcer": 0.0004098875072032155,
+"erosion": 0.04737655425671614,
+"erythema": 0.951583529816676,
+"IBD": 0.0005963828039399347,
+"foreign body": 3.364561546472925e-05
+}
+},
+{
+"order": 72,
+"row": 72,
+"galar_frame": 425,
+"jpeg": "C:\\Users\\acer\\galar_data\\jpeg\\31\\000425.jpg",
+"status": "success",
+"section": "esophagus",
+"findings": [
+{
+"label": "esophagitis",
+"confidence": 0.9
+}
+],
+"p_any": 1.0,
+"section_probs": {
+"mouth": 4.475404538661782e-06,
+"esophagus": 0.7283935322055618,
+"stomach": 0.26796100558067504,
+"small intestine": 0.0029767778833796467,
+"colon": 0.0006642089258448046
+},
+"first_label_probs": {
+"ulcer": 0.3639978401929439,
+"erosion": 0.0338570731793314,
+"erythema": 0.023269603407395843,
+"IBD": 0.04926175080002735,
+"esophagitis": 0.5296137324203015
+}
+},
+{
+"order": 73,
+"row": 73,
+"galar_frame": 430,
+"jpeg": "C:\\Users\\acer\\galar_data\\jpeg\\31\\000430.jpg",
+"status": "success",
+"section": "stomach",
+"findings": [
+{
+"label": "erythema",
+"confidence": 0.8
+}
+],
+"p_any": 0.999999999987744,
+"section_probs": {
+"mouth": 0.0,
+"esophagus": 0.00023610771191338064,
+"stomach": 0.9037319747607503,
+"small intestine": 0.05098506916212668,
+"colon": 0.04504684836520968
+},
+"first_label_probs": {
+"ulcer": 0.24325121047777884,
+"erosion": 0.08948711937484218,
+"erythema": 0.6612253451924127,
+"polyp": 0.003931789624122377,
+"cancer": 0.002104535330843887
+}
+},
+{
+"order": 74,
+"row": 74,
+"galar_frame": 435,
+"jpeg": "C:\\Users\\acer\\galar_data\\jpeg\\31\\000435.jpg",
+"status": "success",
+"section": "stomach",
+"findings": [],
+"p_any": 0.0,
+"section_probs": {
+"mouth": 0.0005459708463273902,
+"esophagus": 0.2828199002926167,
+"stomach": 0.411500526808933,
+"small intestine": 0.13359466134778084,
+"colon": 0.171538940704342
+},
+"first_label_probs": null
+},
+{
+"order": 76,
+"row": 76,
+"galar_frame": 445,
+"jpeg": "C:\\Users\\acer\\galar_data\\jpeg\\31\\000445.jpg",
+"status": "success",
+"section": "stomach",
+"findings": [],
+"p_any": 0.0,
+"section_probs": {
+"mouth": 0.0007116699499207922,
+"esophagus": 0.36865416099004705,
+"stomach": 0.4733613126789149,
+"small intestine": 0.06406248732465573,
+"colon": 0.09321036905646143
+},
+"first_label_probs": null
+},
+{
+"order": 78,
+"row": 78,
+"galar_frame": 455,
+"jpeg": "C:\\Users\\acer\\galar_data\\jpeg\\31\\000455.jpg",
+"status": "success",
+"section": "stomach",
+"findings": [],
+"p_any": 0.0,
+"section_probs": {
+"mouth": 1.0741467649660503e-05,
+"esophagus": 0.003824227375076532,
+"stomach": 0.9357575858252041,
+"small intestine": 0.0598209810697574,
+"colon": 0.0005864642623123294
+},
+"first_label_probs": null
+},
+{
+"order": 80,
+"row": 80,
+"galar_frame": 465,
+"jpeg": "C:\\Users\\acer\\galar_data\\jpeg\\31\\000465.jpg",
+"status": "success",
+"section": "stomach",
+"findings": [],
+"p_any": 0.0,
+"section_probs": {
+"mouth": 0.00010984240007137831,
+"esophagus": 0.25500708596038346,
+"stomach": 0.6117301982969079,
+"small intestine": 0.12045681811963793,
+"colon": 0.012696055222999368
+},
+"first_label_probs": null
+},
+{
+"order": 82,
+"row": 82,
+"galar_frame": 475,
+"jpeg": "C:\\Users\\acer\\galar_data\\jpeg\\31\\000475.jpg",
+"status": "success",
+"section": "stomach",
+"findings": [],
+"p_any": 0.0,
+"section_probs": {
+"mouth": 2.1652875334594703e-05,
+"esophagus": 0.06454631167107892,
+"stomach": 0.8910343479004174,
+"small intestine": 0.04436198799703314,
+"colon": 3.569955613596444e-05
+},
+"first_label_probs": null
+},
+{
+"order": 84,
+"row": 84,
+"galar_frame": 485,
+"jpeg": "C:\\Users\\acer\\galar_data\\jpeg\\31\\000485.jpg",
+"status": "success",
+"section": "stomach",
+"findings": [
+{
+"label": "erythema",
+"confidence": 0.7
+}
+],
+"p_any": 0.999999958520705,
+"section_probs": {
+"mouth": 0.00033573070259131386,
+"esophagus": 0.08215059433749289,
+"stomach": 0.8832021229663958,
+"small intestine": 0.03022151473677874,
+"colon": 0.004090037256741415
+},
+"first_label_probs": {
+"ulcer": 0.0019044983856572907,
+"erosion": 0.010959631506552037,
+"erythema": 0.9865545883306306,
+"IBD": 0.00042495102979413734,
+"foreign body": 0.00015633074736589618
+}
+},
+{
+"order": 85,
+"row": 85,
+"galar_frame": 490,
+"jpeg": "C:\\Users\\acer\\galar_data\\jpeg\\31\\000490.jpg",
+"status": "success",
+"section": "stomach",
+"findings": [],
+"p_any": 0.0,
+"section_probs": {
+"mouth": 5.6911283581374045e-05,
+"esophagus": 0.02295965047135664,
+"stomach": 0.9762691803853357,
+"small intestine": 0.0006933213685259721,
+"colon": 2.0936491200265366e-05
+},
+"first_label_probs": null
+},
+{
+"order": 91,
+"row": 91,
+"galar_frame": 520,
+"jpeg": "C:\\Users\\acer\\galar_data\\jpeg\\31\\000520.jpg",
+"status": "success",
+"section": "stomach",
+"findings": [],
+"p_any": 0.0,
+"section_probs": {
+"mouth": 0.0012138413596308997,
+"esophagus": 0.4321574581707483,
+"stomach": 0.5549011603024103,
+"small intestine": 0.011516606167424247,
+"colon": 0.00021093399978631142
+},
+"first_label_probs": null
+},
+{
+"order": 96,
+"row": 96,
+"galar_frame": 545,
+"jpeg": "C:\\Users\\acer\\galar_data\\jpeg\\31\\000545.jpg",
+"status": "success",
+"section": "stomach",
+"findings": [],
+"p_any": 0.0,
+"section_probs": {
+"mouth": 4.780602385605327e-05,
+"esophagus": 0.06731589396509795,
+"stomach": 0.929267252142621,
+"small intestine": 0.0033514610150842117,
+"colon": 1.758685334079352e-05
+},
+"first_label_probs": null
+},
+{
+"order": 114,
+"row": 114,
+"galar_frame": 635,
+"jpeg": "C:\\Users\\acer\\galar_data\\jpeg\\31\\000635.jpg",
+"status": "success",
+"section": "esophagus",
+"findings": [],
+"p_any": 0.0,
+"section_probs": {
+"mouth": 7.69645782965834e-06,
+"esophagus": 0.5221761180672628,
+"stomach": 0.40667116965197064,
+"small intestine": 0.07066885283802792,
+"colon": 0.0004761629849088027
+},
+"first_label_probs": null
+},
+{
+"order": 118,
+"row": 118,
+"galar_frame": 655,
+"jpeg": "C:\\Users\\acer\\galar_data\\jpeg\\31\\000655.jpg",
+"status": "success",
+"section": "stomach",
+"findings": [],
+"p_any": 0.0,
+"section_probs": {
+"mouth": 1.2397124751991294e-05,
+"esophagus": 0.04187585014470761,
+"stomach": 0.9530899562457915,
+"small intestine": 0.005001357081474771,
+"colon": 2.0439403274131098e-05
+},
+"first_label_probs": null
+},
+{
+"order": 120,
+"row": 120,
+"galar_frame": 665,
+"jpeg": "C:\\Users\\acer\\galar_data\\jpeg\\31\\000665.jpg",
+"status": "success",
+"section": "stomach",
+"findings": [
+{
+"label": "erythema",
+"confidence": 0.7
+}
+],
+"p_any": 0.9999999847272426,
+"section_probs": {
+"mouth": 3.716855799941306e-06,
+"esophagus": 0.0009094846276351126,
+"stomach": 0.9973709997456243,
+"small intestine": 0.0016991409789260494,
+"colon": 1.6657792014619595e-05
+},
+"first_label_probs": {
+"erosion": 0.005218692756766582,
+"erythema": 0.9945068048890884,
+"blood": 0.00013907345124360599,
+"IBD": 9.558369200418941e-05,
+"foreign body": 3.9845210897194885e-05
+}
+},
+{
+"order": 121,
+"row": 121,
+"galar_frame": 670,
+"jpeg": "C:\\Users\\acer\\galar_data\\jpeg\\31\\000670.jpg",
+"status": "success",
+"section": "small intestine",
+"findings": [
+{
+"label": "lymphangioectasis",
+"confidence": 0.9
+}
+],
+"p_any": 0.9999999943863875,
+"section_probs": {
+"mouth": 2.411379135092498e-05,
+"esophagus": 0.0011618675333161263,
+"stomach": 0.0019155957159141873,
+"small intestine": 0.992303147723283,
+"colon": 0.00459527523613576
+},
+"first_label_probs": {
+"erosion": 0.0006108685693038474,
+"erythema": 0.26443263027738456,
+"angiectasia": 0.0029307950375280552,
+"lymphangioectasis": 0.7171419008031281,
+"celiac": 0.014883805312655384
+}
+},
+{
+"order": 122,
+"row": 122,
+"galar_frame": 675,
+"jpeg": "C:\\Users\\acer\\galar_data\\jpeg\\31\\000675.jpg",
+"status": "success",
+"section": "small intestine",
+"findings": [],
+"p_any": 0.0,
+"section_probs": {
+"mouth": 0.000483032258348314,
+"esophagus": 0.04927062983992704,
+"stomach": 0.22081564324227354,
+"small intestine": 0.6801600648195241,
+"colon": 0.04927062983992704
+},
+"first_label_probs": null
+},
+{
+"order": 124,
+"row": 124,
+"galar_frame": 685,
+"jpeg": "C:\\Users\\acer\\galar_data\\jpeg\\31\\000685.jpg",
+"status": "success",
+"section": "stomach",
+"findings": [],
+"p_any": 0.0,
+"section_probs": {
+"mouth": 0.00015727780531204396,
+"esophagus": 0.0007048702210737454,
+"stomach": 0.9925311756490564,
+"small intestine": 0.005901806103484072,
+"colon": 0.0007048702210737454
+},
+"first_label_probs": null
+},
+{
+"order": 128,
+"row": 128,
+"galar_frame": 705,
+"jpeg": "C:\\Users\\acer\\galar_data\\jpeg\\31\\000705.jpg",
+"status": "success",
+"section": "stomach",
+"findings": [
+{
+"label": "erythema",
+"confidence": 0.7
+}
+],
+"p_any": 0.9999999950398124,
+"section_probs": {
+"mouth": 0.00013758078538598007,
+"esophagus": 0.010929395516536359,
+"stomach": 0.9838328312473879,
+"small intestine": 0.004556049888888581,
+"colon": 0.0005441425618012214
+},
+"first_label_probs": {
+"ulcer": 0.07297531273603279,
+"erosion": 0.13633583301144542,
+"erythema": 0.7845585494831343,
+"polyp": 0.0024970778850323993,
+"IBD": 0.0036332268843551167
+}
+},
+{
+"order": 130,
+"row": 130,
+"galar_frame": 715,
+"jpeg": "C:\\Users\\acer\\galar_data\\jpeg\\31\\000715.jpg",
+"status": "success",
+"section": "stomach",
+"findings": [
+{
+"label": "erythema",
+"confidence": 0.7
+}
+],
+"p_any": 0.9999999907366043,
+"section_probs": {
+"mouth": 0.00042776264736642944,
+"esophagus": 0.25109044190514984,
+"stomach": 0.6825345855305204,
+"small intestine": 0.06348560584173327,
+"colon": 0.0024616040752301503
+},
+"first_label_probs": {
+"ulcer": 0.0009924018071978534,
+"erosion": 0.03723960307818718,
+"erythema": 0.9604220217677965,
+"IBD": 0.00022143477417164824,
+"foreign body": 0.0011245385726469704
+}
+},
+{
+"order": 133,
+"row": 133,
+"galar_frame": 730,
+"jpeg": "C:\\Users\\acer\\galar_data\\jpeg\\31\\000730.jpg",
+"status": "success",
+"section": "esophagus",
+"findings": [
+{
+"label": "erythema",
+"confidence": 0.8
+}
+],
+"p_any": 0.9999999999915765,
+"section_probs": {
+"mouth": 1.368199232014968e-05,
+"esophagus": 0.7229392979408488,
+"stomach": 0.161309561327135,
+"small intestine": 0.11086633206661473,
+"colon": 0.004871126673081496
+},
+"first_label_probs": {
+"erosion": 0.15253658456002434,
+"erythema": 0.6032938949871586,
+"IBD": 0.04370246317311698,
+"esophagitis": 0.19586085154981017,
+"foreign body": 0.004606205729889964
+}
+},
+{
+"order": 135,
+"row": 135,
+"galar_frame": 740,
+"jpeg": "C:\\Users\\acer\\galar_data\\jpeg\\31\\000740.jpg",
+"status": "success",
+"section": "stomach",
+"findings": [
+{
+"label": "erythema",
+"confidence": 0.8
+}
+],
+"p_any": 0.9999999999666846,
+"section_probs": {
+"mouth": 1.1026540237664021e-05,
+"esophagus": 0.03724619666611318,
+"stomach": 0.9605920726416818,
+"small intestine": 0.0021012866271005676,
+"colon": 4.941752486678173e-05
+},
+"first_label_probs": {
+"ulcer": 7.864095976515787e-06,
+"erosion": 0.003172602751716837,
+"erythema": 0.9968021533861232,
+"active bleeding": 7.314748703592499e-07,
+"IBD": 1.6648291312927588e-05
+}
+},
+{
+"order": 136,
+"row": 136,
+"galar_frame": 745,
+"jpeg": "C:\\Users\\acer\\galar_data\\jpeg\\31\\000745.jpg",
+"status": "success",
+"section": "stomach",
+"findings": [
+{
+"label": "erythema",
+"confidence": 0.7
+}
+],
+"p_any": 0.9999999988967441,
+"section_probs": {
+"mouth": 0.0001162838059367231,
+"esophagus": 0.16373979090719376,
+"stomach": 0.6476034356329243,
+"small intestine": 0.1855414907719722,
+"colon": 0.0029989988819730013
+},
+"first_label_probs": {
+"ulcer": 0.012056193718194514,
+"erosion": 0.028921305249858142,
+"erythema": 0.9577420945843531,
+"lymphangioectasis": 0.0006002425409039621,
+"foreign body": 0.0006801639066902258
+}
+},
+{
+"order": 138,
+"row": 138,
+"galar_frame": 755,
+"jpeg": "C:\\Users\\acer\\galar_data\\jpeg\\31\\000755.jpg",
+"status": "success",
+"section": "stomach",
+"findings": [
+{
+"label": "ulcer",
+"confidence": 0.8
+}
+],
+"p_any": 0.9999999990263799,
+"section_probs": {
+"mouth": 3.0270895296396318e-05,
+"esophagus": 0.10225108648474437,
+"stomach": 0.8561378651863998,
+"small intestine": 0.037616072555180576,
+"colon": 0.0039647048783788595
+},
+"first_label_probs": {
+"ulcer": 0.5722139937218146,
+"erosion": 0.1446783548864433,
+"erythema": 0.27029475164454214,
+"cancer": 0.007203111146081436,
+"active bleeding": 0.005609788601118587
+}
+},
+{
+"order": 139,
+"row": 139,
+"galar_frame": 760,
+"jpeg": "C:\\Users\\acer\\galar_data\\jpeg\\31\\000760.jpg",
+"status": "success",
+"section": "stomach",
+"findings": [
+{
+"label": "erythema",
+"confidence": 0.7
+}
+],
+"p_any": 0.9999999999094393,
+"section_probs": {
+"mouth": 1.867540296427291e-05,
+"esophagus": 0.0006184444096725996,
+"stomach": 0.6782066462916865,
+"small intestine": 0.32036213555484866,
+"colon": 0.000794098340828064
+},
+"first_label_probs": {
+"ulcer": 2.7325547105061603e-05,
+"erosion": 0.00757661687166494,
+"erythema": 0.9923409789691171,
+"lymphangioectasis": 2.411471068164632e-05,
+"IBD": 3.0963901431305246e-05
+}
+},
+{
+"order": 145,
+"row": 145,
+"galar_frame": 790,
+"jpeg": "C:\\Users\\acer\\galar_data\\jpeg\\31\\000790.jpg",
+"status": "success",
+"section": "stomach",
+"findings": [],
+"p_any": 0.0,
+"section_probs": {
+"mouth": 0.0004279453343262482,
+"esophagus": 0.005907603115287978,
+"stomach": 0.9935060831333239,
+"small intestine": 0.00015743229044386624,
+"colon": 9.361266179064733e-07
+},
+"first_label_probs": null
+},
+{
+"order": 153,
+"row": 153,
+"galar_frame": 830,
+"jpeg": "C:\\Users\\acer\\galar_data\\jpeg\\31\\000830.jpg",
+"status": "success",
+"section": "stomach",
+"findings": [
+{
+"label": "erosion",
+"confidence": 0.7
+}
+],
+"p_any": 0.9999999397020246,
+"section_probs": {
+"mouth": 0.0004536760795077001,
+"esophagus": 0.013258358492291131,
+"stomach": 0.6388234870692914,
+"small intestine": 0.3419375722601916,
+"colon": 0.0055269060987181845
+},
+"first_label_probs": {
+"ulcer": 0.4418768466805413,
+"erosion": 0.4419720142583216,
+"erythema": 0.11181913088796436,
+"foreign body": 0.004332008173172758
+}
+},
+{
+"order": 162,
+"row": 162,
+"galar_frame": 875,
+"jpeg": "C:\\Users\\acer\\galar_data\\jpeg\\31\\000875.jpg",
+"status": "success",
+"section": "stomach",
+"findings": [
+{
+"label": "blood",
+"confidence": 0.8
+}
+],
+"p_any": 0.9999999584688598,
+"section_probs": {
+"mouth": 0.000138126744318275,
+"esophagus": 0.0035623356876235282,
+"stomach": 0.7692503135129685,
+"small intestine": 0.22039390480767057,
+"colon": 0.006655319247419193
+},
+"first_label_probs": {
+"ulcer": 0.0026482165285039434,
+"erosion": 0.003853132313023255,
+"erythema": 0.009243183910097784,
+"active bleeding": 0.0414250763050099,
+"blood": 0.9428303909433651
+}
+},
+{
+"order": 163,
+"row": 163,
+"galar_frame": 880,
+"jpeg": "C:\\Users\\acer\\galar_data\\jpeg\\31\\000880.jpg",
+"status": "success",
+"section": "stomach",
+"findings": [],
+"p_any": 0.0,
+"section_probs": {
+"mouth": 0.0006065931667207734,
+"esophagus": 0.029227295537549224,
+"stomach": 0.9678751012562136,
+"small intestine": 0.0021172181875083276,
+"colon": 0.00017379185200811458
+},
+"first_label_probs": null
+},
+{
+"order": 171,
+"row": 171,
+"galar_frame": 920,
+"jpeg": "C:\\Users\\acer\\galar_data\\jpeg\\31\\000920.jpg",
+"status": "success",
+"section": "stomach",
+"findings": [],
+"p_any": 0.0,
+"section_probs": {
+"mouth": 2.749377301786792e-05,
+"esophagus": 0.0004873387874409072,
+"stomach": 0.9984501875555124,
+"small intestine": 0.0010316962211084013,
+"colon": 3.283662920375411e-06
+},
+"first_label_probs": null
+},
+{
+"order": 173,
+"row": 173,
+"galar_frame": 930,
+"jpeg": "C:\\Users\\acer\\galar_data\\jpeg\\31\\000930.jpg",
+"status": "success",
+"section": "stomach",
+"findings": [],
+"p_any": 0.0,
+"section_probs": {
+"mouth": 6.9522874448358395e-06,
+"esophagus": 0.0002608826616934347,
+"stomach": 0.998561212263762,
+"small intestine": 0.0011691949735521691,
+"colon": 1.7578135474707073e-06
+},
+"first_label_probs": null
+},
+{
+"order": 175,
+"row": 175,
+"galar_frame": 940,
+"jpeg": "C:\\Users\\acer\\galar_data\\jpeg\\31\\000940.jpg",
+"status": "success",
+"section": "stomach",
+"findings": [],
+"p_any": 0.0,
+"section_probs": {
+"mouth": 9.470824852819409e-05,
+"esophagus": 0.0019022660227434763,
+"stomach": 0.9853981957119607,
+"small intestine": 0.012404332653059978,
+"colon": 0.0002004973637075442
+},
+"first_label_probs": null
+},
+{
+"order": 179,
+"row": 179,
+"galar_frame": 960,
+"jpeg": "C:\\Users\\acer\\galar_data\\jpeg\\31\\000960.jpg",
+"status": "success",
+"section": "stomach",
+"findings": [],
+"p_any": 0.0,
+"section_probs": {
+"mouth": 2.0538920281692488e-05,
+"esophagus": 0.007312362123833752,
+"stomach": 0.8451941442870305,
+"small intestine": 0.1468727194339818,
+"colon": 0.0006002352348723432
+},
+"first_label_probs": null
+},
+{
+"order": 182,
+"row": 182,
+"galar_frame": 975,
+"jpeg": "C:\\Users\\acer\\galar_data\\jpeg\\31\\000975.jpg",
+"status": "success",
+"section": "stomach",
+"findings": [],
+"p_any": 0.0,
+"section_probs": {
+"mouth": 5.6773693485928466e-05,
+"esophagus": 0.020212834958354506,
+"stomach": 0.97390892840617,
+"small intestine": 0.005791074173711906,
+"colon": 3.0388768277577364e-05
+},
+"first_label_probs": null
+},
+{
+"order": 184,
+"row": 184,
+"galar_frame": 985,
+"jpeg": "C:\\Users\\acer\\galar_data\\jpeg\\31\\000985.jpg",
+"status": "success",
+"section": "stomach",
+"findings": [
+{
+"label": "erythema",
+"confidence": 0.8
+}
+],
+"p_any": 0.9999999998082829,
+"section_probs": {
+"mouth": 2.4381494797300446e-06,
+"esophagus": 0.04739345138101909,
+"stomach": 0.9519229176307584,
+"small intestine": 0.0006760312762536401,
+"colon": 5.161562489092689e-06
+},
+"first_label_probs": {
+"ulcer": 1.1271942977817331e-05,
+"erosion": 0.017985420129256458,
+"erythema": 0.9819706666262765,
+"IBD": 2.3862703471296412e-05,
+"foreign body": 8.77859801786036e-06
+}
+},
+{
+"order": 187,
+"row": 187,
+"galar_frame": 1000,
+"jpeg": "C:\\Users\\acer\\galar_data\\jpeg\\31\\001000.jpg",
+"status": "success",
+"section": "small intestine",
+"findings": [],
+"p_any": 0.0,
+"section_probs": {
+"mouth": 0.00015928874315463364,
+"esophagus": 0.0015112895167567265,
+"stomach": 0.10594957474745693,
+"small intestine": 0.887104928271134,
+"colon": 0.0052749187214977495
+},
+"first_label_probs": null
+},
+{
+"order": 192,
+"row": 192,
+"galar_frame": 1025,
+"jpeg": "C:\\Users\\acer\\galar_data\\jpeg\\31\\001025.jpg",
+"status": "success",
+"section": "small intestine",
+"findings": [
+{
+"label": "ulcer",
+"confidence": 0.8
+}
+],
+"p_any": 0.999999999990455,
+"section_probs": {
+"mouth": 3.7123756741858294e-05,
+"esophagus": 0.009083883770072184,
+"stomach": 0.2654699971323438,
+"small intestine": 0.721622269205925,
+"colon": 0.0037867261349171137
+},
+"first_label_probs": {
+"ulcer": 0.9943595336702227,
+"erosion": 0.0027929512854440175,
+"erythema": 0.0005499647163804886,
+"polyp": 0.0019195654746711375,
+"lymphangioectasis": 0.0003779848532816276
+}
+},
+{
+"order": 194,
+"row": 194,
+"galar_frame": 1035,
+"jpeg": "C:\\Users\\acer\\galar_data\\jpeg\\31\\001035.jpg",
+"status": "success",
+"section": "small intestine",
+"findings": [],
+"p_any": 0.0,
+"section_probs": {
+"mouth": 0.00012987350996958882,
+"esophagus": 0.0013962718182050683,
+"stomach": 0.26608231014928646,
+"small intestine": 0.7232867085532092,
+"colon": 0.009104835969329702
+},
+"first_label_probs": null
+},
+{
+"order": 196,
+"row": 196,
+"galar_frame": 1045,
+"jpeg": "C:\\Users\\acer\\galar_data\\jpeg\\31\\001045.jpg",
+"status": "success",
+"section": "stomach",
+"findings": [],
+"p_any": 0.0,
+"section_probs": {
+"mouth": 4.005366704185486e-05,
+"esophagus": 0.00010887715528302303,
+"stomach": 0.9997097150937847,
+"small intestine": 0.0001398010346800596,
+"colon": 1.5530492103034747e-06
+},
+"first_label_probs": null
+},
+{
+"order": 197,
+"row": 197,
+"galar_frame": 1050,
+"jpeg": "C:\\Users\\acer\\galar_data\\jpeg\\31\\001050.jpg",
+"status": "success",
+"section": "stomach",
+"findings": [],
+"p_any": 0.0,
+"section_probs": {
+"mouth": 4.3228779484871276e-05,
+"esophagus": 0.03691991791236505,
+"stomach": 0.9521772326747594,
+"small intestine": 0.010577733581577042,
+"colon": 0.0002818870518134827
+},
+"first_label_probs": null
+},
+{
+"order": 201,
+"row": 201,
+"galar_frame": 1070,
+"jpeg": "C:\\Users\\acer\\galar_data\\jpeg\\31\\001070.jpg",
+"status": "success",
+"section": "stomach",
+"findings": [],
+"p_any": 0.0,
+"section_probs": {
+"mouth": 5.355399014762929e-05,
+"esophagus": 0.15964219466852958,
+"stomach": 0.7154666790107307,
+"small intestine": 0.12432946621908848,
+"colon": 0.0005081061115036539
+},
+"first_label_probs": null
+},
+{
+"order": 203,
+"row": 203,
+"galar_frame": 1080,
+"jpeg": "C:\\Users\\acer\\galar_data\\jpeg\\31\\001080.jpg",
+"status": "success",
+"section": "stomach",
+"findings": [],
+"p_any": 0.0,
+"section_probs": {
+"mouth": 1.4701373735617056e-05,
+"esophagus": 0.0014995808891581075,
+"stomach": 0.9974336814967398,
+"small intestine": 0.0010306458677982007,
+"colon": 2.139037256841633e-05
+},
+"first_label_probs": null
+},
+{
+"order": 204,
+"row": 204,
+"galar_frame": 1085,
+"jpeg": "C:\\Users\\acer\\galar_data\\jpeg\\31\\001085.jpg",
+"status": "success",
+"section": "stomach",
+"findings": [
+{
+"label": "erythema",
+"confidence": 0.8
+}
+],
+"p_any": 0.9999994948943517,
+"section_probs": {
+"mouth": 0.005210368767104359,
+"esophagus": 0.000622289807619482,
+"stomach": 0.9929205332404704,
+"small intestine": 0.0011625904174363726,
+"colon": 8.421776736943983e-05
+},
+"first_label_probs": {
+"erosion": 0.00956154390918206,
+"erythema": 0.9753039936885669,
+"polyp": 0.0006112490519480309,
+"blood": 0.0006112490519480309,
+"foreign body": 0.013911964298354852
+}
+},
+{
+"order": 205,
+"row": 205,
+"galar_frame": 1090,
+"jpeg": "C:\\Users\\acer\\galar_data\\jpeg\\31\\001090.jpg",
+"status": "success",
+"section": "stomach",
+"findings": [],
+"p_any": 0.0,
+"section_probs": {
+"mouth": 6.556642594835535e-05,
+"esophagus": 0.00022884931305478543,
+"stomach": 0.9925808660652081,
+"small intestine": 0.005208586357352573,
+"colon": 0.0019161318384360632
+},
+"first_label_probs": null
+},
+{
+"order": 210,
+"row": 210,
+"galar_frame": 1115,
+"jpeg": "C:\\Users\\acer\\galar_data\\jpeg\\31\\001115.jpg",
+"status": "success",
+"section": "stomach",
+"findings": [
+{
+"label": "erythema",
+"confidence": 0.7
+}
+],
+"p_any": 0.9999999995941349,
+"section_probs": {
+"mouth": 5.753080959372076e-05,
+"esophagus": 0.010963431705679316,
+"stomach": 0.9868966713544389,
+"small intestine": 0.0019051587612455348,
+"colon": 0.00017720736904247383
+},
+"first_label_probs": {
+"ulcer": 8.328456504332854e-05,
+"erosion": 0.0179844583409014,
+"erythema": 0.981918154761367,
+"IBD": 8.778128573538982e-06,
+"foreign body": 5.324204114750916e-06
+}
+},
+{
+"order": 217,
+"row": 217,
+"galar_frame": 1150,
+"jpeg": "C:\\Users\\acer\\galar_data\\jpeg\\31\\001150.jpg",
+"status": "success",
+"section": "stomach",
+"findings": [],
+"p_any": 0.0,
+"section_probs": {
+"mouth": 7.375990211459273e-05,
+"esophagus": 0.00020050020158701533,
+"stomach": 0.985412143233558,
+"small intestine": 0.014056149307851748,
+"colon": 0.0002574473548887435
+},
+"first_label_probs": null
+},
+{
+"order": 218,
+"row": 218,
+"galar_frame": 1155,
+"jpeg": "C:\\Users\\acer\\galar_data\\jpeg\\31\\001155.jpg",
+"status": "success",
+"section": "stomach",
+"findings": [],
+"p_any": 0.0,
+"section_probs": {
+"mouth": 1.4355943130700103e-06,
+"esophagus": 3.702446531726484e-05,
+"stomach": 0.9241030948588136,
+"small intestine": 0.07585500126982633,
+"colon": 3.4438117297833145e-06
+},
+"first_label_probs": null
+},
+{
+"order": 220,
+"row": 220,
+"galar_frame": 1165,
+"jpeg": "C:\\Users\\acer\\galar_data\\jpeg\\31\\001165.jpg",
+"status": "success",
+"section": "stomach",
+"findings": [],
+"p_any": 0.0,
+"section_probs": {
+"mouth": 0.0001458662546356814,
+"esophagus": 0.0005091232545989863,
+"stomach": 0.5583214427202626,
+"small intestine": 0.434821176796097,
+"colon": 0.006202390974405847
+},
+"first_label_probs": null
+},
+{
+"order": 227,
+"row": 227,
+"galar_frame": 1200,
+"jpeg": "C:\\Users\\acer\\galar_data\\jpeg\\31\\001200.jpg",
+"status": "success",
+"section": "stomach",
+"findings": [
+{
+"label": "erythema",
+"confidence": 0.7
+}
+],
+"p_any": 0.9999999999572222,
+"section_probs": {
+"mouth": 1.0066744172846612e-05,
+"esophagus": 0.0052147025841898466,
+"stomach": 0.9937464125906339,
+"small intestine": 0.0010268358215444623,
+"colon": 1.9822594589272853e-06
+},
+"first_label_probs": {
+"ulcer": 0.0006660857663329293,
+"erosion": 0.26871817707437756,
+"erythema": 0.7304517377179205,
+"IBD": 0.00011574835029188484,
+"foreign body": 4.825109107713059e-05
+}
+},
+{
+"order": 232,
+"row": 232,
+"galar_frame": 1225,
+"jpeg": "C:\\Users\\acer\\galar_data\\jpeg\\31\\001225.jpg",
+"status": "success",
+"section": "stomach",
+"findings": [
+{
+"label": "erythema",
+"confidence": 0.7
+},
+{
+"label": "ulcer",
+"confidence": 0.8
+}
+],
+"p_any": 1.0,
+"section_probs": {
+"mouth": 2.6052723164248706e-05,
+"esophagus": 0.009275411924101392,
+"stomach": 0.9461177377426812,
+"small intestine": 0.04156951224312857,
+"colon": 0.003011285366924575
+},
+"first_label_probs": {
+"ulcer": 0.7150449031912813,
+"erosion": 0.15954808376238913,
+"erythema": 0.12425617257169075,
+"active bleeding": 0.0005754202373193826,
+"IBD": 0.0005754202373193826
+}
+},
+{
+"order": 236,
+"row": 236,
+"galar_frame": 1245,
+"jpeg": "C:\\Users\\acer\\galar_data\\jpeg\\31\\001245.jpg",
+"status": "success",
+"section": "stomach",
+"findings": [],
+"p_any": 0.0,
+"section_probs": {
+"mouth": 6.141474985395512e-06,
+"esophagus": 7.885809977199812e-06,
+"stomach": 0.9995544802530766,
+"small intestine": 0.0004305506362680211,
+"colon": 9.418256927642862e-07
+},
+"first_label_probs": null
+},
+{
+"order": 240,
+"row": 240,
+"galar_frame": 1265,
+"jpeg": "C:\\Users\\acer\\galar_data\\jpeg\\31\\001265.jpg",
+"status": "success",
+"section": "stomach",
+"findings": [],
+"p_any": 0.0,
+"section_probs": {
+"mouth": 3.9875614986308894e-05,
+"esophagus": 0.0006237595663864472,
+"stomach": 0.9952656683218445,
+"small intestine": 0.004067423306981565,
+"colon": 3.273189801278284e-06
+},
+"first_label_probs": null
+},
+{
+"order": 244,
+"row": 244,
+"galar_frame": 1285,
+"jpeg": "C:\\Users\\acer\\galar_data\\jpeg\\31\\001285.jpg",
+"status": "success",
+"section": "stomach",
+"findings": [
+{
+"label": "erythema",
+"confidence": 0.7
+}
+],
+"p_any": 0.9999999969781419,
+"section_probs": {
+"mouth": 0.0003351136860827679,
+"esophagus": 7.477397044357866e-05,
+"stomach": 0.9989598190954215,
+"small intestine": 0.000626074789304342,
+"colon": 4.2184587477962574e-06
+},
+"first_label_probs": {
+"erosion": 0.029290962609518755,
+"erythema": 0.9699834651193713,
+"blood": 0.0006888574145285275,
+"hematin": 1.835742829064091e-05,
+"foreign body": 1.835742829064091e-05
+}
+},
+{
+"order": 246,
+"row": 246,
+"galar_frame": 1295,
+"jpeg": "C:\\Users\\acer\\galar_data\\jpeg\\31\\001295.jpg",
+"status": "success",
+"section": "stomach",
+"findings": [
+{
+"label": "erythema",
+"confidence": 0.7
+}
+],
+"p_any": 0.9999999999200804,
+"section_probs": {
+"mouth": 0.00011801156080342905,
+"esophagus": 0.001437675126780965,
+"stomach": 0.956257581614351,
+"small intestine": 0.04201502589026984,
+"colon": 0.0001717058077946831
+},
+"first_label_probs": {
+"erosion": 0.0052203730369870015,
+"erythema": 0.9947731241342441,
+"hematin": 3.907331973789559e-07,
+"IBD": 6.1120955715308445e-06
+}
+},
+{
+"order": 248,
+"row": 248,
+"galar_frame": 1305,
+"jpeg": "C:\\Users\\acer\\galar_data\\jpeg\\31\\001305.jpg",
+"status": "success",
+"section": "stomach",
+"findings": [],
+"p_any": 0.0,
+"section_probs": {
+"mouth": 5.51497009720153e-06,
+"esophagus": 0.0077656561315733955,
+"stomach": 0.8975878078520788,
+"small intestine": 0.0946050589237928,
+"colon": 3.596212245788055e-05
+},
+"first_label_probs": null
+},
+{
+"order": 250,
+"row": 250,
+"galar_frame": 1315,
+"jpeg": "C:\\Users\\acer\\galar_data\\jpeg\\31\\001315.jpg",
+"status": "success",
+"section": "stomach",
+"findings": [],
+"p_any": 0.0,
+"section_probs": {
+"mouth": 3.0590178411242887e-07,
+"esophagus": 3.927856658104851e-07,
+"stomach": 0.9999982465337431,
+"small intestine": 9.422438295371896e-07,
+"colon": 1.1253497739262754e-07
+},
+"first_label_probs": null
+},
+{
+"order": 252,
+"row": 252,
+"galar_frame": 1325,
+"jpeg": "C:\\Users\\acer\\galar_data\\jpeg\\31\\001325.jpg",
+"status": "success",
+"section": "stomach",
+"findings": [
+{
+"label": "erythema",
+"confidence": 0.8
+}
+],
+"p_any": 0.9999999804241125,
+"section_probs": {
+"mouth": 4.784170125412282e-06,
+"esophagus": 0.00017952465950452946,
+"stomach": 0.999802038980635,
+"small intestine": 1.3004722716164839e-05,
+"colon": 6.47467018974812e-07
+},
+"first_label_probs": {
+"erosion": 0.001926970170483274,
+"erythema": 0.9980651362536053,
+"IBD": 7.893575911564739e-06
+}
+},
+{
+"order": 256,
+"row": 256,
+"galar_frame": 1345,
+"jpeg": "C:\\Users\\acer\\galar_data\\jpeg\\31\\001345.jpg",
+"status": "success",
+"section": "stomach",
+"findings": [
+{
+"label": "erythema",
+"confidence": 0.8
+}
+],
+"p_any": 0.9999999999294713,
+"section_probs": {
+"mouth": 5.4478153994687705e-05,
+"esophagus": 0.059742550080546325,
+"stomach": 0.9345307187326626,
+"small intestine": 0.005556922779884499,
+"colon": 0.00011533025291178172
+},
+"first_label_probs": {
+"ulcer": 0.011244707683041408,
+"erosion": 0.09415078471406275,
+"erythema": 0.8932777741528897,
+"active bleeding": 0.0001415499797887157,
+"IBD": 0.0011851834702174026
+}
+},
+{
+"order": 257,
+"row": 257,
+"galar_frame": 1350,
+"jpeg": "C:\\Users\\acer\\galar_data\\jpeg\\31\\001350.jpg",
+"status": "success",
+"section": "stomach",
+"findings": [
+{
+"label": "erythema",
+"confidence": 0.8
+}
+],
+"p_any": 1.0,
+"section_probs": {
+"mouth": 0.0013180824500537707,
+"esophagus": 0.22166738466415434,
+"stomach": 0.7736951949615161,
+"small intestine": 0.0031619154248456118,
+"colon": 0.00015742249943019202
+},
+"first_label_probs": {
+"ulcer": 2.2484208963451616e-06,
+"erosion": 0.005220473675880437,
+"erythema": 0.9947321171622907,
+"IBD": 4.516074093240745e-05
+}
+},
+{
+"order": 258,
+"row": 258,
+"galar_frame": 1355,
+"jpeg": "C:\\Users\\acer\\galar_data\\jpeg\\31\\001355.jpg",
+"status": "success",
+"section": "stomach",
+"findings": [
+{
+"label": "erythema",
+"confidence": 0.8
+}
+],
+"p_any": 1.0,
+"section_probs": {
+"mouth": 2.5490857632343325e-06,
+"esophagus": 0.0019212566779125753,
+"stomach": 0.9952355986384082,
+"small intestine": 0.002795411971640684,
+"colon": 4.518362627530829e-05
+},
+"first_label_probs": {
+"ulcer": 0.00031916983138577593,
+"erosion": 0.0473751907448876,
+"erythema": 0.9514380458708783,
+"IBD": 0.0008675935528482922
+}
+},
+{
+"order": 260,
+"row": 260,
+"galar_frame": 1365,
+"jpeg": "C:\\Users\\acer\\galar_data\\jpeg\\31\\001365.jpg",
+"status": "success",
+"section": "stomach",
+"findings": [
+{
+"label": "erythema",
+"confidence": 0.7
+}
+],
+"p_any": 0.9999999803958457,
+"section_probs": {
+"mouth": 3.0496092293089923e-05,
+"esophagus": 0.00019885950172013255,
+"stomach": 0.9773484826515196,
+"small intestine": 0.020284220629297408,
+"colon": 0.0021379411251697187
+},
+"first_label_probs": {
+"erosion": 0.010972636437738277,
+"erythema": 0.9877252549287765,
+"blood": 0.0006190337879956732,
+"IBD": 0.00020097084665098087,
+"foreign body": 0.0004821039988386883
+}
+},
+{
+"order": 268,
+"row": 268,
+"galar_frame": 1405,
+"jpeg": "C:\\Users\\acer\\galar_data\\jpeg\\31\\001405.jpg",
+"status": "success",
+"section": "stomach",
+"findings": [
+{
+"label": "erythema",
+"confidence": 0.7
+}
+],
+"p_any": 1.0,
+"section_probs": {
+"mouth": 0.00012880370640959963,
+"esophagus": 0.003764196068189009,
+"stomach": 0.7173287984614263,
+"small intestine": 0.26389051751417164,
+"colon": 0.014887684249803508
+},
+"first_label_probs": {
+"erosion": 0.000335480606250808,
+"erythema": 0.9996515014062053,
+"active bleeding": 1.522467006317847e-08,
+"IBD": 1.3002762874027152e-05
+}
+},
+{
+"order": 270,
+"row": 270,
+"galar_frame": 1415,
+"jpeg": "C:\\Users\\acer\\galar_data\\jpeg\\31\\001415.jpg",
+"status": "success",
+"section": "stomach",
+"findings": [],
+"p_any": 0.0,
+"section_probs": {
+"mouth": 0.0034137279419365137,
+"esophagus": 0.019644647949823395,
+"stomach": 0.8353116863368059,
+"small intestine": 0.1130471436612442,
+"colon": 0.02858279411019009
+},
+"first_label_probs": null
+},
+{
+"order": 276,
+"row": 276,
+"galar_frame": 1445,
+"jpeg": "C:\\Users\\acer\\galar_data\\jpeg\\31\\001445.jpg",
+"status": "success",
+"section": "small intestine",
+"findings": [
+{
+"label": "erythema",
+"confidence": 0.6
+}
+],
+"p_any": 0.9999999917995056,
+"section_probs": {
+"mouth": 0.00012790445525237012,
+"esophagus": 0.010160709403267671,
+"stomach": 0.43204435771515365,
+"small intestine": 0.5547559364427878,
+"colon": 0.0029110919835386275
+},
+"first_label_probs": {
+"erosion": 0.015371235891080188,
+"erythema": 0.5768013714337068,
+"lymphangioectasis": 0.396429398578316,
+"celiac": 0.0049903096583864045,
+"foreign body": 0.0064076844385104635
+}
+},
+{
+"order": 278,
+"row": 278,
+"galar_frame": 1455,
+"jpeg": "C:\\Users\\acer\\galar_data\\jpeg\\31\\001455.jpg",
+"status": "success",
+"section": "stomach",
+"findings": [],
+"p_any": 0.0,
+"section_probs": {
+"mouth": 3.961558348223741e-05,
+"esophagus": 0.009693613670043205,
+"stomach": 0.9887754755367727,
+"small intestine": 0.001486563802977021,
+"colon": 4.731406724901642e-06
+},
+"first_label_probs": null
+},
+{
+"order": 282,
+"row": 282,
+"galar_frame": 1475,
+"jpeg": "C:\\Users\\acer\\galar_data\\jpeg\\31\\001475.jpg",
+"status": "success",
+"section": "stomach",
+"findings": [],
+"p_any": 0.0,
+"section_probs": {
+"mouth": 9.78774415919471e-06,
+"esophagus": 0.01561724461942586,
+"stomach": 0.9662047111309734,
+"small intestine": 0.01769665658166863,
+"colon": 0.0004715999237729433
+},
+"first_label_probs": null
+},
+{
+"order": 283,
+"row": 283,
+"galar_frame": 1480,
+"jpeg": "C:\\Users\\acer\\galar_data\\jpeg\\31\\001480.jpg",
+"status": "success",
+"section": "stomach",
+"findings": [],
+"p_any": 0.0,
+"section_probs": {
+"mouth": 7.88250802624537e-06,
+"esophagus": 0.0008040376775236654,
+"stomach": 0.9991359462179386,
+"small intestine": 5.140040905369639e-05,
+"colon": 7.331874577601683e-07
+},
+"first_label_probs": null
+},
+{
+"order": 285,
+"row": 285,
+"galar_frame": 1490,
+"jpeg": "C:\\Users\\acer\\galar_data\\jpeg\\31\\001490.jpg",
+"status": "success",
+"section": "stomach",
+"findings": [],
+"p_any": 0.0,
+"section_probs": {
+"mouth": 1.9934476424962127e-06,
+"esophagus": 0.0002610901169460441,
+"stomach": 0.9993552733454433,
+"small intestine": 0.00037988387859815633,
+"colon": 1.7592113699674716e-06
+},
+"first_label_probs": null
+},
+{
+"order": 287,
+"row": 287,
+"galar_frame": 1500,
+"jpeg": "C:\\Users\\acer\\galar_data\\jpeg\\31\\001500.jpg",
+"status": "success",
+"section": "small intestine",
+"findings": [],
+"p_any": 0.0,
+"section_probs": {
+"mouth": 1.9706035326519586e-06,
+"esophagus": 3.9580630016044966e-05,
+"stomach": 0.3207251669263218,
+"small intestine": 0.6789751837111261,
+"colon": 0.00025809812900333797
+},
+"first_label_probs": null
+},
+{
+"order": 288,
+"row": 288,
+"galar_frame": 1505,
+"jpeg": "C:\\Users\\acer\\galar_data\\jpeg\\31\\001505.jpg",
+"status": "success",
+"section": "esophagus",
+"findings": [
+{
+"label": "erythema",
+"confidence": 0.8
+}
+],
+"p_any": 0.9999999997538302,
+"section_probs": {
+"mouth": 0.0,
+"esophagus": 0.677212640154232,
+"stomach": 0.2491326076141759,
+"small intestine": 0.055588998635147,
+"colon": 0.018065753596445026
+},
+"first_label_probs": {
+"erosion": 0.22484490699257922,
+"erythema": 0.32714740929483077,
+"IBD": 0.2547826585385956,
+"esophagitis": 0.1363753297712348,
+"foreign body": 0.05684969540275955
+}
+},
+{
+"order": 289,
+"row": 289,
+"galar_frame": 1510,
+"jpeg": "C:\\Users\\acer\\galar_data\\jpeg\\31\\001510.jpg",
+"status": "success",
+"section": "stomach",
+"findings": [
+{
+"label": "erythema",
+"confidence": 0.8
+}
+],
+"p_any": 0.999999999986112,
+"section_probs": {
+"mouth": 0.00010826675982073352,
+"esophagus": 0.11872891877502632,
+"stomach": 0.8772946413940501,
+"small intestine": 0.001693577069169549,
+"colon": 0.002174596001933234
+},
+"first_label_probs": {
+"ulcer": 0.042312204854776,
+"erosion": 0.10150170285939684,
+"erythema": 0.8498633529120838,
+"active bleeding": 0.002387091251799448,
+"IBD": 0.003935648121943945
+}
+},
+{
+"order": 291,
+"row": 291,
+"galar_frame": 1520,
+"jpeg": "C:\\Users\\acer\\galar_data\\jpeg\\31\\001520.jpg",
+"status": "success",
+"section": "stomach",
+"findings": [
+{
+"label": "erythema",
+"confidence": 0.8
+}
+],
+"p_any": 0.9999999999622486,
+"section_probs": {
+"mouth": 0.0,
+"esophagus": 0.004015552549653121,
+"stomach": 0.5259335948643612,
+"small intestine": 0.15068249775856332,
+"colon": 0.31936835482742243
+},
+"first_label_probs": {
+"erosion": 0.002472077320450838,
+"erythema": 0.9973071708102352,
+"active bleeding": 8.91570293331854e-06,
+"blood": 8.91570293331854e-06,
+"IBD": 0.00020292046344737847
+}
+},
+{
+"order": 292,
+"row": 292,
+"galar_frame": 1525,
+"jpeg": "C:\\Users\\acer\\galar_data\\jpeg\\31\\001525.jpg",
+"status": "success",
+"section": "stomach",
+"findings": [
+{
+"label": "erythema",
+"confidence": 0.7
+}
+],
+"p_any": 0.9999999973534264,
+"section_probs": {
+"mouth": 0.00033360579009024274,
+"esophagus": 0.10481582346358408,
+"stomach": 0.8776121449942339,
+"small intestine": 0.016074027132081812,
+"colon": 0.0011643986200099723
+},
+"first_label_probs": {
+"erosion": 0.005214994457657467,
+"erythema": 0.9938020338282205,
+"blood": 1.8808206765513772e-05,
+"IBD": 5.793335537706962e-05,
+"foreign body": 0.0009062301519793534
+}
+},
+{
+"order": 293,
+"row": 293,
+"galar_frame": 1530,
+"jpeg": "C:\\Users\\acer\\galar_data\\jpeg\\31\\001530.jpg",
+"status": "success",
+"section": "stomach",
+"findings": [
+{
+"label": "erythema",
+"confidence": 0.8
+}
+],
+"p_any": 0.9999999865301894,
+"section_probs": {
+"mouth": 3.9555666750566715e-05,
+"esophagus": 0.010967690085765406,
+"stomach": 0.9872799985137759,
+"small intestine": 0.0016819497494680042,
+"colon": 3.08059842402529e-05
+},
+"first_label_probs": {
+"erosion": 0.012427069655783524,
+"erythema": 0.9872044195602185,
+"lymphangioectasis": 0.00010751521892978831,
+"IBD": 8.373293669461267e-05,
+"foreign body": 0.00017726262837352305
+}
+},
+{
+"order": 295,
+"row": 295,
+"galar_frame": 1540,
+"jpeg": "C:\\Users\\acer\\galar_data\\jpeg\\31\\001540.jpg",
+"status": "success",
+"section": "esophagus",
+"findings": [
+{
+"label": "esophagitis",
+"confidence": 0.8
+}
+],
+"p_any": 0.9999999881186732,
+"section_probs": {
+"mouth": 0.00016217534165945046,
+"esophagus": 0.6207465253365514,
+"stomach": 0.3765017995267035,
+"small intestine": 0.0025368491702712297,
+"colon": 5.2650624814423953e-05
+},
+"first_label_probs": {
+"erosion": 0.04290670520120744,
+"erythema": 0.24691104056945734,
+"blood": 0.0011434249632892872,
+"IBD": 0.037865034440175915,
+"esophagitis": 0.67117379482587
+}
+},
+{
+"order": 296,
+"row": 296,
+"galar_frame": 1545,
+"jpeg": "C:\\Users\\acer\\galar_data\\jpeg\\31\\001545.jpg",
+"status": "success",
+"section": "stomach",
+"findings": [],
+"p_any": 0.0,
+"section_probs": {
+"mouth": 1.3394471292375479e-06,
+"esophagus": 0.022977182532888846,
+"stomach": 0.9770146626113769,
+"small intestine": 5.2976161624302155e-06,
+"colon": 1.5177924424603287e-06
+},
+"first_label_probs": null
+},
+{
+"order": 305,
+"row": 305,
+"galar_frame": 1590,
+"jpeg": "C:\\Users\\acer\\galar_data\\jpeg\\31\\001590.jpg",
+"status": "success",
+"section": "small intestine",
+"findings": [
+{
+"label": "ulcer",
+"confidence": 0.8
+}
+],
+"p_any": 0.9999999881186732,
+"section_probs": {
+"mouth": 0.0,
+"esophagus": 0.0379174728630782,
+"stomach": 0.2181999908052445,
+"small intestine": 0.5931290699758268,
+"colon": 0.15075346635585044
+},
+"first_label_probs": {
+"ulcer": 0.6736332126597094,
+"erythema": 0.15030788662206226,
+"polyp": 0.055295181334184776,
+"cancer": 0.02959737775115235,
+"active bleeding": 0.09116634163289114
+}
+},
+{
+"order": 307,
+"row": 307,
+"galar_frame": 1600,
+"jpeg": "C:\\Users\\acer\\galar_data\\jpeg\\31\\001600.jpg",
+"status": "success",
+"section": "stomach",
+"findings": [
+{
+"label": "erythema",
+"confidence": 0.8
+}
+],
+"p_any": 1.0,
+"section_probs": {
+"mouth": 2.8106299406966422e-05,
+"esophagus": 0.0025300484440886747,
+"stomach": 0.6190824425061422,
+"small intestine": 0.37549248226975884,
+"colon": 0.002866920480603213
+},
+"first_label_probs": {
+"ulcer": 0.40291398137310797,
+"erosion": 0.19032308843237242,
+"erythema": 0.40291398137310797,
+"active bleeding": 0.00145313471220558,
+"IBD": 0.002395814109206049
+}
+},
+{
+"order": 309,
+"row": 309,
+"galar_frame": 1610,
+"jpeg": "C:\\Users\\acer\\galar_data\\jpeg\\31\\001610.jpg",
+"status": "success",
+"section": "stomach",
+"findings": [],
+"p_any": 0.0,
+"section_probs": {
+"mouth": 1.1471691009003368e-05,
+"esophagus": 0.00048778871407321523,
+"stomach": 0.9993719884504774,
+"small intestine": 0.00012333230130438878,
+"colon": 5.418843136033014e-06
+},
+"first_label_probs": null
+},
+{
+"order": 312,
+"row": 312,
+"galar_frame": 1625,
+"jpeg": "C:\\Users\\acer\\galar_data\\jpeg\\31\\001625.jpg",
+"status": "success",
+"section": "stomach",
+"findings": [],
+"p_any": 0.0,
+"section_probs": {
+"mouth": 2.3663376679486045e-06,
+"esophagus": 0.07583714355870913,
+"stomach": 0.9238855434009764,
+"small intestine": 0.0002735114462995732,
+"colon": 1.4352563468437216e-06
+},
+"first_label_probs": null
+},
+{
+"order": 313,
+"row": 313,
+"galar_frame": 1630,
+"jpeg": "C:\\Users\\acer\\galar_data\\jpeg\\31\\001630.jpg",
+"status": "success",
+"section": "stomach",
+"findings": [],
+"p_any": 0.0,
+"section_probs": {
+"mouth": 0.0001395762870242939,
+"esophagus": 0.001700387273730875,
+"stomach": 0.9981025566387152,
+"small intestine": 5.134724647128207e-05,
+"colon": 6.132554058388063e-06
+},
+"first_label_probs": null
+},
+{
+"order": 316,
+"row": 316,
+"galar_frame": 1645,
+"jpeg": "C:\\Users\\acer\\galar_data\\jpeg\\31\\001645.jpg",
+"status": "success",
+"section": "stomach",
+"findings": [
+{
+"label": "erythema",
+"confidence": 0.8
+}
+],
+"p_any": 0.9999999995400946,
+"section_probs": {
+"mouth": 0.000167829899675493,
+"esophagus": 0.01176578432085369,
+"stomach": 0.9346720186551292,
+"small intestine": 0.05273058699472495,
+"colon": 0.000663780129616638
+},
+"first_label_probs": {
+"ulcer": 0.00017584892398024132,
+"erosion": 0.020340651043617788,
+"erythema": 0.9793465487527039,
+"IBD": 0.00013695127969807588
+}
+},
+{
+"order": 318,
+"row": 318,
+"galar_frame": 1655,
+"jpeg": "C:\\Users\\acer\\galar_data\\jpeg\\31\\001655.jpg",
+"status": "success",
+"section": "stomach",
+"findings": [],
+"p_any": 0.0,
+"section_probs": {
+"mouth": 8.56261554809516e-06,
+"esophagus": 0.037138360797600786,
+"stomach": 0.9578109489374815,
+"small intestine": 0.0050261305774868155,
+"colon": 1.599707188277508e-05
+},
+"first_label_probs": null
+},
+{
+"order": 322,
+"row": 322,
+"galar_frame": 1675,
+"jpeg": "C:\\Users\\acer\\galar_data\\jpeg\\31\\001675.jpg",
+"status": "success",
+"section": "stomach",
+"findings": [
+{
+"label": "erythema",
+"confidence": 0.8
+}
+],
+"p_any": 0.9999999999572222,
+"section_probs": {
+"mouth": 1.3681992264910214e-06,
+"esophagus": 0.0019265679641319216,
+"stomach": 0.9979869130155137,
+"small intestine": 8.46474887610474e-05,
+"colon": 5.033323668527165e-07
+},
+"first_label_probs": {
+"ulcer": 2.0843874360756244e-07,
+"erosion": 0.008577715953453538,
+"erythema": 0.9914166999017533,
+"IBD": 5.375706049551688e-06
+}
+},
+{
+"order": 323,
+"row": 323,
+"galar_frame": 1680,
+"jpeg": "C:\\Users\\acer\\galar_data\\jpeg\\31\\001680.jpg",
+"status": "success",
+"section": "stomach",
+"findings": [
+{
+"label": "erythema",
+"confidence": 0.8
+}
+],
+"p_any": 0.9999999979388463,
+"section_probs": {
+"mouth": 9.409920380307195e-07,
+"esophagus": 0.0010319230707216602,
+"stomach": 0.9986697270229169,
+"small intestine": 0.00029565090975245285,
+"colon": 1.7580045710267998e-06
+},
+"first_label_probs": {
+"ulcer": 0.0010894094660282257,
+"erosion": 0.06739937703977941,
+"erythema": 0.9304197004403421,
+"IBD": 0.0008484329452281833,
+"foreign body": 0.00024308010862209345
+}
+},
+{
+"order": 326,
+"row": 326,
+"galar_frame": 1695,
+"jpeg": "C:\\Users\\acer\\galar_data\\jpeg\\31\\001695.jpg",
+"status": "success",
+"section": "stomach",
+"findings": [
+{
+"label": "erythema",
+"confidence": 0.8
+}
+],
+"p_any": 0.9999999999450722,
+"section_probs": {
+"mouth": 3.721066817097597e-06,
+"esophagus": 9.596757806753469e-05,
+"stomach": 0.9985009726628361,
+"small intestine": 0.0011691244402310804,
+"colon": 0.00023021425204806768
+},
+"first_label_probs": {
+"ulcer": 5.755714714832802e-05,
+"erosion": 0.01242888300577318,
+"erythema": 0.987348471792449,
+"IBD": 0.0001075309074811954,
+"foreign body": 5.755714714832802e-05
+}
+},
+{
+"order": 327,
+"row": 327,
+"galar_frame": 1700,
+"jpeg": "C:\\Users\\acer\\galar_data\\jpeg\\31\\001700.jpg",
+"status": "success",
+"section": "stomach",
+"findings": [
+{
+"label": "ulcer",
+"confidence": 0.9
+}
+],
+"p_any": 1.0,
+"section_probs": {
+"mouth": 1.6433505681175343e-05,
+"esophagus": 0.0003300757851366616,
+"stomach": 0.9839420480322009,
+"small intestine": 0.014035179526031095,
+"colon": 0.0016762631509501845
+},
+"first_label_probs": {
+"ulcer": 0.995314849681558,
+"erosion": 0.004067624299957748,
+"erythema": 0.0004287244470245428,
+"cancer": 1.0082632587381238e-05,
+"active bleeding": 0.0001787189388722026
+}
+},
+{
+"order": 328,
+"row": 328,
+"galar_frame": 1705,
+"jpeg": "C:\\Users\\acer\\galar_data\\jpeg\\31\\001705.jpg",
+"status": "success",
+"section": "stomach",
+"findings": [
+{
+"label": "ulcer",
+"confidence": 0.9
+}
+],
+"p_any": 1.0,
+"section_probs": {
+"mouth": 2.883784443793374e-05,
+"esophagus": 0.003777012255683687,
+"stomach": 0.7197711314881532,
+"small intestine": 0.2647890016231985,
+"colon": 0.011634016788526793
+},
+"first_label_probs": {
+"ulcer": 0.9390530122431341,
+"erosion": 0.02208441008725384,
+"erythema": 0.02208441008725384,
+"active bleeding": 0.015178378281392763,
+"IBD": 0.00159978930096544
+}
+},
+{
+"order": 330,
+"row": 330,
+"galar_frame": 1715,
+"jpeg": "C:\\Users\\acer\\galar_data\\jpeg\\31\\001715.jpg",
+"status": "success",
+"section": "small intestine",
+"findings": [
+{
+"label": "ulcer",
+"confidence": 0.8
+}
+],
+"p_any": 0.9999999998506905,
+"section_probs": {
+"mouth": 0.0,
+"esophagus": 0.22038238578249433,
+"stomach": 0.24972595953260998,
+"small intestine": 0.41172850132741357,
+"colon": 0.11816315335748205
+},
+"first_label_probs": {
+"ulcer": 0.9088453317018279,
+"erosion": 0.004208788872462232,
+"erythema": 0.006939119737914491,
+"active bleeding": 0.0746025678020814,
+"blood": 0.005404191885714047
+}
+},
+{
+"order": 334,
+"row": 334,
+"galar_frame": 1735,
+"jpeg": "C:\\Users\\acer\\galar_data\\jpeg\\31\\001735.jpg",
+"status": "success",
+"section": "small intestine",
+"findings": [
+{
+"label": "ulcer",
+"confidence": 0.85
+}
+],
+"p_any": 0.9999999999942106,
+"section_probs": {
+"mouth": 3.3585837099888305e-06,
+"esophagus": 0.004173537891118388,
+"stomach": 0.37568990833250676,
+"small intestine": 0.6194079430551853,
+"colon": 0.0007252521374794967
+},
+"first_label_probs": {
+"ulcer": 0.9851471302460043,
+"erosion": 0.00313550736788359,
+"erythema": 0.010943996059562205,
+"active bleeding": 0.0006996262611424473,
+"IBD": 7.374006540753034e-05
+}
+},
+{
+"order": 339,
+"row": 339,
+"galar_frame": 1760,
+"jpeg": "C:\\Users\\acer\\galar_data\\jpeg\\31\\001760.jpg",
+"status": "success",
+"section": "stomach",
+"findings": [
+{
+"label": "ulcer",
+"confidence": 0.8
+}
+],
+"p_any": 0.999999999868235,
+"section_probs": {
+"mouth": 1.218886736495137e-05,
+"esophagus": 0.028297338239824065,
+"stomach": 0.9370791450397608,
+"small intestine": 0.028297338239824065,
+"colon": 0.00631398961322623
+},
+"first_label_probs": {
+"ulcer": 0.3600129356143818,
+"erosion": 0.3177103005700793,
+"erythema": 0.3177103005700793,
+"IBD": 0.0024257480791548733,
+"foreign body": 0.0021407151663047075
+}
+},
+{
+"order": 344,
+"row": 344,
+"galar_frame": 1785,
+"jpeg": "C:\\Users\\acer\\galar_data\\jpeg\\31\\001785.jpg",
+"status": "success",
+"section": "stomach",
+"findings": [],
+"p_any": 0.0,
+"section_probs": {
+"mouth": 2.81253199411319e-05,
+"esophagus": 0.20112265727945272,
+"stomach": 0.7954555402578962,
+"small intestine": 0.0032508449824939743,
+"colon": 0.00014283216021582478
+},
+"first_label_probs": null
+},
+{
+"order": 345,
+"row": 345,
+"galar_frame": 1790,
+"jpeg": "C:\\Users\\acer\\galar_data\\jpeg\\31\\001790.jpg",
+"status": "success",
+"section": "stomach",
+"findings": [],
+"p_any": 0.0,
+"section_probs": {
+"mouth": 7.86181246140415e-06,
+"esophagus": 0.11901647083721384,
+"stomach": 0.8794193797129168,
+"small intestine": 0.0014981962640913456,
+"colon": 5.809137331658731e-05
+},
+"first_label_probs": null
+},
+{
+"order": 349,
+"row": 349,
+"galar_frame": 1810,
+"jpeg": "C:\\Users\\acer\\galar_data\\jpeg\\31\\001810.jpg",
+"status": "success",
+"section": "stomach",
+"findings": [],
+"p_any": 0.0,
+"section_probs": {
+"mouth": 1.1393741440759963e-05,
+"esophagus": 0.0014922856371065484,
+"stomach": 0.9925813056336955,
+"small intestine": 0.005902104187268813,
+"colon": 1.2910800488240543e-05
+},
+"first_label_probs": null
+},
+{
+"order": 351,
+"row": 351,
+"galar_frame": 1820,
+"jpeg": "C:\\Users\\acer\\galar_data\\jpeg\\31\\001820.jpg",
+"status": "success",
+"section": "stomach",
+"findings": [],
+"p_any": 0.0,
+"section_probs": {
+"mouth": 3.987234429539406e-05,
+"esophagus": 0.004067089687438356,
+"stomach": 0.9951840343111754,
+"small intestine": 0.0007067542133528013,
+"colon": 2.2494437381115924e-06
+},
+"first_label_probs": null
+},
+{
+"order": 354,
+"row": 354,
+"galar_frame": 1835,
+"jpeg": "C:\\Users\\acer\\galar_data\\jpeg\\31\\001835.jpg",
+"status": "success",
+"section": "stomach",
+"findings": [
+{
+"label": "erythema",
+"confidence": 0.8
+}
+],
+"p_any": 0.9999999999622486,
+"section_probs": {
+"mouth": 1.6636380395225384e-05,
+"esophagus": 0.0031703329325764094,
+"stomach": 0.9960889974116633,
+"small intestine": 0.0007073968949696155,
+"colon": 1.6636380395225384e-05
+},
+"first_label_probs": {
+"ulcer": 0.00010667265506470732,
+"erosion": 0.020340110765559874,
+"erythema": 0.9794799016072092,
+"IBD": 7.331497216614084e-05
+}
+},
+{
+"order": 360,
+"row": 360,
+"galar_frame": 1865,
+"jpeg": "C:\\Users\\acer\\galar_data\\jpeg\\31\\001865.jpg",
+"status": "success",
+"section": "stomach",
+"findings": [],
+"p_any": 0.0,
+"section_probs": {
+"mouth": 0.0,
+"esophagus": 0.002373795731522219,
+"stomach": 0.5808486643467303,
+"small intestine": 0.39921105960556375,
+"colon": 0.017566480316183773
+},
+"first_label_probs": null
+},
+{
+"order": 363,
+"row": 363,
+"galar_frame": 1880,
+"jpeg": "C:\\Users\\acer\\galar_data\\jpeg\\31\\001880.jpg",
+"status": "success",
+"section": "small intestine",
+"findings": [
+{
+"label": "erythema",
+"confidence": 0.7
+}
+],
+"p_any": 0.9999998873155305,
+"section_probs": {
+"mouth": 0.0,
+"esophagus": 0.0025351395913527646,
+"stomach": 0.2930222958430562,
+"small intestine": 0.620328205167634,
+"colon": 0.08411435939795697
+},
+"first_label_probs": {
+"ulcer": 0.032172022293377595,
+"erosion": 0.007178548486620198,
+"erythema": 0.6461923416672525,
+"polyp": 0.009217438711745655,
+"lymphangioectasis": 0.305239648841004
+}
+},
+{
+"order": 367,
+"row": 367,
+"galar_frame": 1900,
+"jpeg": "C:\\Users\\acer\\galar_data\\jpeg\\31\\001900.jpg",
+"status": "success",
+"section": "stomach",
+"findings": [
+{
+"label": "erythema",
+"confidence": 0.7
+}
+],
+"p_any": 0.9999999530261211,
+"section_probs": {
+"mouth": 0.0,
+"esophagus": 0.22120008786953568,
+"stomach": 0.46828058969453207,
+"small intestine": 0.2840265349980456,
+"colon": 0.026492787437886828
+},
+"first_label_probs": {
+"ulcer": 0.15770887672809242,
+"erosion": 0.10839162014538499,
+"erythema": 0.4286971737966613,
+"blood": 0.045184349690030885,
+"foreign body": 0.2600179796398304
+}
+},
+{
+"order": 368,
+"row": 368,
+"galar_frame": 1905,
+"jpeg": "C:\\Users\\acer\\galar_data\\jpeg\\31\\001905.jpg",
+"status": "success",
+"section": "stomach",
+"findings": [
+{
+"label": "ulcer",
+"confidence": 0.7
+}
+],
+"p_any": 0.9999999993308415,
+"section_probs": {
+"mouth": 0.0018134514930820283,
+"esophagus": 0.12713276469323237,
+"stomach": 0.5697695220075205,
+"small intestine": 0.26914006496758813,
+"colon": 0.03214419683857681
+},
+"first_label_probs": {
+"ulcer": 0.7087871431303483,
+"erosion": 0.10869602883486612,
+"erythema": 0.17920945478067823,
+"active bleeding": 0.0017569076738274804,
+"blood": 0.001550465580279858
+}
+},
+{
+"order": 369,
+"row": 369,
+"galar_frame": 1910,
+"jpeg": "C:\\Users\\acer\\galar_data\\jpeg\\31\\001910.jpg",
+"status": "success",
+"section": "small intestine",
+"findings": [],
+"p_any": 0.0,
+"section_probs": {
+"mouth": 0.0012396077014257675,
+"esophagus": 0.002043767584664356,
+"stomach": 0.2676807287611341,
+"small intestine": 0.6421326868961925,
+"colon": 0.08690320905658334
+},
+"first_label_probs": null
+},
+{
+"order": 378,
+"row": 378,
+"galar_frame": 1955,
+"jpeg": "C:\\Users\\acer\\galar_data\\jpeg\\31\\001955.jpg",
+"status": "success",
+"section": "small intestine",
+"findings": [
+{
+"label": "erythema",
+"confidence": 0.7
+},
+{
+"label": "ulcer",
+"confidence": 0.9
+}
+],
+"p_any": 1.0,
+"section_probs": {
+"mouth": 0.0,
+"esophagus": 0.2780059927885941,
+"stomach": 0.14880588483686302,
+"small intestine": 0.40449633271981406,
+"colon": 0.1686917896547288
+},
+"first_label_probs": {
+"ulcer": 0.9665319188764823,
+"erosion": 0.003949995040428277,
+"erythema": 0.02575720318483382,
+"cancer": 0.002114279987982566,
+"active bleeding": 0.0016466029102730228
+}
+},
+{
+"order": 379,
+"row": 379,
+"galar_frame": 1960,
+"jpeg": "C:\\Users\\acer\\galar_data\\jpeg\\31\\001960.jpg",
+"status": "success",
+"section": "stomach",
+"findings": [
+{
+"label": "erythema",
+"confidence": 0.8
+}
+],
+"p_any": 0.999999999996021,
+"section_probs": {
+"mouth": 0.000141631717009867,
+"esophagus": 0.13706768670760947,
+"stomach": 0.47841323499549077,
+"small intestine": 0.29017229503707015,
+"colon": 0.09420515154281983
+},
+"first_label_probs": {
+"ulcer": 0.12426457455440962,
+"erosion": 0.15955887212175074,
+"erythema": 0.7150932532635191,
+"active bleeding": 0.0005754591462185541,
+"IBD": 0.00050784091410185
+}
+},
+{
+"order": 380,
+"row": 380,
+"galar_frame": 1965,
+"jpeg": "C:\\Users\\acer\\galar_data\\jpeg\\31\\001965.jpg",
+"status": "success",
+"section": "stomach",
+"findings": [
+{
+"label": "ulcer",
+"confidence": 0.8
+}
+],
+"p_any": 0.9999999999771028,
+"section_probs": {
+"mouth": 0.00011505824853904241,
+"esophagus": 0.30268214551166456,
+"stomach": 0.4990384915662327,
+"small intestine": 0.16201407759376646,
+"colon": 0.036150227079797245
+},
+"first_label_probs": {
+"ulcer": 0.689836579911538,
+"erosion": 0.1539233465519066,
+"erythema": 0.1539233465519066,
+"active bleeding": 0.0015090113915541474,
+"IBD": 0.0008077155930947023
+}
+},
+{
+"order": 384,
+"row": 384,
+"galar_frame": 1985,
+"jpeg": "C:\\Users\\acer\\galar_data\\jpeg\\31\\001985.jpg",
+"status": "success",
+"section": "stomach",
+"findings": [
+{
+"label": "erythema",
+"confidence": 0.8
+}
+],
+"p_any": 0.9999999998308102,
+"section_probs": {
+"mouth": 1.4216253386572062e-05,
+"esophagus": 0.005735245951731777,
+"stomach": 0.964520065094713,
+"small intestine": 0.029125982224184645,
+"colon": 0.0006044904759841008
+},
+"first_label_probs": {
+"ulcer": 6.902069792607886e-06,
+"erosion": 0.008576844376669843,
+"erythema": 0.9913484207784168,
+"IBD": 5.779032282940564e-05,
+"foreign body": 1.0042452291340104e-05
+}
+},
+{
+"order": 386,
+"row": 386,
+"galar_frame": 1995,
+"jpeg": "C:\\Users\\acer\\galar_data\\jpeg\\31\\001995.jpg",
+"status": "success",
+"section": "stomach",
+"findings": [],
+"p_any": 0.0,
+"section_probs": {
+"mouth": 6.832161348570618e-06,
+"esophagus": 0.013997598704816847,
+"stomach": 0.9813074290646489,
+"small intestine": 0.0035391471987629344,
+"colon": 0.0011489928704227785
+},
+"first_label_probs": null
+},
+{
+"order": 395,
+"row": 395,
+"galar_frame": 2040,
+"jpeg": "C:\\Users\\acer\\galar_data\\jpeg\\31\\002040.jpg",
+"status": "success",
+"section": "stomach",
+"findings": [
+{
+"label": "erythema",
+"confidence": 0.8
+}
+],
+"p_any": 0.9999999999572222,
+"section_probs": {
+"mouth": 0.0,
+"esophagus": 0.0006875844012869201,
+"stomach": 0.8544254959547979,
+"small intestine": 0.11563391649962584,
+"colon": 0.02925300314428923
+},
+"first_label_probs": {
+"ulcer": 0.0010150617884042334,
+"erosion": 0.01590687082944291,
+"erythema": 0.9823804262976723,
+"IBD": 0.0006976410844806199
+}
+},
+{
+"order": 398,
+"row": 398,
+"galar_frame": 2055,
+"jpeg": "C:\\Users\\acer\\galar_data\\jpeg\\31\\002055.jpg",
+"status": "success",
+"section": "stomach",
+"findings": [
+{
+"label": "erythema",
+"confidence": 0.8
+}
+],
+"p_any": 0.9999999999934397,
+"section_probs": {
+"mouth": 2.3717432036895957e-05,
+"esophagus": 0.005121539245582982,
+"stomach": 0.9759926227951758,
+"small intestine": 0.012285933963311905,
+"colon": 0.006576186563892309
+},
+"first_label_probs": {
+"ulcer": 0.0034210962226632656,
+"erosion": 0.047226776603428965,
+"erythema": 0.9485751652313079,
+"active bleeding": 0.00010330815436040814,
+"IBD": 0.0006736537882393642
+}
+},
+{
+"order": 402,
+"row": 402,
+"galar_frame": 2075,
+"jpeg": "C:\\Users\\acer\\galar_data\\jpeg\\31\\002075.jpg",
+"status": "success",
+"section": "stomach",
+"findings": [
+{
+"label": "ulcer",
+"confidence": 0.9
+}
+],
+"p_any": 1.0,
+"section_probs": {
+"mouth": 4.15469189153253e-05,
+"esophagus": 0.0007364367587141179,
+"stomach": 0.9151317883680208,
+"small intestine": 0.07511859158887503,
+"colon": 0.008971636365474782
+},
+"first_label_probs": {
+"ulcer": 0.6903261320352211,
+"erosion": 0.056665419598152494,
+"erythema": 0.22411608204718042,
+"polyp": 0.02362166125961598,
+"cancer": 0.005270705059830075
+}
+},
+{
+"order": 404,
+"row": 404,
+"galar_frame": 2085,
+"jpeg": "C:\\Users\\acer\\galar_data\\jpeg\\31\\002085.jpg",
+"status": "success",
+"section": "stomach",
+"findings": [
+{
+"label": "ulcer",
+"confidence": 0.9
+}
+],
+"p_any": 1.0,
+"section_probs": {
+"mouth": 9.047183440162384e-05,
+"esophagus": 0.004359177100815697,
+"stomach": 0.5709395294753271,
+"small intestine": 0.39240061744635457,
+"colon": 0.03221020414310105
+},
+"first_label_probs": {
+"ulcer": 0.9857132513337044,
+"erosion": 0.005172548422690518,
+"erythema": 0.006641683643782713,
+"polyp": 0.0016792806079570168,
+"cancer": 0.0007932359918654914
+}
+},
+{
+"order": 419,
+"row": 419,
+"galar_frame": 2160,
+"jpeg": "C:\\Users\\acer\\galar_data\\jpeg\\31\\002160.jpg",
+"status": "success",
+"section": "stomach",
+"findings": [
+{
+"label": "ulcer",
+"confidence": 0.9
+}
+],
+"p_any": 0.9999999999572222,
+"section_probs": {
+"mouth": 0.00010457319582992097,
+"esophagus": 0.24277424674646453,
+"stomach": 0.4535620050527352,
+"small intestine": 0.2142475207810632,
+"colon": 0.08931165422390722
+},
+"first_label_probs": {
+"ulcer": 0.9294816084564959,
+"erosion": 0.017024049494208993,
+"erythema": 0.011700446698976713,
+"cancer": 0.024769845856109418,
+"active bleeding": 0.017024049494208993
+}
+},
+{
+"order": 420,
+"row": 420,
+"galar_frame": 2165,
+"jpeg": "C:\\Users\\acer\\galar_data\\jpeg\\31\\002165.jpg",
+"status": "success",
+"section": "stomach",
+"findings": [
+{
+"label": "ulcer",
+"confidence": 0.9
+}
+],
+"p_any": 0.9999999999915765,
+"section_probs": {
+"mouth": 0.0,
+"esophagus": 0.006531031311705072,
+"stomach": 0.45786064315621383,
+"small intestine": 0.40406059940074945,
+"colon": 0.13154772613133173
+},
+"first_label_probs": {
+"ulcer": 0.3770228099643307,
+"erosion": 0.09532629488055112,
+"erythema": 0.1386989406385649,
+"active bleeding": 0.29362565963600223,
+"hematin": 0.09532629488055112
+}
+},
+{
+"order": 425,
+"row": 425,
+"galar_frame": 2190,
+"jpeg": "C:\\Users\\acer\\galar_data\\jpeg\\31\\002190.jpg",
+"status": "success",
+"section": "small intestine",
+"findings": [
+{
+"label": "ulcer",
+"confidence": 0.8
+}
+],
+"p_any": 0.9999999995941349,
+"section_probs": {
+"mouth": 0.0,
+"esophagus": 0.013905194807008794,
+"stomach": 0.07061640602361106,
+"small intestine": 0.8602839399092262,
+"colon": 0.05519445926015395
+},
+"first_label_probs": {
+"ulcer": 0.4378924377426567,
+"erythema": 0.11071654696480843,
+"polyp": 0.26559518914722685,
+"cancer": 0.16109162528996915,
+"active bleeding": 0.024704200855338858
+}
+},
+{
+"order": 430,
+"row": 430,
+"galar_frame": 2215,
+"jpeg": "C:\\Users\\acer\\galar_data\\jpeg\\31\\002215.jpg",
+"status": "success",
+"section": "small intestine",
+"findings": [],
+"p_any": 0.0,
+"section_probs": {
+"mouth": 0.0006686809934939043,
+"esophagus": 0.003395842287159933,
+"stomach": 0.032218854562508996,
+"small intestine": 0.9415729488410991,
+"colon": 0.022143673315738036
+},
+"first_label_probs": null
+},
+{
+"order": 431,
+"row": 431,
+"galar_frame": 2220,
+"jpeg": "C:\\Users\\acer\\galar_data\\jpeg\\31\\002220.jpg",
+"status": "success",
+"section": "stomach",
+"findings": [
+{
+"label": "erythema",
+"confidence": 0.8
+}
+],
+"p_any": 1.0,
+"section_probs": {
+"mouth": 0.00010526466244555884,
+"esophagus": 0.02918697343583665,
+"stomach": 0.9665398166340772,
+"small intestine": 0.0027148114257395492,
+"colon": 0.0014531338419010277
+},
+"first_label_probs": {
+"ulcer": 0.2849269487535441,
+"erosion": 0.15251040561337914,
+"erythema": 0.2849269487535441,
+"active bleeding": 0.10481876668213799,
+"blood": 0.17281693019739477
+}
+},
+{
+"order": 437,
+"row": 437,
+"galar_frame": 2250,
+"jpeg": "C:\\Users\\acer\\galar_data\\jpeg\\31\\002250.jpg",
+"status": "success",
+"section": "small intestine",
+"findings": [
+{
+"label": "foreign body",
+"confidence": 0.9
+}
+],
+"p_any": 0.9999999981726149,
+"section_probs": {
+"mouth": 3.5389798942103945e-06,
+"esophagus": 0.0004090504590284107,
+"stomach": 0.04727980464231654,
+"small intestine": 0.9496402618643486,
+"colon": 0.00266734405441227
+},
+"first_label_probs": {
+"erythema": 0.003588519045912083,
+"blood": 0.0007066212968327044,
+"lymphangioectasis": 0.0005503172193082419,
+"IBD": 0.00015766852312657252,
+"foreign body": 0.9949968739148204
+}
+},
+{
+"order": 444,
+"row": 444,
+"galar_frame": 2285,
+"jpeg": "C:\\Users\\acer\\galar_data\\jpeg\\31\\002285.jpg",
+"status": "success",
+"section": "stomach",
+"findings": [
+{
+"label": "erythema",
+"confidence": 0.8
+}
+],
+"p_any": 1.0,
+"section_probs": {
+"mouth": 2.734455863251144e-05,
+"esophagus": 0.018188004383705964,
+"stomach": 0.6023039853930999,
+"small intestine": 0.3653158336080252,
+"colon": 0.014164832056536346
+},
+"first_label_probs": {
+"ulcer": 0.3068746830613341,
+"erosion": 0.18612890396629625,
+"erythema": 0.5059508174025817,
+"active bleeding": 0.0005227977848939297,
+"IBD": 0.0005227977848939297
+}
+},
+{
+"order": 446,
+"row": 446,
+"galar_frame": 2295,
+"jpeg": "C:\\Users\\acer\\galar_data\\jpeg\\31\\002295.jpg",
+"status": "success",
+"section": "esophagus",
+"findings": [
+{
+"label": "erythema",
+"confidence": 0.7
+},
+{
+"label": "ulcer",
+"confidence": 0.8
+}
+],
+"p_any": 1.0,
+"section_probs": {
+"mouth": 0.0,
+"esophagus": 0.45270822603888666,
+"stomach": 0.14697284257694607,
+"small intestine": 0.3111415101770068,
+"colon": 0.08917742120716034
+},
+"first_label_probs": {
+"ulcer": 0.7472037635505974,
+"erosion": 0.1471331447996266,
+"cancer": 0.05412725908668355,
+"IBD": 0.0225635985425368,
+"esophagitis": 0.02897223402055573
+}
+},
+{
+"order": 448,
+"row": 448,
+"galar_frame": 2305,
+"jpeg": "C:\\Users\\acer\\galar_data\\jpeg\\31\\002305.jpg",
+"status": "success",
+"section": "stomach",
+"findings": [
+{
+"label": "erythema",
+"confidence": 0.8
+}
+],
+"p_any": 1.0,
+"section_probs": {
+"mouth": 1.4019274931904854e-05,
+"esophagus": 0.001113688951229561,
+"stomach": 0.9511558075261665,
+"small intestine": 0.02534744369680461,
+"colon": 0.022369040550867497
+},
+"first_label_probs": {
+"ulcer": 0.027024626079852388,
+"erosion": 0.07346054999376314,
+"erythema": 0.8949327066489752,
+"active bleeding": 0.0009247318525289246,
+"IBD": 0.003657385424880373
+}
+},
+{
+"order": 449,
+"row": 449,
+"galar_frame": 2310,
+"jpeg": "C:\\Users\\acer\\galar_data\\jpeg\\31\\002310.jpg",
+"status": "success",
+"section": "stomach",
+"findings": [
+{
+"label": "erosion",
+"confidence": 0.9
+},
+{
+"label": "erythema",
+"confidence": 0.8
+}
+],
+"p_any": 1.0,
+"section_probs": {
+"mouth": 1.305320722687207e-06,
+"esophagus": 6.289387455435676e-05,
+"stomach": 0.9521223030294805,
+"small intestine": 0.047403378195496816,
+"colon": 0.0004101195797456931
+},
+"first_label_probs": {
+"ulcer": 0.19103713955645446,
+"erosion": 0.40443480806219584,
+"erythema": 0.40443480806219584,
+"active bleeding": 9.324431915382425e-05
+}
+},
+{
+"order": 451,
+"row": 451,
+"galar_frame": 2320,
+"jpeg": "C:\\Users\\acer\\galar_data\\jpeg\\31\\002320.jpg",
+"status": "success",
+"section": "esophagus",
+"findings": [
+{
+"label": "erythema",
+"confidence": 0.7
+},
+{
+"label": "ulcer",
+"confidence": 0.9
+}
+],
+"p_any": 1.0,
+"section_probs": {
+"mouth": 2.9407798702166008e-05,
+"esophagus": 0.9424705028911464,
+"stomach": 0.041409263927547714,
+"small intestine": 0.013443619705571471,
+"colon": 0.0026472056770321926
+},
+"first_label_probs": {
+"ulcer": 0.4913475264821134,
+"erosion": 0.29801733938536684,
+"erythema": 0.05868309353826943,
+"IBD": 0.027719930598850844,
+"esophagitis": 0.12423210999539952
+}
+},
+{
+"order": 452,
+"row": 452,
+"galar_frame": 2325,
+"jpeg": "C:\\Users\\acer\\galar_data\\jpeg\\31\\002325.jpg",
+"status": "success",
+"section": "stomach",
+"findings": [
+{
+"label": "ulcer",
+"confidence": 0.9
+}
+],
+"p_any": 1.0,
+"section_probs": {
+"mouth": 0.0,
+"esophagus": 0.0862609629461302,
+"stomach": 0.496397568204632,
+"small intestine": 0.34116872664495396,
+"colon": 0.07617274220428387
+},
+"first_label_probs": {
+"ulcer": 0.9221467743455088,
+"erosion": 0.040516301615457884,
+"erythema": 0.02784641971656555,
+"active bleeding": 0.009040408868079204,
+"IBD": 0.0004500954543885028
+}
+},
+{
+"order": 457,
+"row": 457,
+"galar_frame": 2350,
+"jpeg": "C:\\Users\\acer\\galar_data\\jpeg\\31\\002350.jpg",
+"status": "success",
+"section": "stomach",
+"findings": [
+{
+"label": "foreign body",
+"confidence": 0.9
+}
+],
+"p_any": 0.9999999998308102,
+"section_probs": {
+"mouth": 6.525646538227785e-06,
+"esophagus": 0.0004037274552624001,
+"stomach": 0.7299563629948321,
+"small intestine": 0.2685359388980773,
+"colon": 0.0010974450052897943
+},
+"first_label_probs": {
+"ulcer": 0.01340953451964198,
+"erosion": 0.0033904612878760732,
+"erythema": 0.04130427416354918,
+"blood": 0.0018147831522868823,
+"foreign body": 0.9400809468766458
+}
+},
+{
+"order": 467,
+"row": 467,
+"galar_frame": 2400,
+"jpeg": "C:\\Users\\acer\\galar_data\\jpeg\\31\\002400.jpg",
+"status": "success",
+"section": "stomach",
+"findings": [
+{
+"label": "erythema",
+"confidence": 0.8
+}
+],
+"p_any": 1.0,
+"section_probs": {
+"mouth": 7.405608740373591e-05,
+"esophagus": 0.02053370053727874,
+"stomach": 0.6799827736764287,
+"small intestine": 0.25015168278629196,
+"colon": 0.04925778691259689
+},
+"first_label_probs": {
+"ulcer": 0.06390827364541062,
+"erosion": 0.0497718135597874,
+"erythema": 0.8822265046415473,
+"active bleeding": 0.0031818055892562152,
+"IBD": 0.0009116025639984694
+}
+},
+{
+"order": 469,
+"row": 469,
+"galar_frame": 2410,
+"jpeg": "C:\\Users\\acer\\galar_data\\jpeg\\31\\002410.jpg",
+"status": "success",
+"section": "stomach",
+"findings": [
+{
+"label": "hematin",
+"confidence": 0.9
+}
+],
+"p_any": 0.9999999998973812,
+"section_probs": {
+"mouth": 1.0607125846316856e-05,
+"esophagus": 8.88123773548762e-05,
+"stomach": 0.5604672136245321,
+"small intestine": 0.436492304856634,
+"colon": 0.002941062015632656
+},
+"first_label_probs": {
+"ulcer": 0.3234722695598933,
+"erosion": 0.014212379636665983,
+"blood": 0.043777211220078084,
+"hematin": 0.6185381395833627
+}
+},
+{
+"order": 476,
+"row": 476,
+"galar_frame": 2445,
+"jpeg": "C:\\Users\\acer\\galar_data\\jpeg\\31\\002445.jpg",
+"status": "success",
+"section": "small intestine",
+"findings": [
+{
+"label": "erythema",
+"confidence": 0.7
+}
+],
+"p_any": 0.9999999999842628,
+"section_probs": {
+"mouth": 0.00011339740886547256,
+"esophagus": 0.09684805068931754,
+"stomach": 0.15967544119732205,
+"small intestine": 0.7156156796154466,
+"colon": 0.027747431089048317
+},
+"first_label_probs": {
+"ulcer": 0.3335088058082624,
+"erosion": 0.007843375335739809,
+"erythema": 0.6230764782193342,
+"active bleeding": 0.011412043775129575,
+"lymphangioectasis": 0.02415929686153388
+}
+},
+{
+"order": 479,
+"row": 479,
+"galar_frame": 2460,
+"jpeg": "C:\\Users\\acer\\galar_data\\jpeg\\31\\002460.jpg",
+"status": "success",
+"section": "stomach",
+"findings": [
+{
+"label": "erythema",
+"confidence": 0.7
+}
+],
+"p_any": 0.9999999966017321,
+"section_probs": {
+"mouth": 7.39983249901518e-05,
+"esophagus": 0.002776766659529631,
+"stomach": 0.8724341502169161,
+"small intestine": 0.10419740017765944,
+"colon": 0.020517684620904707
+},
+"first_label_probs": {
+"ulcer": 0.006554328776258347,
+"erosion": 0.02018875392997926,
+"erythema": 0.9727486394814263,
+"blood": 0.0002541389061680773,
+"foreign body": 0.0002541389061680773
+}
+},
+{
+"order": 480,
+"row": 480,
+"galar_frame": 2465,
+"jpeg": "C:\\Users\\acer\\galar_data\\jpeg\\31\\002465.jpg",
+"status": "success",
+"section": "stomach",
+"findings": [],
+"p_any": 0.0,
+"section_probs": {
+"mouth": 0.0,
+"esophagus": 0.08049519520021721,
+"stomach": 0.7637171481557755,
+"small intestine": 0.13271414051575697,
+"colon": 0.023073516128250374
+},
+"first_label_probs": null
+},
+{
+"order": 481,
+"row": 481,
+"galar_frame": 2470,
+"jpeg": "C:\\Users\\acer\\galar_data\\jpeg\\31\\002470.jpg",
+"status": "success",
+"section": "stomach",
+"findings": [
+{
+"label": "foreign body",
+"confidence": 0.9
+}
+],
+"p_any": 0.9999999990263799,
+"section_probs": {
+"mouth": 0.0,
+"esophagus": 0.00645093776731309,
+"stomach": 0.6580135412498546,
+"small intestine": 0.2743008537812218,
+"colon": 0.061234667201610575
+},
+"first_label_probs": {
+"ulcer": 0.0747839248478302,
+"erosion": 0.0069559885708895715,
+"erythema": 0.006138638368223893,
+"active bleeding": 0.0010667353966624714,
+"foreign body": 0.9110547128163938
+}
+},
+{
+"order": 483,
+"row": 483,
+"galar_frame": 2480,
+"jpeg": "C:\\Users\\acer\\galar_data\\jpeg\\31\\002480.jpg",
+"status": "success",
+"section": "stomach",
+"findings": [
+{
+"label": "blood",
+"confidence": 0.7
+}
+],
+"p_any": 0.9999999996418252,
+"section_probs": {
+"mouth": 0.0,
+"esophagus": 0.00012888190770576698,
+"stomach": 0.9216276226291291,
+"small intestine": 0.07565180213525918,
+"colon": 0.0025916933279059094
+},
+"first_label_probs": {
+"ulcer": 0.20140372153622604,
+"erosion": 0.1384226185204506,
+"erythema": 0.07409228852859562,
+"blood": 0.29304068570736386,
+"foreign body": 0.29304068570736386
+}
+},
+{
+"order": 484,
+"row": 484,
+"galar_frame": 2485,
+"jpeg": "C:\\Users\\acer\\galar_data\\jpeg\\31\\002485.jpg",
+"status": "success",
+"section": "stomach",
+"findings": [
+{
+"label": "ulcer",
+"confidence": 0.85
+}
+],
+"p_any": 0.9999999999705993,
+"section_probs": {
+"mouth": 3.098718937106466e-05,
+"esophagus": 0.0009055784157628609,
+"stomach": 0.7734171811368217,
+"small intestine": 0.22158773236978593,
+"colon": 0.004058520888258473
+},
+"first_label_probs": {
+"ulcer": 0.9132658363046458,
+"erosion": 0.05152293282499678,
+"erythema": 0.011496320252558326,
+"active bleeding": 0.008953343215132074,
+"foreign body": 0.014761567402666924
+}
+},
+{
+"order": 485,
+"row": 485,
+"galar_frame": 2490,
+"jpeg": "C:\\Users\\acer\\galar_data\\jpeg\\31\\002490.jpg",
+"status": "success",
+"section": "small intestine",
+"findings": [
+{
+"label": "foreign body",
+"confidence": 0.9
+}
+],
+"p_any": 0.9999999979388463,
+"section_probs": {
+"mouth": 0.0,
+"esophagus": 7.682262658468383e-08,
+"stomach": 0.006692507759114927,
+"small intestine": 0.9932563174909571,
+"colon": 5.109792730129381e-05
+},
+"first_label_probs": {
+"erythema": 0.0004877202922089237,
+"active bleeding": 1.8910967973856997e-05,
+"lymphangioectasis": 0.00023038275313256966,
+"IBD": 3.117891514802694e-05,
+"foreign body": 0.9992318070715366
+}
+},
+{
+"order": 486,
+"row": 486,
+"galar_frame": 2495,
+"jpeg": "C:\\Users\\acer\\galar_data\\jpeg\\31\\002495.jpg",
+"status": "success",
+"section": "stomach",
+"findings": [
+{
+"label": "erythema",
+"confidence": 0.8
+}
+],
+"p_any": 0.9999999999622486,
+"section_probs": {
+"mouth": 0.0,
+"esophagus": 8.609028082724438e-05,
+"stomach": 0.8957319844242319,
+"small intestine": 0.07352615870884521,
+"colon": 0.030655766586095732
+},
+"first_label_probs": {
+"ulcer": 0.0031058907385281315,
+"erosion": 0.020252951713450453,
+"erythema": 0.975841861913376,
+"active bleeding": 0.00010627773675406341,
+"IBD": 0.000693017897891307
+}
+},
+{
+"order": 489,
+"row": 489,
+"galar_frame": 2510,
+"jpeg": "C:\\Users\\acer\\galar_data\\jpeg\\31\\002510.jpg",
+"status": "success",
+"section": "small intestine",
+"findings": [
+{
+"label": "lymphangioectasis",
+"confidence": 0.9
+}
+],
+"p_any": 0.9999999804065681,
+"section_probs": {
+"mouth": 7.324730499706018e-06,
+"esophagus": 0.0,
+"stomach": 0.06725565360304427,
+"small intestine": 0.9284356595956552,
+"colon": 0.00430136207080074
+},
+"first_label_probs": {
+"ulcer": 0.004122733597880827,
+"erythema": 0.050225177157772485,
+"blood": 0.005293694725911482,
+"lymphangioectasis": 0.7856539575971714,
+"foreign body": 0.15470443692126384
+}
+},
+{
+"order": 494,
+"row": 494,
+"galar_frame": 2535,
+"jpeg": "C:\\Users\\acer\\galar_data\\jpeg\\31\\002535.jpg",
+"status": "success",
+"section": "stomach",
+"findings": [
+{
+"label": "ulcer",
+"confidence": 0.7
+}
+],
+"p_any": 0.999999999986112,
+"section_probs": {
+"mouth": 7.853931457202004e-06,
+"esophagus": 0.0003784236098013343,
+"stomach": 0.7753068992633616,
+"small intestine": 0.22212914567775327,
+"colon": 0.0021776775176265066
+},
+"first_label_probs": {
+"ulcer": 0.8807245018347208,
+"erosion": 0.049687076359902424,
+"erythema": 0.06379946892701933,
+"active bleeding": 0.0052369793190798555,
+"IBD": 0.0005519735592775371
+}
+},
+{
+"order": 500,
+"row": 500,
+"galar_frame": 2565,
+"jpeg": "C:\\Users\\acer\\galar_data\\jpeg\\31\\002565.jpg",
+"status": "success",
+"section": "stomach",
+"findings": [
+{
+"label": "erythema",
+"confidence": 0.8
+},
+{
+"label": "ulcer",
+"confidence": 0.9
+}
+],
+"p_any": 1.0,
+"section_probs": {
+"mouth": 5.740405282961338e-05,
+"esophagus": 0.09159343773246693,
+"stomach": 0.8690143415495998,
+"small intestine": 0.03818182544245387,
+"colon": 0.001152991222649815
+},
+"first_label_probs": {
+"ulcer": 0.8827058144794223,
+"erosion": 0.07245690556685085,
+"erythema": 0.043947334734198026,
+"active bleeding": 0.000710342507140524,
+"IBD": 0.0001796027123883403
+}
+},
+{
+"order": 502,
+"row": 502,
+"galar_frame": 2575,
+"jpeg": "C:\\Users\\acer\\galar_data\\jpeg\\31\\002575.jpg",
+"status": "success",
+"section": "esophagus",
+"findings": [
+{
+"label": "erythema",
+"confidence": 0.8
+}
+],
+"p_any": 1.0,
+"section_probs": {
+"mouth": 0.0,
+"esophagus": 0.38250598164743316,
+"stomach": 0.2320016053926461,
+"small intestine": 0.18068303195361585,
+"colon": 0.20480938100630497
+},
+"first_label_probs": {
+"ulcer": 0.014390630381379412,
+"erosion": 0.10633317518698825,
+"erythema": 0.5400044211534057,
+"IBD": 0.050228235405084046,
+"esophagitis": 0.2890435378731424
+}
+},
+{
+"order": 503,
+"row": 503,
+"galar_frame": 2580,
+"jpeg": "C:\\Users\\acer\\galar_data\\jpeg\\31\\002580.jpg",
+"status": "success",
+"section": "stomach",
+"findings": [
+{
+"label": "erythema",
+"confidence": 0.8
+}
+],
+"p_any": 1.0,
+"section_probs": {
+"mouth": 0.0014456949436659247,
+"esophagus": 0.029037559170667648,
+"stomach": 0.9615918957139299,
+"small intestine": 0.006479155228070579,
+"colon": 0.0014456949436659247
+},
+"first_label_probs": {
+"ulcer": 0.039626105992208886,
+"erosion": 0.057655644013414796,
+"erythema": 0.9018860153476451,
+"active bleeding": 0.0002669986019556465,
+"IBD": 0.0005652360447756645
+}
+},
+{
+"order": 504,
+"row": 504,
+"galar_frame": 2585,
+"jpeg": "C:\\Users\\acer\\galar_data\\jpeg\\31\\002585.jpg",
+"status": "success",
+"section": "stomach",
+"findings": [
+{
+"label": "erythema",
+"confidence": 0.8
+}
+],
+"p_any": 0.9999999999450722,
+"section_probs": {
+"mouth": 1.2847239975907993e-05,
+"esophagus": 0.0005462785444900685,
+"stomach": 0.9876947785453672,
+"small intestine": 0.005873047835083324,
+"colon": 0.005873047835083324
+},
+"first_label_probs": {
+"ulcer": 0.0006782541031531133,
+"erosion": 0.04196209547715615,
+"erythema": 0.9550528909646265,
+"blood": 0.0008708955074213467,
+"IBD": 0.0014358639476427556
+}
+},
+{
+"order": 507,
+"row": 507,
+"galar_frame": 2600,
+"jpeg": "C:\\Users\\acer\\galar_data\\jpeg\\31\\002600.jpg",
+"status": "success",
+"section": "stomach",
+"findings": [
+{
+"label": "erythema",
+"confidence": 0.8
+}
+],
+"p_any": 0.9999999999515263,
+"section_probs": {
+"mouth": 2.696028621038521e-05,
+"esophagus": 0.0024268876236998933,
+"stomach": 0.864031842713868,
+"small intestine": 0.0709240526201726,
+"colon": 0.06259025675604916
+},
+"first_label_probs": {
+"ulcer": 0.11442160939013342,
+"erosion": 0.1009767158755372,
+"erythema": 0.7461226182901255,
+"active bleeding": 0.005696716489467596,
+"IBD": 0.032782339954736193
+}
+},
+{
+"order": 512,
+"row": 512,
+"galar_frame": 2625,
+"jpeg": "C:\\Users\\acer\\galar_data\\jpeg\\31\\002625.jpg",
+"status": "success",
+"section": "stomach",
+"findings": [
+{
+"label": "erythema",
+"confidence": 0.8
+}
+],
+"p_any": 0.9999999999094393,
+"section_probs": {
+"mouth": 8.815389661198562e-06,
+"esophagus": 0.0021570547298607073,
+"stomach": 0.9860861659875169,
+"small intestine": 0.010954427804363953,
+"colon": 0.0007935360885973734
+},
+"first_label_probs": {
+"ulcer": 0.1207402432251853,
+"erosion": 0.08298347468728418,
+"erythema": 0.7873252866160966,
+"active bleeding": 0.0053049560522590335,
+"IBD": 0.003646039419174914
+}
+},
+{
+"order": 514,
+"row": 514,
+"galar_frame": 2635,
+"jpeg": "C:\\Users\\acer\\galar_data\\jpeg\\31\\002635.jpg",
+"status": "success",
+"section": "stomach",
+"findings": [
+{
+"label": "erythema",
+"confidence": 0.7
+}
+],
+"p_any": 0.9999999895147659,
+"section_probs": {
+"mouth": 2.0935856921522336e-05,
+"esophagus": 0.0031071566642426746,
+"stomach": 0.9762396039495008,
+"small intestine": 0.02026120658605476,
+"colon": 0.00037109694328022174
+},
+"first_label_probs": {
+"ulcer": 0.018922011469575836,
+"erosion": 0.3354006785293933,
+"erythema": 0.6266109617825635,
+"IBD": 0.010128222889657878,
+"foreign body": 0.00893812532880948
+}
+},
+{
+"order": 517,
+"row": 517,
+"galar_frame": 2650,
+"jpeg": "C:\\Users\\acer\\galar_data\\jpeg\\31\\002650.jpg",
+"status": "success",
+"section": "stomach",
+"findings": [
+{
+"label": "erythema",
+"confidence": 0.8
+}
+],
+"p_any": 0.9999999999771028,
+"section_probs": {
+"mouth": 0.0001282831937329154,
+"esophagus": 0.005454740199947235,
+"stomach": 0.8095552251579895,
+"small intestine": 0.10956138569243627,
+"colon": 0.07530036575589406
+},
+"first_label_probs": {
+"ulcer": 0.014462750759348017,
+"erosion": 0.07344790878626364,
+"erythema": 0.8947787052149564,
+"IBD": 0.014462750759348017,
+"foreign body": 0.0028478844800839476
+}
+},
+{
+"order": 529,
+"row": 529,
+"galar_frame": 2710,
+"jpeg": "C:\\Users\\acer\\galar_data\\jpeg\\31\\002710.jpg",
+"status": "success",
+"section": "stomach",
+"findings": [
+{
+"label": "erythema",
+"confidence": 0.8
+}
+],
+"p_any": 1.0,
+"section_probs": {
+"mouth": 7.79560210847046e-07,
+"esophagus": 0.0007544391680477675,
+"stomach": 0.9375024493290541,
+"small intestine": 0.05993252646165618,
+"colon": 0.001809805481030881
+},
+"first_label_probs": {
+"ulcer": 0.03771132128468371,
+"erosion": 0.09046475693268333,
+"erythema": 0.8583057162776829,
+"active bleeding": 0.00841453315766037,
+"IBD": 0.005103672347289571
+}
+},
+{
+"order": 532,
+"row": 532,
+"galar_frame": 2725,
+"jpeg": "C:\\Users\\acer\\galar_data\\jpeg\\31\\002725.jpg",
+"status": "success",
+"section": "stomach",
+"findings": [],
+"p_any": 0.0,
+"section_probs": {
+"mouth": 1.3684394419925925e-06,
+"esophagus": 5.13503112214509e-05,
+"stomach": 0.9981621301346508,
+"small intestine": 0.0017004887643178562,
+"colon": 8.466235036787758e-05
+},
+"first_label_probs": null
+},
+{
+"order": 539,
+"row": 539,
+"galar_frame": 2760,
+"jpeg": "C:\\Users\\acer\\galar_data\\jpeg\\31\\002760.jpg",
+"status": "success",
+"section": "stomach",
+"findings": [
+{
+"label": "erythema",
+"confidence": 0.8
+}
+],
+"p_any": 0.9999999999842628,
+"section_probs": {
+"mouth": 0.0,
+"esophagus": 0.0003586121342500507,
+"stomach": 0.6483859490627036,
+"small intestine": 0.23852786060460268,
+"colon": 0.11272757819844356
+},
+"first_label_probs": {
+"ulcer": 0.04595698727434457,
+"erosion": 0.07577026245650702,
+"erythema": 0.8146070907823729,
+"active bleeding": 0.03579133767686214,
+"blood": 0.027874321809913314
+}
+},
+{
+"order": 541,
+"row": 541,
+"galar_frame": 2770,
+"jpeg": "C:\\Users\\acer\\galar_data\\jpeg\\31\\002770.jpg",
+"status": "success",
+"section": "stomach",
+"findings": [
+{
+"label": "erythema",
+"confidence": 0.8
+}
+],
+"p_any": 0.9999999999915765,
+"section_probs": {
+"mouth": 7.819945461543883e-06,
+"esophagus": 0.003574846725795984,
+"stomach": 0.9912059184814981,
+"small intestine": 0.004050832037286728,
+"colon": 0.0011605828099575841
+},
+"first_label_probs": {
+"ulcer": 0.0015696559996541282,
+"erosion": 0.07563026145214798,
+"erythema": 0.9213652033872174,
+"active bleeding": 0.00021242983929723987,
+"IBD": 0.0012224493216833638
+}
+},
+{
+"order": 544,
+"row": 544,
+"galar_frame": 2785,
+"jpeg": "C:\\Users\\acer\\galar_data\\jpeg\\31\\002785.jpg",
+"status": "success",
+"section": "stomach",
+"findings": [
+{
+"label": "erythema",
+"confidence": 0.8
+}
+],
+"p_any": 1.0,
+"section_probs": {
+"mouth": 1.122997998841565e-05,
+"esophagus": 0.012315168423784637,
+"stomach": 0.7619124909288617,
+"small intestine": 0.21829158343881497,
+"colon": 0.007469527228550289
+},
+"first_label_probs": {
+"ulcer": 0.06512731778521029,
+"erosion": 0.13787453283322912,
+"erythema": 0.7934131555951403,
+"active bleeding": 0.0007234991478209078,
+"IBD": 0.002861494638599346
+}
+},
+{
+"order": 547,
+"row": 547,
+"galar_frame": 2800,
+"jpeg": "C:\\Users\\acer\\galar_data\\jpeg\\31\\002800.jpg",
+"status": "success",
+"section": "small intestine",
+"findings": [
+{
+"label": "ulcer",
+"confidence": 0.9
+}
+],
+"p_any": 1.0,
+"section_probs": {
+"mouth": 0.00023875946088355512,
+"esophagus": 0.05155768749614596,
+"stomach": 0.1799540114551915,
+"small intestine": 0.6281012165496352,
+"colon": 0.1401483250381437
+},
+"first_label_probs": {
+"ulcer": 0.9901437036016244,
+"erosion": 0.002454320860515016,
+"erythema": 0.006671535796345935,
+"active bleeding": 0.0007031746995715816,
+"IBD": 2.726504194319719e-05
+}
+},
+{
+"order": 549,
+"row": 549,
+"galar_frame": 2810,
+"jpeg": "C:\\Users\\acer\\galar_data\\jpeg\\31\\002810.jpg",
+"status": "success",
+"section": "esophagus",
+"findings": [
+{
+"label": "esophagitis",
+"confidence": 0.85
+}
+],
+"p_any": 1.0,
+"section_probs": {
+"mouth": 0.00249260465883172,
+"esophagus": 0.5382527317489635,
+"stomach": 0.36993533181101573,
+"small intestine": 0.08254372983155447,
+"colon": 0.006775601949634622
+},
+"first_label_probs": {
+"erosion": 0.027781451399658572,
+"erythema": 0.1410858516685193,
+"active bleeding": 0.0001457836773756718,
+"IBD": 0.019093893696237783,
+"esophagitis": 0.8118930195582087
+}
+},
+{
+"order": 551,
+"row": 551,
+"galar_frame": 2820,
+"jpeg": "C:\\Users\\acer\\galar_data\\jpeg\\31\\002820.jpg",
+"status": "success",
+"section": "small intestine",
+"findings": [
+{
+"label": "erythema",
+"confidence": 0.7
+}
+],
+"p_any": 0.9999999961290513,
+"section_probs": {
+"mouth": 8.160811067316224e-05,
+"esophagus": 0.0014465383734329812,
+"stomach": 0.45448884667750244,
+"small intestine": 0.45448884667750244,
+"colon": 0.08949416016088911
+},
+"first_label_probs": {
+"ulcer": 0.0016867787098597258,
+"erosion": 0.002454248541206667,
+"erythema": 0.9901145279103108,
+"IBD": 0.0045851399156432845,
+"foreign body": 0.0011593049229794575
+}
+},
+{
+"order": 566,
+"row": 566,
+"galar_frame": 2895,
+"jpeg": "C:\\Users\\acer\\galar_data\\jpeg\\31\\002895.jpg",
+"status": "success",
+"section": "small intestine",
+"findings": [
+{
+"label": "erythema",
+"confidence": 0.7
+}
+],
+"p_any": 0.9999999961290513,
+"section_probs": {
+"mouth": 0.0,
+"esophagus": 0.04994935795033781,
+"stomach": 0.03029581702984086,
+"small intestine": 0.8853735542644395,
+"colon": 0.03438127075538183
+},
+"first_label_probs": {
+"ulcer": 0.28002706107254854,
+"erosion": 0.01790153109436811,
+"erythema": 0.35956186377752286,
+"lymphangioectasis": 0.28002706107254854,
+"foreign body": 0.06248248298301191
+}
+},
+{
+"order": 569,
+"row": 569,
+"galar_frame": 2910,
+"jpeg": "C:\\Users\\acer\\galar_data\\jpeg\\31\\002910.jpg",
+"status": "success",
+"section": "colon",
+"findings": [
+{
+"label": "polyp",
+"confidence": 0.9
+}
+],
+"p_any": 0.9999999918277725,
+"section_probs": {
+"mouth": 1.6987522490799326e-05,
+"esophagus": 0.0,
+"stomach": 0.008799754509575949,
+"small intestine": 0.3741750830821012,
+"colon": 0.6170081748858322
+},
+"first_label_probs": {
+"ulcer": 0.15821586344401478,
+"erythema": 0.09596277203170221,
+"polyp": 0.6257558787042035,
+"cancer": 0.045329603816087034,
+"active bleeding": 0.07473588200399238
+}
+},
+{
+"order": 571,
+"row": 571,
+"galar_frame": 2920,
+"jpeg": "C:\\Users\\acer\\galar_data\\jpeg\\31\\002920.jpg",
+"status": "success",
+"section": "small intestine",
+"findings": [
+{
+"label": "foreign body",
+"confidence": 0.9
+}
+],
+"p_any": 0.999999999683912,
+"section_probs": {
+"mouth": 0.0,
+"esophagus": 0.0005311647032786769,
+"stomach": 0.21428713538964325,
+"small intestine": 0.7479355938819134,
+"colon": 0.03724610602516462
+},
+"first_label_probs": {
+"ulcer": 1.8923424054854407e-05,
+"erosion": 4.784590889271206e-06,
+"erythema": 7.484359399731e-05,
+"lymphangioectasis": 1.1477636876012762e-05,
+"foreign body": 0.9998899707541826
+}
+},
+{
+"order": 572,
+"row": 572,
+"galar_frame": 2925,
+"jpeg": "C:\\Users\\acer\\galar_data\\jpeg\\31\\002925.jpg",
+"status": "success",
+"section": "stomach",
+"findings": [
+{
+"label": "cancer",
+"confidence": 0.8
+}
+],
+"p_any": 0.9999999987498471,
+"section_probs": {
+"mouth": 0.0,
+"esophagus": 7.562776007790007e-05,
+"stomach": 0.7868739997267987,
+"small intestine": 0.10649181562455261,
+"colon": 0.10655855688857077
+},
+"first_label_probs": {
+"ulcer": 0.3247147046493945,
+"erosion": 0.04394535652481883,
+"erythema": 0.02352225431025086,
+"polyp": 0.07245364405096948,
+"cancer": 0.5353640404645664
+}
+},
+{
+"order": 573,
+"row": 573,
+"galar_frame": 2930,
+"jpeg": "C:\\Users\\acer\\galar_data\\jpeg\\31\\002930.jpg",
+"status": "success",
+"section": "stomach",
+"findings": [
+{
+"label": "ulcer",
+"confidence": 0.9
+}
+],
+"p_any": 1.0,
+"section_probs": {
+"mouth": 0.0,
+"esophagus": 0.007735281469420931,
+"stomach": 0.542285097031448,
+"small intestine": 0.32891253765481354,
+"colon": 0.12106708384431757
+},
+"first_label_probs": {
+"ulcer": 0.9308024142804374,
+"erosion": 0.03609112626157829,
+"erythema": 0.02810779739444612,
+"polyp": 0.0020361220140216432,
+"cancer": 0.0029625400495166118
+}
+},
+{
+"order": 574,
+"row": 574,
+"galar_frame": 2935,
+"jpeg": "C:\\Users\\acer\\galar_data\\jpeg\\31\\002935.jpg",
+"status": "success",
+"section": "stomach",
+"findings": [
+{
+"label": "ulcer",
+"confidence": 0.8
+}
+],
+"p_any": 0.9999999943833157,
+"section_probs": {
+"mouth": 4.709565401968608e-06,
+"esophagus": 8.798626523490512e-06,
+"stomach": 0.6764377011653162,
+"small intestine": 0.3195265450435171,
+"colon": 0.004022245599241287
+},
+"first_label_probs": {
+"ulcer": 0.585820434825332,
+"erosion": 0.020045672948244848,
+"polyp": 0.1018003271134524,
+"cancer": 0.015611585789286364,
+"foreign body": 0.27672197932368436
+}
+},
+{
+"order": 585,
+"row": 585,
+"galar_frame": 2990,
+"jpeg": "C:\\Users\\acer\\galar_data\\jpeg\\31\\002990.jpg",
+"status": "success",
+"section": "stomach",
+"findings": [
+{
+"label": "erythema",
+"confidence": 0.8
+}
+],
+"p_any": 0.9999999999450722,
+"section_probs": {
+"mouth": 0.0,
+"esophagus": 0.0013014922313168828,
+"stomach": 0.7639569782668266,
+"small intestine": 0.21887733886826183,
+"colon": 0.015864190633594743
+},
+"first_label_probs": {
+"ulcer": 0.07190493938044971,
+"erosion": 0.1522227578629454,
+"erythema": 0.7730509514232359,
+"active bleeding": 0.0019162017285143452,
+"IBD": 0.0009051496048546949
+}
+},
+{
+"order": 586,
+"row": 586,
+"galar_frame": 2995,
+"jpeg": "C:\\Users\\acer\\galar_data\\jpeg\\31\\002995.jpg",
+"status": "success",
+"section": "stomach",
+"findings": [],
+"p_any": 0.0,
+"section_probs": {
+"mouth": 4.182919433084158e-06,
+"esophagus": 0.0016875101401664576,
+"stomach": 0.9905438668441116,
+"small intestine": 0.007562895751268668,
+"colon": 0.00020154434502026809
+},
+"first_label_probs": null
+},
+{
+"order": 590,
+"row": 590,
+"galar_frame": 3015,
+"jpeg": "C:\\Users\\acer\\galar_data\\jpeg\\31\\003015.jpg",
+"status": "success",
+"section": "stomach",
+"findings": [],
+"p_any": 0.0,
+"section_probs": {
+"mouth": 1.649604105246409e-05,
+"esophagus": 0.0013104428544552635,
+"stomach": 0.9876862997149558,
+"small intestine": 0.010972203684402798,
+"colon": 1.4557705133707886e-05
+},
+"first_label_probs": null
+},
+{
+"order": 593,
+"row": 593,
+"galar_frame": 3030,
+"jpeg": "C:\\Users\\acer\\galar_data\\jpeg\\31\\003030.jpg",
+"status": "success",
+"section": "stomach",
+"findings": [
+{
+"label": "erythema",
+"confidence": 0.8
+}
+],
+"p_any": 1.0,
+"section_probs": {
+"mouth": 3.0318088131526515e-05,
+"esophagus": 0.001003997190998966,
+"stomach": 0.9716437485650126,
+"small intestine": 0.017796276027212798,
+"colon": 0.009525660128644184
+},
+"first_label_probs": {
+"ulcer": 0.192732317498982,
+"erosion": 0.2804238672804882,
+"erythema": 0.523900756414282,
+"active bleeding": 0.00147152940312396,
+"IBD": 0.00147152940312396
+}
+},
+{
+"order": 595,
+"row": 595,
+"galar_frame": 3040,
+"jpeg": "C:\\Users\\acer\\galar_data\\jpeg\\31\\003040.jpg",
+"status": "success",
+"section": "stomach",
+"findings": [
+{
+"label": "erythema",
+"confidence": 0.7
+},
+{
+"label": "ulcer",
+"confidence": 0.9
+}
+],
+"p_any": 1.0,
+"section_probs": {
+"mouth": 2.3532826216742518e-05,
+"esophagus": 0.0016497784856076803,
+"stomach": 0.9683959353327842,
+"small intestine": 0.029243023363858835,
+"colon": 0.0006877299915325687
+},
+"first_label_probs": {
+"ulcer": 0.9783179505846629,
+"erosion": 0.013954956084512405,
+"erythema": 0.007469549728715885,
+"cancer": 0.00012073402661613509,
+"active bleeding": 0.0001368095754926025
+}
+},
+{
+"order": 597,
+"row": 597,
+"galar_frame": 3050,
+"jpeg": "C:\\Users\\acer\\galar_data\\jpeg\\31\\003050.jpg",
+"status": "success",
+"section": "stomach",
+"findings": [],
+"p_any": 0.0,
+"section_probs": {
+"mouth": 3.0557028724671787e-07,
+"esophagus": 5.1389020772024636e-05,
+"stomach": 0.9989145775208138,
+"small intestine": 0.001032176074162959,
+"colon": 1.5518139639503179e-06
+},
+"first_label_probs": null
+},
+{
+"order": 598,
+"row": 598,
+"galar_frame": 3055,
+"jpeg": "C:\\Users\\acer\\galar_data\\jpeg\\31\\003055.jpg",
+"status": "success",
+"section": "stomach",
+"findings": [
+{
+"label": "erythema",
+"confidence": 0.8
+}
+],
+"p_any": 0.9999999998837177,
+"section_probs": {
+"mouth": 1.2018743912948118e-05,
+"esophagus": 0.014935070093728367,
+"stomach": 0.815427197732907,
+"small intestine": 0.16056713551264828,
+"colon": 0.009058577916803487
+},
+"first_label_probs": {
+"ulcer": 0.18054269756279206,
+"erosion": 0.18054269756279206,
+"erythema": 0.6301559329594545,
+"active bleeding": 0.0033067548525580483,
+"IBD": 0.005451917062403321
+}
+},
+{
+"order": 603,
+"row": 603,
+"galar_frame": 3080,
+"jpeg": "C:\\Users\\acer\\galar_data\\jpeg\\31\\003080.jpg",
+"status": "success",
+"section": "stomach",
+"findings": [],
+"p_any": 0.0,
+"section_probs": {
+"mouth": 3.2560439448032735e-06,
+"esophagus": 0.004046117039860305,
+"stomach": 0.9900521966506058,
+"small intestine": 0.005887065555537156,
+"colon": 1.136471005193038e-05
+},
+"first_label_probs": null
+},
+{
+"order": 608,
+"row": 608,
+"galar_frame": 3105,
+"jpeg": "C:\\Users\\acer\\galar_data\\jpeg\\31\\003105.jpg",
+"status": "success",
+"section": "stomach",
+"findings": [],
+"p_any": 0.0,
+"section_probs": {
+"mouth": 1.4399097860746112e-07,
+"esophagus": 0.0027989380883626774,
+"stomach": 0.9964909831478415,
+"small intestine": 0.0007076823749441292,
+"colon": 2.252397873000528e-06
+},
+"first_label_probs": null
+},
+{
+"order": 609,
+"row": 609,
+"galar_frame": 3110,
+"jpeg": "C:\\Users\\acer\\galar_data\\jpeg\\31\\003110.jpg",
+"status": "success",
+"section": "stomach",
+"findings": [
+{
+"label": "erythema",
+"confidence": 0.8
+}
+],
+"p_any": 1.0,
+"section_probs": {
+"mouth": 8.922666814280933e-06,
+"esophagus": 8.465590568974017e-05,
+"stomach": 0.9980861479107966,
+"small intestine": 0.0009101367583496328,
+"colon": 0.0009101367583496328
+},
+"first_label_probs": {
+"ulcer": 0.020604242740736474,
+"erosion": 0.19548761223231542,
+"erythema": 0.7731685047593546,
+"IBD": 0.0031597629623704997,
+"foreign body": 0.007579877305222881
+}
+},
+{
+"order": 612,
+"row": 612,
+"galar_frame": 3125,
+"jpeg": "C:\\Users\\acer\\galar_data\\jpeg\\31\\003125.jpg",
+"status": "success",
+"section": "small intestine",
+"findings": [
+{
+"label": "erythema",
+"confidence": 0.7
+}
+],
+"p_any": 0.9999999981810384,
+"section_probs": {
+"mouth": 4.7989072232633656e-05,
+"esophagus": 0.004319838616155209,
+"stomach": 0.3888594799075079,
+"small intestine": 0.565787204758323,
+"colon": 0.0409854876457812
+},
+"first_label_probs": {
+"ulcer": 0.04137327991037367,
+"erosion": 0.0033961256245092024,
+"erythema": 0.6471869874794531,
+"angiectasia": 0.00233412073115247,
+"lymphangioectasis": 0.30570948625451155
+}
+},
+{
+"order": 614,
+"row": 614,
+"galar_frame": 3135,
+"jpeg": "C:\\Users\\acer\\galar_data\\jpeg\\31\\003135.jpg",
+"status": "success",
+"section": "small intestine",
+"findings": [
+{
+"label": "ulcer",
+"confidence": 0.9
+}
+],
+"p_any": 1.0,
+"section_probs": {
+"mouth": 0.0,
+"esophagus": 0.03192085809571226,
+"stomach": 0.04644457447650725,
+"small intestine": 0.8232497807369032,
+"colon": 0.09838478669087726
+},
+"first_label_probs": {
+"ulcer": 0.9908586311444085,
+"erosion": 0.00029333847598165164,
+"polyp": 0.0019128071429096497,
+"cancer": 0.006676352940237402,
+"active bleeding": 0.00025887029646269334
+}
+},
+{
+"order": 615,
+"row": 615,
+"galar_frame": 3140,
+"jpeg": "C:\\Users\\acer\\galar_data\\jpeg\\31\\003140.jpg",
+"status": "success",
+"section": "stomach",
+"findings": [
+{
+"label": "ulcer",
+"confidence": 0.8
+}
+],
+"p_any": 1.0,
+"section_probs": {
+"mouth": 0.0001328246394195278,
+"esophagus": 0.011956493006572099,
+"stomach": 0.9498218860498223,
+"small intestine": 0.03682859121281399,
+"colon": 0.0012602050913720533
+},
+"first_label_probs": {
+"ulcer": 0.905825549788917,
+"erosion": 0.03512266812679932,
+"erythema": 0.05790749002439547,
+"cancer": 0.0005009979536688182,
+"active bleeding": 0.0006432941062193101
+}
+},
+{
+"order": 619,
+"row": 619,
+"galar_frame": 3160,
+"jpeg": "C:\\Users\\acer\\galar_data\\jpeg\\31\\003160.jpg",
+"status": "success",
+"section": "stomach",
+"findings": [
+{
+"label": "erythema",
+"confidence": 0.8
+}
+],
+"p_any": 1.0,
+"section_probs": {
+"mouth": 2.3781974623973837e-05,
+"esophagus": 0.012319367851155517,
+"stomach": 0.9786486054810807,
+"small intestine": 0.008466969445581365,
+"colon": 0.0005412752475585592
+},
+"first_label_probs": {
+"ulcer": 0.008762523511548296,
+"erosion": 0.09420600581595981,
+"erythema": 0.8938016973802817,
+"active bleeding": 0.00038499841390044436,
+"IBD": 0.0028447748783097053
+}
+},
+{
+"order": 625,
+"row": 625,
+"galar_frame": 3190,
+"jpeg": "C:\\Users\\acer\\galar_data\\jpeg\\31\\003190.jpg",
+"status": "success",
+"section": "stomach",
+"findings": [],
+"p_any": 0.0,
+"section_probs": {
+"mouth": 6.941959163750935e-06,
+"esophagus": 0.002800586209907876,
+"stomach": 0.9970777550617149,
+"small intestine": 0.00010859051175362263,
+"colon": 6.126257459878948e-06
+},
+"first_label_probs": null
+},
+{
+"order": 629,
+"row": 629,
+"galar_frame": 3210,
+"jpeg": "C:\\Users\\acer\\galar_data\\jpeg\\31\\003210.jpg",
+"status": "success",
+"section": "stomach",
+"findings": [
+{
+"label": "ulcer",
+"confidence": 0.8
+}
+],
+"p_any": 0.9999999998308102,
+"section_probs": {
+"mouth": 6.0226014743407364e-05,
+"esophagus": 0.006143220515547106,
+"stomach": 0.5529950877560632,
+"small intestine": 0.43067300737906233,
+"colon": 0.010128458334583923
+},
+"first_label_probs": {
+"ulcer": 0.971368596327947,
+"erosion": 0.02284439978094896,
+"erythema": 0.002407782022493244,
+"active bleeding": 0.00028756855388561357,
+"foreign body": 0.0030916533147251402
+}
+},
+{
+"order": 634,
+"row": 634,
+"galar_frame": 3235,
+"jpeg": "C:\\Users\\acer\\galar_data\\jpeg\\31\\003235.jpg",
+"status": "success",
+"section": "stomach",
+"findings": [
+{
+"label": "erythema",
+"confidence": 0.8
+}
+],
+"p_any": 0.999999998394772,
+"section_probs": {
+"mouth": 3.2853704752614054e-05,
+"esophagus": 0.0029573962544246365,
+"stomach": 0.9291862819041155,
+"small intestine": 0.03602846200893521,
+"colon": 0.03179500612777209
+},
+"first_label_probs": {
+"ulcer": 0.01885137045285591,
+"erosion": 0.42905521387620993,
+"erythema": 0.5509177997794484,
+"polyp": 0.00011209434618005702,
+"IBD": 0.0010635215453057053
+}
+},
+{
+"order": 635,
+"row": 635,
+"galar_frame": 3240,
+"jpeg": "C:\\Users\\acer\\galar_data\\jpeg\\31\\003240.jpg",
+"status": "success",
+"section": "small intestine",
+"findings": [
+{
+"label": "blood",
+"confidence": 0.7
+}
+],
+"p_any": 0.9999998873485572,
+"section_probs": {
+"mouth": 0.0002112311277737855,
+"esophagus": 0.011532828805863402,
+"stomach": 0.33703866182295295,
+"small intestine": 0.6296711174490978,
+"colon": 0.021546160794312187
+},
+"first_label_probs": {
+"ulcer": 0.04089779876263098,
+"erythema": 0.30219612937985685,
+"blood": 0.30219612937985685,
+"lymphangioectasis": 0.05251381309779864,
+"foreign body": 0.30219612937985685
+}
+},
+{
+"order": 647,
+"row": 647,
+"galar_frame": 3300,
+"jpeg": "C:\\Users\\acer\\galar_data\\jpeg\\31\\003300.jpg",
+"status": "success",
+"section": "stomach",
+"findings": [
+{
+"label": "ulcer",
+"confidence": 0.8
+}
+],
+"p_any": 0.999999999994891,
+"section_probs": {
+"mouth": 0.00015042750539618135,
+"esophagus": 0.028666408376890714,
+"stomach": 0.6524444473662284,
+"small intestine": 0.30819293445740176,
+"colon": 0.010545782294082907
+},
+"first_label_probs": {
+"ulcer": 0.9695370155402321,
+"erosion": 0.025837286298331246,
+"erythema": 0.003085823794566745,
+"active bleeding": 0.0014576399482056908,
+"blood": 8.223441866425104e-05
+}
+},
+{
+"order": 657,
+"row": 657,
+"galar_frame": 3350,
+"jpeg": "C:\\Users\\acer\\galar_data\\jpeg\\31\\003350.jpg",
+"status": "success",
+"section": "stomach",
+"findings": [
+{
+"label": "erythema",
+"confidence": 0.8
+}
+],
+"p_any": 0.9999999994693136,
+"section_probs": {
+"mouth": 1.4472882232406109e-05,
+"esophagus": 0.014006498893530794,
+"stomach": 0.9819313804644034,
+"small intestine": 0.004012929120213518,
+"colon": 3.47186396198144e-05
+},
+"first_label_probs": {
+"erosion": 0.005220818354789749,
+"erythema": 0.9947653974437085,
+"IBD": 1.0077058757427611e-05,
+"foreign body": 3.707142744334258e-06
+}
+},
+{
+"order": 659,
+"row": 659,
+"galar_frame": 3360,
+"jpeg": "C:\\Users\\acer\\galar_data\\jpeg\\31\\003360.jpg",
+"status": "success",
+"section": "stomach",
+"findings": [
+{
+"label": "erythema",
+"confidence": 0.8
+}
+],
+"p_any": 0.9999999997210531,
+"section_probs": {
+"mouth": 4.883691663224808e-05,
+"esophagus": 0.025298149132763164,
+"stomach": 0.9493060426572378,
+"small intestine": 0.02232553825078666,
+"colon": 0.0030214330425800432
+},
+"first_label_probs": {
+"ulcer": 0.00040734806489678297,
+"erosion": 0.05335206786192173,
+"erythema": 0.9456880306095659,
+"IBD": 0.0005230452687660369,
+"foreign body": 2.950819484949546e-05
+}
+},
+{
+"order": 661,
+"row": 661,
+"galar_frame": 3370,
+"jpeg": "C:\\Users\\acer\\galar_data\\jpeg\\31\\003370.jpg",
+"status": "success",
+"section": "stomach",
+"findings": [
+{
+"label": "erythema",
+"confidence": 0.8
+}
+],
+"p_any": 0.9999999999200804,
+"section_probs": {
+"mouth": 1.0644165742054668e-05,
+"esophagus": 2.2533699052757797e-05,
+"stomach": 0.9272809976040125,
+"small intestine": 0.06717201016891299,
+"colon": 0.005513814362279738
+},
+"first_label_probs": {
+"ulcer": 6.914042945564267e-06,
+"erosion": 0.006693616413106406,
+"erythema": 0.9930705078869437,
+"IBD": 0.00022896165700416897
+}
+},
+{
+"order": 662,
+"row": 662,
+"galar_frame": 3375,
+"jpeg": "C:\\Users\\acer\\galar_data\\jpeg\\31\\003375.jpg",
+"status": "success",
+"section": "stomach",
+"findings": [],
+"p_any": 0.0,
+"section_probs": {
+"mouth": 2.035463400706647e-05,
+"esophagus": 0.032477687734473376,
+"stomach": 0.9491371629105834,
+"small intestine": 0.01738405353174791,
+"colon": 0.0009807411891882233
+},
+"first_label_probs": null
+},
+{
+"order": 663,
+"row": 663,
+"galar_frame": 3380,
+"jpeg": "C:\\Users\\acer\\galar_data\\jpeg\\31\\003380.jpg",
+"status": "success",
+"section": "stomach",
+"findings": [
+{
+"label": "erythema",
+"confidence": 0.8
+}
+],
+"p_any": 0.9999999999572222,
+"section_probs": {
+"mouth": 9.357823298865067e-06,
+"esophagus": 0.07582722757012397,
+"stomach": 0.9237647419299233,
+"small intestine": 0.0003511497286663758,
+"colon": 4.752294798752367e-05
+},
+"first_label_probs": {
+"erosion": 0.00407135827410909,
+"erythema": 0.9958763457812477,
+"IBD": 5.123264501821352e-05,
+"foreign body": 1.0632996248713233e-06
+}
+},
+{
+"order": 668,
+"row": 668,
+"galar_frame": 3405,
+"jpeg": "C:\\Users\\acer\\galar_data\\jpeg\\31\\003405.jpg",
+"status": "success",
+"section": "stomach",
+"findings": [
+{
+"label": "erythema",
+"confidence": 0.8
+}
+],
+"p_any": 0.9999999985833912,
+"section_probs": {
+"mouth": 3.173341349629286e-05,
+"esophagus": 0.2913761080813146,
+"stomach": 0.6989749469285524,
+"small intestine": 0.008798796055834373,
+"colon": 0.0008184155208022347
+},
+"first_label_probs": {
+"ulcer": 0.000354188186656096,
+"erosion": 0.06749632106318094,
+"erythema": 0.9317579714032843,
+"IBD": 0.000354188186656096,
+"foreign body": 3.733116022252539e-05
+}
+},
+{
+"order": 669,
+"row": 669,
+"galar_frame": 3410,
+"jpeg": "C:\\Users\\acer\\galar_data\\jpeg\\31\\003410.jpg",
+"status": "success",
+"section": "stomach",
+"findings": [
+{
+"label": "erythema",
+"confidence": 0.8
+}
+],
+"p_any": 0.9999999999771028,
+"section_probs": {
+"mouth": 7.787868246610711e-06,
+"esophagus": 0.006651297117417053,
+"stomach": 0.9871400173257262,
+"small intestine": 0.005869749104290397,
+"colon": 0.00033114858431981917
+},
+"first_label_probs": {
+"ulcer": 0.0012685838681273313,
+"erosion": 0.0420097281405427,
+"erythema": 0.9561370053863295,
+"IBD": 0.00046668592448578924,
+"foreign body": 0.0001179966805147514
+}
+},
+{
+"order": 670,
+"row": 670,
+"galar_frame": 3415,
+"jpeg": "C:\\Users\\acer\\galar_data\\jpeg\\31\\003415.jpg",
+"status": "success",
+"section": "stomach",
+"findings": [
+{
+"label": "erythema",
+"confidence": 0.8
+}
+],
+"p_any": 1.0,
+"section_probs": {
+"mouth": 2.523978273560087e-06,
+"esophagus": 0.01240476977248512,
+"stomach": 0.9854329204089592,
+"small intestine": 0.0019023330571784262,
+"colon": 0.00025745278310361367
+},
+"first_label_probs": {
+"ulcer": 1.744931196273413e-06,
+"erosion": 0.008576533108162176,
+"erythema": 0.9912437341397832,
+"IBD": 0.00017798782085840065
+}
+},
+{
+"order": 674,
+"row": 674,
+"galar_frame": 3435,
+"jpeg": "C:\\Users\\acer\\galar_data\\jpeg\\31\\003435.jpg",
+"status": "success",
+"section": "small intestine",
+"findings": [
+{
+"label": "ulcer",
+"confidence": 0.8
+}
+],
+"p_any": 0.9999999998308102,
+"section_probs": {
+"mouth": 1.4582049375764923e-05,
+"esophagus": 0.00017764572845493603,
+"stomach": 0.22075113884967576,
+"small intestine": 0.7704971828356468,
+"colon": 0.00855945053684665
+},
+"first_label_probs": {
+"ulcer": 0.888614610022495,
+"erosion": 0.0022026553988107865,
+"erythema": 0.10612988052016006,
+"active bleeding": 0.002495935557801736,
+"lymphangioectasis": 0.000556918500732462
+}
+},
+{
+"order": 679,
+"row": 679,
+"galar_frame": 3460,
+"jpeg": "C:\\Users\\acer\\galar_data\\jpeg\\31\\003460.jpg",
+"status": "success",
+"section": "stomach",
+"findings": [
+{
+"label": "erythema",
+"confidence": 0.7
+}
+],
+"p_any": 0.9999999993308415,
+"section_probs": {
+"mouth": 0.0,
+"esophagus": 0.026044106571762576,
+"stomach": 0.6716863613253585,
+"small intestine": 0.24709960324685237,
+"colon": 0.05516992885602663
+},
+"first_label_probs": {
+"erosion": 0.0004878541950277654,
+"erythema": 0.9995061445509906,
+"blood": 1.2092696478208877e-06,
+"IBD": 4.220765798943996e-06,
+"foreign body": 5.712185348754936e-07
+}
+},
+{
+"order": 686,
+"row": 686,
+"galar_frame": 3495,
+"jpeg": "C:\\Users\\acer\\galar_data\\jpeg\\31\\003495.jpg",
+"status": "success",
+"section": "stomach",
+"findings": [],
+"p_any": 0.0,
+"section_probs": {
+"mouth": 3.2861101125445355e-06,
+"esophagus": 0.0004877019829616581,
+"stomach": 0.9991942954434097,
+"small intestine": 0.00029580620546889404,
+"colon": 1.891025804729828e-05
+},
+"first_label_probs": null
+},
+{
+"order": 689,
+"row": 689,
+"galar_frame": 3510,
+"jpeg": "C:\\Users\\acer\\galar_data\\jpeg\\31\\003510.jpg",
+"status": "success",
+"section": "stomach",
+"findings": [],
+"p_any": 0.0,
+"section_probs": {
+"mouth": 5.081101477446406e-06,
+"esophagus": 0.0014088486145454363,
+"stomach": 0.9370838681910382,
+"small intestine": 0.059905767464761346,
+"colon": 0.001596434628177503
+},
+"first_label_probs": null
+},
+{
+"order": 696,
+"row": 696,
+"galar_frame": 3545,
+"jpeg": "C:\\Users\\acer\\galar_data\\jpeg\\31\\003545.jpg",
+"status": "success",
+"section": "stomach",
+"findings": [
+{
+"label": "erythema",
+"confidence": 0.8
+}
+],
+"p_any": 1.0,
+"section_probs": {
+"mouth": 4.265840054044211e-05,
+"esophagus": 0.004351275150397631,
+"stomach": 0.9396138003652126,
+"small intestine": 0.0467806165181713,
+"colon": 0.009211649565678102
+},
+"first_label_probs": {
+"ulcer": 0.00022793673791783763,
+"erosion": 0.010982607072552435,
+"erythema": 0.988622782871992,
+"active bleeding": 1.0014841324232045e-05,
+"IBD": 0.0001566584762135175
+}
+},
+{
+"order": 705,
+"row": 705,
+"galar_frame": 3590,
+"jpeg": "C:\\Users\\acer\\galar_data\\jpeg\\31\\003590.jpg",
+"status": "success",
+"section": "stomach",
+"findings": [
+{
+"label": "active bleeding",
+"confidence": 0.8
+},
+{
+"label": "blood",
+"confidence": 0.7
+}
+],
+"p_any": 0.999999999994891,
+"section_probs": {
+"mouth": 0.0,
+"esophagus": 0.16201626800520003,
+"stomach": 0.49904523850843646,
+"small intestine": 0.30268623773897047,
+"colon": 0.03625225574739305
+},
+"first_label_probs": {
+"ulcer": 0.10417766229927304,
+"erosion": 0.043427710711460565,
+"erythema": 0.08113364497722221,
+"active bleeding": 0.5995010542474178,
+"blood": 0.17175992776462629
+}
+},
+{
+"order": 706,
+"row": 706,
+"galar_frame": 3595,
+"jpeg": "C:\\Users\\acer\\galar_data\\jpeg\\31\\003595.jpg",
+"status": "success",
+"section": "small intestine",
+"findings": [],
+"p_any": 0.0,
+"section_probs": {
+"mouth": 0.0,
+"esophagus": 0.05635940635295188,
+"stomach": 0.07236691022662277,
+"small intestine": 0.7780176060820253,
+"colon": 0.09325607733840008
+},
+"first_label_probs": null
+},
+{
+"order": 715,
+"row": 715,
+"galar_frame": 3640,
+"jpeg": "C:\\Users\\acer\\galar_data\\jpeg\\31\\003640.jpg",
+"status": "success",
+"section": "stomach",
+"findings": [
+{
+"label": "ulcer",
+"confidence": 0.8
+}
+],
+"p_any": 1.0,
+"section_probs": {
+"mouth": 5.7922094735934685e-05,
+"esophagus": 0.014173069281727086,
+"stomach": 0.6828967210602969,
+"small intestine": 0.2846737063730263,
+"colon": 0.018198581190213853
+},
+"first_label_probs": {
+"ulcer": 0.9797341838466688,
+"erosion": 0.013975157567031361,
+"erythema": 0.0021431598253447456,
+"cancer": 0.0035334731905558537,
+"active bleeding": 0.0006140255703993169
+}
+},
+{
+"order": 718,
+"row": 718,
+"galar_frame": 3655,
+"jpeg": "C:\\Users\\acer\\galar_data\\jpeg\\31\\003655.jpg",
+"status": "success",
+"section": "small intestine",
+"findings": [
+{
+"label": "erythema",
+"confidence": 0.7
+}
+],
+"p_any": 0.99999988731553,
+"section_probs": {
+"mouth": 0.0,
+"esophagus": 0.010862617907415167,
+"stomach": 0.02299616229045505,
+"small intestine": 0.8629246236825816,
+"colon": 0.10321659611954821
+},
+"first_label_probs": {
+"ulcer": 0.062114186242409636,
+"erythema": 0.40503537329325034,
+"polyp": 0.27837646959555024,
+"lymphangioectasis": 0.21679981250966765,
+"foreign body": 0.03767415835912209
+}
+},
+{
+"order": 719,
+"row": 719,
+"galar_frame": 3660,
+"jpeg": "C:\\Users\\acer\\galar_data\\jpeg\\31\\003660.jpg",
+"status": "success",
+"section": "stomach",
+"findings": [],
+"p_any": 0.0,
+"section_probs": {
+"mouth": 0.00031883580676571555,
+"esophagus": 0.03685240860666389,
+"stomach": 0.8387569538314515,
+"small intestine": 0.11351340991345797,
+"colon": 0.010558391841660958
+},
+"first_label_probs": null
+},
+{
+"order": 722,
+"row": 722,
+"galar_frame": 3675,
+"jpeg": "C:\\Users\\acer\\galar_data\\jpeg\\31\\003675.jpg",
+"status": "success",
+"section": "stomach",
+"findings": [
+{
+"label": "erythema",
+"confidence": 0.7
+}
+],
+"p_any": 0.999999997905531,
+"section_probs": {
+"mouth": 9.233636651242143e-06,
+"esophagus": 0.17948608702576088,
+"stomach": 0.7098812448836839,
+"small intestine": 0.1088638147729739,
+"colon": 0.0017596196809300556
+},
+"first_label_probs": {
+"ulcer": 0.07955888681794414,
+"erosion": 0.07021047118991408,
+"erythema": 0.6661384035961658,
+"active bleeding": 0.01566607368070225,
+"blood": 0.16842616471527364
+}
+},
+{
+"order": 724,
+"row": 724,
+"galar_frame": 3685,
+"jpeg": "C:\\Users\\acer\\galar_data\\jpeg\\31\\003685.jpg",
+"status": "success",
+"section": "stomach",
+"findings": [],
+"p_any": 0.0,
+"section_probs": {
+"mouth": 0.00031971474569737144,
+"esophagus": 0.07823161889805366,
+"stomach": 0.655025325363643,
+"small intestine": 0.2126555880615125,
+"colon": 0.053767752931093496
+},
+"first_label_probs": null
+},
+{
+"order": 725,
+"row": 725,
+"galar_frame": 3690,
+"jpeg": "C:\\Users\\acer\\galar_data\\jpeg\\31\\003690.jpg",
+"status": "success",
+"section": "colon",
+"findings": [],
+"p_any": 0.0,
+"section_probs": {
+"mouth": 0.001497948937639061,
+"esophagus": 0.13484106620093253,
+"stomach": 0.08178524083920649,
+"small intestine": 0.366536019984038,
+"colon": 0.41533972403818403
+},
+"first_label_probs": null
+},
+{
+"order": 726,
+"row": 726,
+"galar_frame": 3695,
+"jpeg": "C:\\Users\\acer\\galar_data\\jpeg\\31\\003695.jpg",
+"status": "success",
+"section": "stomach",
+"findings": [
+{
+"label": "erythema",
+"confidence": 0.7
+}
+],
+"p_any": 0.9999999993308415,
+"section_probs": {
+"mouth": 1.361410713752671e-06,
+"esophagus": 0.0014929681309409336,
+"stomach": 0.9930352606972412,
+"small intestine": 0.005210970801544656,
+"colon": 0.00025943895955944657
+},
+"first_label_probs": {
+"ulcer": 0.0006669354089838205,
+"erosion": 0.06004253318087277,
+"erythema": 0.9391219037309081,
+"IBD": 0.00016862767923534245
+}
+},
+{
+"order": 729,
+"row": 729,
+"galar_frame": 3710,
+"jpeg": "C:\\Users\\acer\\galar_data\\jpeg\\31\\003710.jpg",
+"status": "success",
+"section": "stomach",
+"findings": [
+{
+"label": "erythema",
+"confidence": 0.8
+}
+],
+"p_any": 0.999999999782756,
+"section_probs": {
+"mouth": 1.2037400711134372e-05,
+"esophagus": 0.05220943625979507,
+"stomach": 0.9254344008472856,
+"small intestine": 0.021764131045534523,
+"colon": 0.0005799944466736458
+},
+"first_label_probs": {
+"ulcer": 2.7276818317510556e-06,
+"erosion": 0.060090083926101684,
+"erythema": 0.9398368405504397,
+"IBD": 7.034784162681155e-05
+}
+},
+{
+"order": 731,
+"row": 731,
+"galar_frame": 3720,
+"jpeg": "C:\\Users\\acer\\galar_data\\jpeg\\31\\003720.jpg",
+"status": "success",
+"section": "stomach",
+"findings": [
+{
+"label": "erythema",
+"confidence": 0.8
+}
+],
+"p_any": 1.0,
+"section_probs": {
+"mouth": 3.230562741682984e-05,
+"esophagus": 0.26177521029155254,
+"stomach": 0.7115787972765726,
+"small intestine": 0.024348887473282777,
+"colon": 0.0022647993311753203
+},
+"first_label_probs": {
+"ulcer": 0.12567297830539137,
+"erosion": 0.23478803367751483,
+"erythema": 0.6382200454852188,
+"active bleeding": 0.0006594712659374642,
+"IBD": 0.0006594712659374642
+}
+},
+{
+"order": 732,
+"row": 732,
+"galar_frame": 3725,
+"jpeg": "C:\\Users\\acer\\galar_data\\jpeg\\31\\003725.jpg",
+"status": "success",
+"section": "stomach",
+"findings": [
+{
+"label": "erythema",
+"confidence": 0.6
+},
+{
+"label": "ulcer",
+"confidence": 0.8
+}
+],
+"p_any": 0.9999999999925664,
+"section_probs": {
+"mouth": 1.0050372022437357e-05,
+"esophagus": 0.005899421952714886,
+"stomach": 0.99213022313988,
+"small intestine": 0.0019152618929369014,
+"colon": 4.504264244578898e-05
+},
+"first_label_probs": {
+"ulcer": 0.9464783626815095,
+"erosion": 0.032386708593667844,
+"erythema": 0.013500788755095684,
+"cancer": 0.0004076884945413504,
+"active bleeding": 0.007226451475185635
+}
+},
+{
+"order": 735,
+"row": 735,
+"galar_frame": 3740,
+"jpeg": "C:\\Users\\acer\\galar_data\\jpeg\\31\\003740.jpg",
+"status": "success",
+"section": "stomach",
+"findings": [
+{
+"label": "erythema",
+"confidence": 0.7
+}
+],
+"p_any": 0.9999999998837177,
+"section_probs": {
+"mouth": 0.00039456595035555504,
+"esophagus": 0.006993848813939792,
+"stomach": 0.7133919735430089,
+"small intestine": 0.2624422405631945,
+"colon": 0.016777371129501256
+},
+"first_label_probs": {
+"ulcer": 0.4095419175963364,
+"erosion": 0.055425471415165684,
+"erythema": 0.5258622313927325,
+"cancer": 0.0040150076828234516,
+"active bleeding": 0.005155371912941866
+}
+},
+{
+"order": 744,
+"row": 744,
+"galar_frame": 3785,
+"jpeg": "C:\\Users\\acer\\galar_data\\jpeg\\31\\003785.jpg",
+"status": "success",
+"section": "stomach",
+"findings": [
+{
+"label": "erythema",
+"confidence": 0.6
+},
+{
+"label": "ulcer",
+"confidence": 0.8
+}
+],
+"p_any": 1.0,
+"section_probs": {
+"mouth": 5.731041731335665e-05,
+"esophagus": 0.08069907647157183,
+"stomach": 0.8675968352500528,
+"small intestine": 0.03364038000412983,
+"colon": 0.018006397856932206
+},
+"first_label_probs": {
+"ulcer": 0.9463055427992783,
+"erosion": 0.025218188519990678,
+"erythema": 0.022254973257686175,
+"cancer": 0.00496575574708654,
+"active bleeding": 0.0012555396759584576
+}
+},
+{
+"order": 754,
+"row": 754,
+"galar_frame": 3835,
+"jpeg": "C:\\Users\\acer\\galar_data\\jpeg\\31\\003835.jpg",
+"status": "success",
+"section": "stomach",
+"findings": [
+{
+"label": "erythema",
+"confidence": 0.7
+}
+],
+"p_any": 0.9999999991407833,
+"section_probs": {
+"mouth": 8.269207095216175e-05,
+"esophagus": 0.012272591482744736,
+"stomach": 0.8603750864602691,
+"small intestine": 0.11643910601582565,
+"colon": 0.010830523970208316
+},
+"first_label_probs": {
+"ulcer": 0.3400852035592143,
+"erosion": 0.1606448752434923,
+"erythema": 0.38536702232404035,
+"cancer": 0.08598700540708668,
+"hematin": 0.027915893466166446
+}
+},
+{
+"order": 756,
+"row": 756,
+"galar_frame": 3845,
+"jpeg": "C:\\Users\\acer\\galar_data\\jpeg\\31\\003845.jpg",
+"status": "success",
+"section": "stomach",
+"findings": [],
+"p_any": 0.0,
+"section_probs": {
+"mouth": 0.000599197028505124,
+"esophagus": 0.019842680411252624,
+"stomach": 0.5117494726744334,
+"small intestine": 0.39855089005522726,
+"colon": 0.06925775983058163
+},
+"first_label_probs": null
+},
+{
+"order": 790,
+"row": 790,
+"galar_frame": 4015,
+"jpeg": "C:\\Users\\acer\\galar_data\\jpeg\\31\\004015.jpg",
+"status": "success",
+"section": "stomach",
+"findings": [
+{
+"label": "erythema",
+"confidence": 0.7
+}
+],
+"p_any": 0.9999999677032061,
+"section_probs": {
+"mouth": 0.00022007508100155198,
+"esophagus": 0.012015692291079105,
+"stomach": 0.7433845586755979,
+"small intestine": 0.24134163117013077,
+"colon": 0.003038042782190649
+},
+"first_label_probs": {
+"erosion": 0.01359338683911159,
+"erythema": 0.9529699895439578,
+"active bleeding": 0.00015100888733867918,
+"IBD": 0.0006767748799096707,
+"foreign body": 0.0326088398496823
+}
+},
+{
+"order": 793,
+"row": 793,
+"galar_frame": 4030,
+"jpeg": "C:\\Users\\acer\\galar_data\\jpeg\\31\\004030.jpg",
+"status": "success",
+"section": "stomach",
+"findings": [
+{
+"label": "erythema",
+"confidence": 0.7
+}
+],
+"p_any": 0.9999999991407833,
+"section_probs": {
+"mouth": 3.6569660967340534e-05,
+"esophagus": 4.1438854754320226e-05,
+"stomach": 0.7108515960505848,
+"small intestine": 0.26150768791091694,
+"colon": 0.02756270752277667
+},
+"first_label_probs": {
+"ulcer": 0.015385350391513368,
+"erosion": 0.02874361867262311,
+"erythema": 0.9518579232722219,
+"IBD": 0.0009835525444452306,
+"foreign body": 0.0030295551191964
+}
+},
+{
+"order": 801,
+"row": 801,
+"galar_frame": 4070,
+"jpeg": "C:\\Users\\acer\\galar_data\\jpeg\\31\\004070.jpg",
+"status": "success",
+"section": "stomach",
+"findings": [
+{
+"label": "erythema",
+"confidence": 0.6
+},
+{
+"label": "ulcer",
+"confidence": 0.8
+}
+],
+"p_any": 0.999999999994891,
+"section_probs": {
+"mouth": 0.0,
+"esophagus": 0.001432214443524091,
+"stomach": 0.7419054494207119,
+"small intestine": 0.18758307395687157,
+"colon": 0.06907926217889243
+},
+"first_label_probs": {
+"ulcer": 0.6452492270174142,
+"erosion": 0.11212750268716755,
+"erythema": 0.20948175361227142,
+"cancer": 0.008122489051515795,
+"active bleeding": 0.02501902763163119
+}
+},
+{
+"order": 802,
+"row": 802,
+"galar_frame": 4075,
+"jpeg": "C:\\Users\\acer\\galar_data\\jpeg\\31\\004075.jpg",
+"status": "success",
+"section": "stomach",
+"findings": [
+{
+"label": "erythema",
+"confidence": 0.8
+}
+],
+"p_any": 1.0,
+"section_probs": {
+"mouth": 0.0,
+"esophagus": 0.00040691925671309083,
+"stomach": 0.6492770416841531,
+"small intestine": 0.1641629447847228,
+"colon": 0.18615309427441099
+},
+"first_label_probs": {
+"ulcer": 0.01074042655814961,
+"erosion": 0.01770796972281383,
+"erythema": 0.966822387708565,
+"active bleeding": 0.003951182120154996,
+"IBD": 0.0007780338903165795
+}
+},
+{
+"order": 803,
+"row": 803,
+"galar_frame": 4080,
+"jpeg": "C:\\Users\\acer\\galar_data\\jpeg\\31\\004080.jpg",
+"status": "success",
+"section": "esophagus",
+"findings": [
+{
+"label": "IBD",
+"confidence": 0.6
+}
+],
+"p_any": 1.0,
+"section_probs": {
+"mouth": 0.0,
+"esophagus": 0.4437506188807757,
+"stomach": 0.39160854668228184,
+"small intestine": 0.0873796777367114,
+"colon": 0.07726115670023105
+},
+"first_label_probs": {
+"ulcer": 0.11574648599339826,
+"erosion": 0.24503531277088286,
+"erythema": 0.24503531277088286,
+"IBD": 0.3146315695838439,
+"esophagitis": 0.07955131888099207
+}
+},
+{
+"order": 804,
+"row": 804,
+"galar_frame": 4085,
+"jpeg": "C:\\Users\\acer\\galar_data\\jpeg\\31\\004085.jpg",
+"status": "success",
+"section": "stomach",
+"findings": [
+{
+"label": "erythema",
+"confidence": 0.8
+}
+],
+"p_any": 0.9999999999771028,
+"section_probs": {
+"mouth": 5.276038177790471e-06,
+"esophagus": 2.3645562636089914e-05,
+"stomach": 0.973035135454966,
+"small intestine": 0.025930508036433233,
+"colon": 0.0010054349077868
+},
+"first_label_probs": {
+"ulcer": 1.0061685214363581e-05,
+"erosion": 0.0066951385506606766,
+"erythema": 0.9932497064194704,
+"IBD": 4.509334465439537e-05
+}
+},
+{
+"order": 806,
+"row": 806,
+"galar_frame": 4095,
+"jpeg": "C:\\Users\\acer\\galar_data\\jpeg\\31\\004095.jpg",
+"status": "success",
+"section": "stomach",
+"findings": [
+{
+"label": "ulcer",
+"confidence": 0.9
+}
+],
+"p_any": 1.0,
+"section_probs": {
+"mouth": 0.0006480372391875931,
+"esophagus": 0.08487612865167171,
+"stomach": 0.8052822874598423,
+"small intestine": 0.08487612865167171,
+"colon": 0.024317417997626566
+},
+"first_label_probs": {
+"ulcer": 0.7805397682972424,
+"erosion": 0.08226828631822661,
+"erythema": 0.13563747355690856,
+"active bleeding": 0.0011734940793357075,
+"IBD": 0.00038097774828675245
+}
+},
+{
+"order": 808,
+"row": 808,
+"galar_frame": 4105,
+"jpeg": "C:\\Users\\acer\\galar_data\\jpeg\\31\\004105.jpg",
+"status": "success",
+"section": "stomach",
+"findings": [
+{
+"label": "erythema",
+"confidence": 0.8
+}
+],
+"p_any": 1.0,
+"section_probs": {
+"mouth": 2.8137848927208066e-05,
+"esophagus": 0.0009317975843699008,
+"stomach": 0.9017707478644994,
+"small intestine": 0.03962104149245297,
+"colon": 0.0576482752097506
+},
+"first_label_probs": {
+"ulcer": 0.4436000271043807,
+"erosion": 0.09898054508964828,
+"erythema": 0.4436000271043807,
+"active bleeding": 0.010432472699159576,
+"IBD": 0.003386928002430779
+}
+},
+{
+"order": 812,
+"row": 812,
+"galar_frame": 4125,
+"jpeg": "C:\\Users\\acer\\galar_data\\jpeg\\31\\004125.jpg",
+"status": "success",
+"section": "stomach",
+"findings": [
+{
+"label": "ulcer",
+"confidence": 0.8
+}
+],
+"p_any": 0.9999999997538302,
+"section_probs": {
+"mouth": 9.364076171478652e-05,
+"esophagus": 8.263768216896128e-05,
+"stomach": 0.669620074195393,
+"small intestine": 0.3163061260938603,
+"colon": 0.013897521266863076
+},
+"first_label_probs": {
+"ulcer": 0.3708862626362305,
+"erosion": 0.19852111075673812,
+"erythema": 0.19852111075673812,
+"polyp": 0.1751942653404748,
+"cancer": 0.05687725050981856
+}
+},
+{
+"order": 815,
+"row": 815,
+"galar_frame": 4140,
+"jpeg": "C:\\Users\\acer\\galar_data\\jpeg\\31\\004140.jpg",
+"status": "success",
+"section": "stomach",
+"findings": [
+{
+"label": "erythema",
+"confidence": 0.8
+}
+],
+"p_any": 0.9999999999740539,
+"section_probs": {
+"mouth": 0.0001417847280498278,
+"esophagus": 0.02104271940237465,
+"stomach": 0.6149584033438954,
+"small intestine": 0.3291635134536108,
+"colon": 0.03469357907206938
+},
+"first_label_probs": {
+"ulcer": 0.06307176208369863,
+"erosion": 0.06307176208369863,
+"erythema": 0.8706788187303915,
+"active bleeding": 0.0010194600851059486,
+"IBD": 0.002158197017105252
+}
+},
+{
+"order": 817,
+"row": 817,
+"galar_frame": 4150,
+"jpeg": "C:\\Users\\acer\\galar_data\\jpeg\\31\\004150.jpg",
+"status": "success",
+"section": "stomach",
+"findings": [
+{
+"label": "erythema",
+"confidence": 0.8
+}
+],
+"p_any": 0.9999999918146639,
+"section_probs": {
+"mouth": 9.007565419146293e-05,
+"esophagus": 0.01945092526439954,
+"stomach": 0.6441261811453376,
+"small intestine": 0.30426366371785746,
+"colon": 0.03206915421821404
+},
+"first_label_probs": {
+"ulcer": 0.22722078473904012,
+"erosion": 0.06509984477407167,
+"erythema": 0.6998892895775686,
+"active bleeding": 0.006055228809353758,
+"IBD": 0.0017348520999658692
+}
+},
+{
+"order": 821,
+"row": 821,
+"galar_frame": 4170,
+"jpeg": "C:\\Users\\acer\\galar_data\\jpeg\\31\\004170.jpg",
+"status": "success",
+"section": "stomach",
+"findings": [
+{
+"label": "ulcer",
+"confidence": 0.8
+}
+],
+"p_any": 0.9999999999572222,
+"section_probs": {
+"mouth": 2.1331549774050286e-05,
+"esophagus": 0.00020238810923632253,
+"stomach": 0.8778115261329086,
+"small intestine": 0.11879887151756043,
+"colon": 0.0031658826905206572
+},
+"first_label_probs": {
+"ulcer": 0.5673691323699547,
+"erosion": 0.16255397801439617,
+"erythema": 0.26800620118925594,
+"active bleeding": 0.0014063674718353284,
+"IBD": 0.0006643209545579502
+}
+},
+{
+"order": 836,
+"row": 836,
+"galar_frame": 4245,
+"jpeg": "C:\\Users\\acer\\galar_data\\jpeg\\31\\004245.jpg",
+"status": "success",
+"section": "stomach",
+"findings": [
+{
+"label": "erythema",
+"confidence": 0.8
+}
+],
+"p_any": 0.999999999868235,
+"section_probs": {
+"mouth": 2.4134094419618604e-05,
+"esophagus": 0.0021724819461899987,
+"stomach": 0.9931386363729082,
+"small intestine": 0.004599144316174963,
+"colon": 6.560327030716409e-05
+},
+"first_label_probs": {
+"erosion": 0.022850551195894377,
+"erythema": 0.9716301611472575,
+"blood": 0.0011376619546333685,
+"IBD": 0.0012891398840057834,
+"foreign body": 0.0030924858182090845
+}
+},
+{
+"order": 837,
+"row": 837,
+"galar_frame": 4250,
+"jpeg": "C:\\Users\\acer\\galar_data\\jpeg\\31\\004250.jpg",
+"status": "success",
+"section": "stomach",
+"findings": [
+{
+"label": "erythema",
+"confidence": 0.8
+}
+],
+"p_any": 1.0,
+"section_probs": {
+"mouth": 8.329242034987415e-05,
+"esophagus": 0.009627294812677968,
+"stomach": 0.9820107681778425,
+"small intestine": 0.0051531195742074735,
+"colon": 0.003125525014922144
+},
+"first_label_probs": {
+"ulcer": 0.05037954452353874,
+"erosion": 0.3285158972026136,
+"erythema": 0.6137484969010024,
+"active bleeding": 0.0041354048428873256,
+"IBD": 0.0032206565299579292
+}
+},
+{
+"order": 843,
+"row": 843,
+"galar_frame": 4280,
+"jpeg": "C:\\Users\\acer\\galar_data\\jpeg\\31\\004280.jpg",
+"status": "success",
+"section": "stomach",
+"findings": [
+{
+"label": "erythema",
+"confidence": 0.8
+}
+],
+"p_any": 1.0,
+"section_probs": {
+"mouth": 6.613996436486053e-06,
+"esophagus": 0.028686676937972347,
+"stomach": 0.9499722719939501,
+"small intestine": 0.019716045503608632,
+"colon": 0.0016183915680324406
+},
+"first_label_probs": {
+"erosion": 0.0009111192995998414,
+"erythema": 0.999084549283094,
+"active bleeding": 1.124321461897737e-07,
+"IBD": 4.218985160011046e-06
+}
+},
+{
+"order": 845,
+"row": 845,
+"galar_frame": 4290,
+"jpeg": "C:\\Users\\acer\\galar_data\\jpeg\\31\\004290.jpg",
+"status": "success",
+"section": "stomach",
+"findings": [
+{
+"label": "erythema",
+"confidence": 0.8
+}
+],
+"p_any": 1.0,
+"section_probs": {
+"mouth": 0.00011885472499318388,
+"esophagus": 0.013737738351012808,
+"stomach": 0.9630898118086606,
+"small intestine": 0.01998829135699484,
+"colon": 0.003065303758338714
+},
+"first_label_probs": {
+"ulcer": 0.013542961931760831,
+"erosion": 0.03681358732261808,
+"erythema": 0.9494349306215896,
+"active bleeding": 0.00017048073118087407,
+"IBD": 3.8039392850609844e-05
+}
+},
+{
+"order": 846,
+"row": 846,
+"galar_frame": 4295,
+"jpeg": "C:\\Users\\acer\\galar_data\\jpeg\\31\\004295.jpg",
+"status": "success",
+"section": "stomach",
+"findings": [],
+"p_any": 0.0,
+"section_probs": {
+"mouth": 8.160585363816177e-05,
+"esophagus": 0.03292215107518833,
+"stomach": 0.962126285709993,
+"small intestine": 0.004455528640519167,
+"colon": 0.0004144287206613722
+},
+"first_label_probs": null
+},
+{
+"order": 853,
+"row": 853,
+"galar_frame": 4330,
+"jpeg": "C:\\Users\\acer\\galar_data\\jpeg\\31\\004330.jpg",
+"status": "success",
+"section": "stomach",
+"findings": [
+{
+"label": "erythema",
+"confidence": 0.7
+}
+],
+"p_any": 0.9999999999915765,
+"section_probs": {
+"mouth": 1.2497988652551648e-05,
+"esophagus": 0.0016369134806063718,
+"stomach": 0.847942175826594,
+"small intestine": 0.14735025571133795,
+"colon": 0.003058156992809163
+},
+"first_label_probs": {
+"ulcer": 0.45965779646691735,
+"erosion": 0.07987654792979831,
+"erythema": 0.45965779646691735,
+"active bleeding": 0.00019799416704558228,
+"IBD": 0.0006098649693212937
+}
+},
+{
+"order": 854,
+"row": 854,
+"galar_frame": 4335,
+"jpeg": "C:\\Users\\acer\\galar_data\\jpeg\\31\\004335.jpg",
+"status": "success",
+"section": "stomach",
+"findings": [
+{
+"label": "erythema",
+"confidence": 0.8
+}
+],
+"p_any": 0.999999998394772,
+"section_probs": {
+"mouth": 2.256808310292393e-05,
+"esophagus": 0.046237047794220706,
+"stomach": 0.9286959306900128,
+"small intestine": 0.008034794128708438,
+"colon": 0.017009659303955184
+},
+"first_label_probs": {
+"ulcer": 0.007304489711974537,
+"erosion": 0.03273645170655312,
+"erythema": 0.9566993546630014,
+"active bleeding": 0.0016298519592354368,
+"IBD": 0.0016298519592354368
+}
+},
+{
+"order": 856,
+"row": 856,
+"galar_frame": 4345,
+"jpeg": "C:\\Users\\acer\\galar_data\\jpeg\\31\\004345.jpg",
+"status": "success",
+"section": "stomach",
+"findings": [
+{
+"label": "erythema",
+"confidence": 0.8
+}
+],
+"p_any": 0.9999999999377585,
+"section_probs": {
+"mouth": 9.325282536450076e-07,
+"esophagus": 0.0035693692228738936,
+"stomach": 0.9896871587328078,
+"small intestine": 0.006668459621217144,
+"colon": 7.407989484750986e-05
+},
+"first_label_probs": {
+"ulcer": 0.003636384007287335,
+"erosion": 0.10628854309370199,
+"erythema": 0.8898116541250396,
+"IBD": 0.00026341877397113227
+}
+},
+{
+"order": 860,
+"row": 860,
+"galar_frame": 4365,
+"jpeg": "C:\\Users\\acer\\galar_data\\jpeg\\31\\004365.jpg",
+"status": "success",
+"section": "stomach",
+"findings": [
+{
+"label": "erythema",
+"confidence": 0.7
+}
+],
+"p_any": 0.9999999993308415,
+"section_probs": {
+"mouth": 1.2609487181811017e-05,
+"esophagus": 0.003085439783378257,
+"stomach": 0.9694163628113638,
+"small intestine": 0.025834071012015736,
+"colon": 0.0016515169060603695
+},
+"first_label_probs": {
+"ulcer": 0.00017736033798993074,
+"erosion": 0.010972895559341812,
+"erythema": 0.9877485803121846,
+"IBD": 0.0006190484066362067,
+"foreign body": 0.0004821153838473832
+}
+},
+{
+"order": 861,
+"row": 861,
+"galar_frame": 4370,
+"jpeg": "C:\\Users\\acer\\galar_data\\jpeg\\31\\004370.jpg",
+"status": "success",
+"section": "stomach",
+"findings": [
+{
+"label": "ulcer",
+"confidence": 0.8
+}
+],
+"p_any": 0.9999999999094393,
+"section_probs": {
+"mouth": 8.809111875418306e-06,
+"esophagus": 0.00037457296840238865,
+"stomach": 0.9853839352355184,
+"small intestine": 0.014055746942369607,
+"colon": 0.00017693574183420534
+},
+"first_label_probs": {
+"ulcer": 0.64681866221649,
+"erosion": 0.11240022963070088,
+"erythema": 0.23795128799546225,
+"IBD": 0.0014149100786735073,
+"foreign body": 0.0014149100786735073
+}
+},
+{
+"order": 865,
+"row": 865,
+"galar_frame": 4390,
+"jpeg": "C:\\Users\\acer\\galar_data\\jpeg\\31\\004390.jpg",
+"status": "success",
+"section": "small intestine",
+"findings": [],
+"p_any": 0.0,
+"section_probs": {
+"mouth": 0.0006663378347461315,
+"esophagus": 0.05293377067983391,
+"stomach": 0.44320903556228597,
+"small intestine": 0.44320903556228597,
+"colon": 0.05998182036084792
+},
+"first_label_probs": null
+},
+{
+"order": 876,
+"row": 876,
+"galar_frame": 4445,
+"jpeg": "C:\\Users\\acer\\galar_data\\jpeg\\31\\004445.jpg",
+"status": "success",
+"section": "stomach",
+"findings": [
+{
+"label": "erythema",
+"confidence": 0.7
+}
+],
+"p_any": 1.0,
+"section_probs": {
+"mouth": 4.224642358919902e-05,
+"esophagus": 0.06740804834672827,
+"stomach": 0.8211981418868248,
+"small intestine": 0.09807813162065826,
+"colon": 0.013273431722199565
+},
+"first_label_probs": {
+"ulcer": 0.00012244361941125243,
+"erosion": 0.007575318489660009,
+"erythema": 0.992170924485477,
+"active bleeding": 8.869786040545483e-06,
+"IBD": 0.00012244361941125243
+}
+},
+{
+"order": 877,
+"row": 877,
+"galar_frame": 4450,
+"jpeg": "C:\\Users\\acer\\galar_data\\jpeg\\31\\004450.jpg",
+"status": "success",
+"section": "stomach",
+"findings": [],
+"p_any": 0.0,
+"section_probs": {
+"mouth": 1.432713978887916e-05,
+"esophagus": 0.00952957715602994,
+"stomach": 0.9720432962206005,
+"small intestine": 0.017803593997791387,
+"colon": 0.000609205485789293
+},
+"first_label_probs": null
+},
+{
+"order": 883,
+"row": 883,
+"galar_frame": 4480,
+"jpeg": "C:\\Users\\acer\\galar_data\\jpeg\\31\\004480.jpg",
+"status": "success",
+"section": "stomach",
+"findings": [
+{
+"label": "erythema",
+"confidence": 0.8
+}
+],
+"p_any": 1.0,
+"section_probs": {
+"mouth": 3.672487085159312e-05,
+"esophagus": 0.000835854207905577,
+"stomach": 0.555961432833317,
+"small intestine": 0.4329831992480875,
+"colon": 0.010182788839838277
+},
+"first_label_probs": {
+"ulcer": 1.5496032299017813e-06,
+"erosion": 0.0024725342541462216,
+"erythema": 0.9974915110196699,
+"IBD": 3.112461289048309e-05,
+"foreign body": 3.280510063445125e-06
+}
+},
+{
+"order": 885,
+"row": 885,
+"galar_frame": 4490,
+"jpeg": "C:\\Users\\acer\\galar_data\\jpeg\\31\\004490.jpg",
+"status": "success",
+"section": "stomach",
+"findings": [
+{
+"label": "erythema",
+"confidence": 0.8
+}
+],
+"p_any": 1.0,
+"section_probs": {
+"mouth": 1.9877142537078586e-06,
+"esophagus": 9.57734361753224e-05,
+"stomach": 0.8793914053273737,
+"small intestine": 0.119012684915823,
+"colon": 0.001498148606374359
+},
+"first_label_probs": {
+"ulcer": 0.02013347207387665,
+"erosion": 0.008392879831857068,
+"erythema": 0.9700850104878622,
+"active bleeding": 0.0006079781758373953,
+"IBD": 0.0007806594305666643
+}
+},
+{
+"order": 892,
+"row": 892,
+"galar_frame": 4525,
+"jpeg": "C:\\Users\\acer\\galar_data\\jpeg\\31\\004525.jpg",
+"status": "success",
+"section": "stomach",
+"findings": [],
+"p_any": 0.0,
+"section_probs": {
+"mouth": 1.7582816765062265e-06,
+"esophagus": 0.0011695063456633298,
+"stomach": 0.9988271423437052,
+"small intestine": 1.5516781333879945e-06,
+"colon": 4.1350821611351056e-08
+},
+"first_label_probs": null
+},
+{
+"order": 899,
+"row": 899,
+"galar_frame": 4560,
+"jpeg": "C:\\Users\\acer\\galar_data\\jpeg\\31\\004560.jpg",
+"status": "success",
+"section": "stomach",
+"findings": [
+{
+"label": "ulcer",
+"confidence": 0.85
+}
+],
+"p_any": 1.0,
+"section_probs": {
+"mouth": 0.00031410556660609225,
+"esophagus": 0.0033769530884020823,
+"stomach": 0.9363354975486983,
+"small intestine": 0.05282443405204613,
+"colon": 0.0071490097442474315
+},
+"first_label_probs": {
+"ulcer": 0.935833441856918,
+"erosion": 0.022008693049145274,
+"erythema": 0.0038245373813403758,
+"polyp": 0.0020471273421605275,
+"cancer": 0.036286200370435874
+}
+},
+{
+"order": 906,
+"row": 906,
+"galar_frame": 4595,
+"jpeg": "C:\\Users\\acer\\galar_data\\jpeg\\31\\004595.jpg",
+"status": "success",
+"section": "stomach",
+"findings": [
+{
+"label": "erythema",
+"confidence": 0.8
+}
+],
+"p_any": 0.9999999999622486,
+"section_probs": {
+"mouth": 7.732812583227503e-08,
+"esophagus": 0.00017952284380578237,
+"stomach": 0.9997919270588826,
+"small intestine": 2.7530719759743027e-05,
+"colon": 9.420494259442089e-07
+},
+"first_label_probs": {
+"ulcer": 8.004703021434269e-07,
+"erosion": 0.03732774669465134,
+"erythema": 0.9626508084338606,
+"IBD": 2.0644401185897214e-05
+}
+},
+{
+"order": 913,
+"row": 913,
+"galar_frame": 4630,
+"jpeg": "C:\\Users\\acer\\galar_data\\jpeg\\31\\004630.jpg",
+"status": "success",
+"section": "stomach",
+"findings": [],
+"p_any": 0.0,
+"section_probs": {
+"mouth": 8.243751531085148e-07,
+"esophagus": 0.00857726545561735,
+"stomach": 0.9913970908872938,
+"small intestine": 2.4091773416642237e-05,
+"colon": 7.275085191859659e-07
+},
+"first_label_probs": null
+},
+{
+"order": 917,
+"row": 917,
+"galar_frame": 4650,
+"jpeg": "C:\\Users\\acer\\galar_data\\jpeg\\31\\004650.jpg",
+"status": "success",
+"section": "stomach",
+"findings": [
+{
+"label": "erythema",
+"confidence": 0.8
+}
+],
+"p_any": 0.9999999999842628,
+"section_probs": {
+"mouth": 5.042983656725151e-07,
+"esophagus": 9.610225773599687e-05,
+"stomach": 0.9999022561240356,
+"small intestine": 8.314474422635871e-07,
+"colon": 3.0587242042335344e-07
+},
+"first_label_probs": {
+"ulcer": 3.6945119891630946e-06,
+"erosion": 0.008577077119490864,
+"erythema": 0.9913753221908631,
+"active bleeding": 4.186430545357004e-06,
+"IBD": 3.971974711160961e-05
+}
+},
+{
+"order": 920,
+"row": 920,
+"galar_frame": 4665,
+"jpeg": "C:\\Users\\acer\\galar_data\\jpeg\\31\\004665.jpg",
+"status": "success",
+"section": "small intestine",
+"findings": [],
+"p_any": 0.0,
+"section_probs": {
+"mouth": 0.0016194870304742863,
+"esophagus": 0.0038849474263049064,
+"stomach": 0.30861960021463236,
+"small intestine": 0.6533476987813738,
+"colon": 0.03252826654721483
+},
+"first_label_probs": null
+},
+{
+"order": 928,
+"row": 928,
+"galar_frame": 4705,
+"jpeg": "C:\\Users\\acer\\galar_data\\jpeg\\31\\004705.jpg",
+"status": "success",
+"section": "stomach",
+"findings": [
+{
+"label": "erythema",
+"confidence": 0.8
+}
+],
+"p_any": 0.9999999999377585,
+"section_probs": {
+"mouth": 0.0,
+"esophagus": 0.0029951996833921324,
+"stomach": 0.8304858588171042,
+"small intestine": 0.1443168026664778,
+"colon": 0.022202138833025804
+},
+"first_label_probs": {
+"ulcer": 0.06949378150242441,
+"erosion": 0.07874677100723626,
+"erythema": 0.8466075734597323,
+"active bleeding": 0.0030533436651116,
+"IBD": 0.0020985303654955352
+}
+},
+{
+"order": 931,
+"row": 931,
+"galar_frame": 4720,
+"jpeg": "C:\\Users\\acer\\galar_data\\jpeg\\31\\004720.jpg",
+"status": "success",
+"section": "stomach",
+"findings": [],
+"p_any": 0.0,
+"section_probs": {
+"mouth": 0.00016441988038891985,
+"esophagus": 0.05853753212299528,
+"stomach": 0.9156810664088553,
+"small intestine": 0.024402073867787376,
+"colon": 0.0012149077199731962
+},
+"first_label_probs": null
+},
+{
+"order": 932,
+"row": 932,
+"galar_frame": 4725,
+"jpeg": "C:\\Users\\acer\\galar_data\\jpeg\\31\\004725.jpg",
+"status": "success",
+"section": "stomach",
+"findings": [
+{
+"label": "erythema",
+"confidence": 0.7
+}
+],
+"p_any": 0.999999977785583,
+"section_probs": {
+"mouth": 1.1468833635307431e-05,
+"esophagus": 0.0006261770995256862,
+"stomach": 0.999123064448775,
+"small intestine": 0.00023035768144786408,
+"colon": 8.931936616093096e-06
+},
+"first_label_probs": {
+"ulcer": 0.0003271932895631279,
+"erosion": 0.022938020481892325,
+"erythema": 0.9753494498296631,
+"IBD": 0.0006926681994406975,
+"foreign body": 0.0006926681994406975
+}
+},
+{
+"order": 933,
+"row": 933,
+"galar_frame": 4730,
+"jpeg": "C:\\Users\\acer\\galar_data\\jpeg\\31\\004730.jpg",
+"status": "success",
+"section": "stomach",
+"findings": [
+{
+"label": "ulcer",
+"confidence": 0.9
+}
+],
+"p_any": 0.9999999999515263,
+"section_probs": {
+"mouth": 2.0132444799343916e-05,
+"esophagus": 9.022735781640404e-05,
+"stomach": 0.9387764738324147,
+"small intestine": 0.060013972123280954,
+"colon": 0.0010991942416885736
+},
+"first_label_probs": {
+"ulcer": 0.9798309063623748,
+"erosion": 0.009605924199413364,
+"erythema": 0.005826287541819737,
+"active bleeding": 0.00019936459642377362,
+"foreign body": 0.004537517299968381
+}
+},
+{
+"order": 934,
+"row": 934,
+"galar_frame": 4735,
+"jpeg": "C:\\Users\\acer\\galar_data\\jpeg\\31\\004735.jpg",
+"status": "success",
+"section": "stomach",
+"findings": [
+{
+"label": "erythema",
+"confidence": 0.7
+}
+],
+"p_any": 0.9999999999705993,
+"section_probs": {
+"mouth": 1.8113819654070715e-05,
+"esophagus": 0.003911495903157523,
+"stomach": 0.9571114905871962,
+"small intestine": 0.03711123985415719,
+"colon": 0.0018476598358351211
+},
+"first_label_probs": {
+"ulcer": 0.004576529307316715,
+"erosion": 0.006658810850894404,
+"erythema": 0.9882551542477547,
+"active bleeding": 8.382205815652172e-05,
+"IBD": 0.0004256835358776958
+}
+},
+{
+"order": 936,
+"row": 936,
+"galar_frame": 4745,
+"jpeg": "C:\\Users\\acer\\galar_data\\jpeg\\31\\004745.jpg",
+"status": "success",
+"section": "stomach",
+"findings": [
+{
+"label": "erythema",
+"confidence": 0.8
+}
+],
+"p_any": 0.9999999990263799,
+"section_probs": {
+"mouth": 0.0,
+"esophagus": 0.0008908362273716303,
+"stomach": 0.7608264859624799,
+"small intestine": 0.2179804378065326,
+"colon": 0.020302240003615864
+},
+"first_label_probs": {
+"ulcer": 0.0441367982984544,
+"erosion": 0.06421866259298639,
+"erythema": 0.8865112918948925,
+"blood": 0.0015102781860746527,
+"foreign body": 0.0036229690275919285
+}
+},
+{
+"order": 947,
+"row": 947,
+"galar_frame": 4800,
+"jpeg": "C:\\Users\\acer\\galar_data\\jpeg\\31\\004800.jpg",
+"status": "success",
+"section": "stomach",
+"findings": [
+{
+"label": "erythema",
+"confidence": 0.8
+}
+],
+"p_any": 1.0,
+"section_probs": {
+"mouth": 1.1112890084054893e-07,
+"esophagus": 0.012430836976225589,
+"stomach": 0.9875036948916781,
+"small intestine": 5.080198951064176e-05,
+"colon": 1.4555013684839925e-05
+},
+"first_label_probs": {
+"erosion": 0.000911086455471214,
+"erythema": 0.9990852855777677,
+"active bleeding": 1.3697049973660965e-06,
+"IBD": 2.2582617637417467e-06
+}
+},
+{
+"order": 955,
+"row": 955,
+"galar_frame": 4840,
+"jpeg": "C:\\Users\\acer\\galar_data\\jpeg\\31\\004840.jpg",
+"status": "success",
+"section": "stomach",
+"findings": [],
+"p_any": 0.0,
+"section_probs": {
+"mouth": 3.0857697483550624e-05,
+"esophagus": 0.010986101275662666,
+"stomach": 0.9889373210121564,
+"small intestine": 4.4897684913451835e-05,
+"colon": 8.223297838149524e-07
+},
+"first_label_probs": null
+},
+{
+"order": 973,
+"row": 973,
+"galar_frame": 4930,
+"jpeg": "C:\\Users\\acer\\galar_data\\jpeg\\31\\004930.jpg",
+"status": "success",
+"section": "stomach",
+"findings": [
+{
+"label": "erythema",
+"confidence": 0.8
+}
+],
+"p_any": 1.0,
+"section_probs": {
+"mouth": 3.0445905434575237e-05,
+"esophagus": 0.015771369473749543,
+"stomach": 0.9757400782190117,
+"small intestine": 0.006574484931923209,
+"colon": 0.0018836214698810397
+},
+"first_label_probs": {
+"ulcer": 3.056166603098682e-07,
+"erosion": 0.0009115637780027182,
+"erythema": 0.999066705223346,
+"IBD": 2.1425381991040943e-05
+}
+},
+{
+"order": 974,
+"row": 974,
+"galar_frame": 4935,
+"jpeg": "C:\\Users\\acer\\galar_data\\jpeg\\31\\004935.jpg",
+"status": "success",
+"section": "small intestine",
+"findings": [
+{
+"label": "erythema",
+"confidence": 0.7
+}
+],
+"p_any": 0.9999999998308102,
+"section_probs": {
+"mouth": 0.0,
+"esophagus": 0.012773519558035138,
+"stomach": 0.42300087326752933,
+"small intestine": 0.5431438725566179,
+"colon": 0.02108173461781777
+},
+"first_label_probs": {
+"ulcer": 0.3127804483639561,
+"erosion": 0.0697907515347472,
+"erythema": 0.5156877782767775,
+"active bleeding": 0.022657739684549212,
+"blood": 0.07908328213997003
+}
+},
+{
+"order": 982,
+"row": 982,
+"galar_frame": 4975,
+"jpeg": "C:\\Users\\acer\\galar_data\\jpeg\\31\\004975.jpg",
+"status": "success",
+"section": "small intestine",
+"findings": [
+{
+"label": "ulcer",
+"confidence": 0.8
+}
+],
+"p_any": 1.0,
+"section_probs": {
+"mouth": 0.0,
+"esophagus": 3.485827781652721e-05,
+"stomach": 0.15118970261618056,
+"small intestine": 0.7678046639916064,
+"colon": 0.08097077511439649
+},
+"first_label_probs": {
+"ulcer": 0.967103528103905,
+"erosion": 0.007383926556465197,
+"erythema": 0.017713118988771908,
+"cancer": 0.0012831340358654233,
+"active bleeding": 0.006516292314992674
+}
+},
+{
+"order": 989,
+"row": 989,
+"galar_frame": 5010,
+"jpeg": "C:\\Users\\acer\\galar_data\\jpeg\\31\\005010.jpg",
+"status": "success",
+"section": "small intestine",
+"findings": [
+{
+"label": "ulcer",
+"confidence": 0.8
+}
+],
+"p_any": 0.9999999895031976,
+"section_probs": {
+"mouth": 5.478158529803274e-05,
+"esophagus": 0.11223544180144167,
+"stomach": 0.20968341042616287,
+"small intestine": 0.6458703737332616,
+"colon": 0.032155992453835734
+},
+"first_label_probs": {
+"ulcer": 0.8619972963612875,
+"erosion": 0.022971449854407217,
+"erythema": 0.07075704688562076,
+"lymphangioectasis": 0.010850944579189422,
+"foreign body": 0.03342326231949504
+}
+},
+{
+"order": 992,
+"row": 992,
+"galar_frame": 5025,
+"jpeg": "C:\\Users\\acer\\galar_data\\jpeg\\31\\005025.jpg",
+"status": "success",
+"section": "stomach",
+"findings": [],
+"p_any": 0.0,
+"section_probs": {
+"mouth": 1.655654712017825e-05,
+"esophagus": 0.000201700035301674,
+"stomach": 0.9913090485879028,
+"small intestine": 0.0075687379859770655,
+"colon": 0.0009039568436983143
+},
+"first_label_probs": null
+},
+{
+"order": 994,
+"row": 994,
+"galar_frame": 5035,
+"jpeg": "C:\\Users\\acer\\galar_data\\jpeg\\31\\005035.jpg",
+"status": "success",
+"section": "stomach",
+"findings": [
+{
+"label": "erythema",
+"confidence": 0.8
+}
+],
+"p_any": 1.0,
+"section_probs": {
+"mouth": 3.668203500002385e-05,
+"esophagus": 0.15909982679581647,
+"stomach": 0.7130359548434898,
+"small intestine": 0.031328613419061346,
+"colon": 0.09649892290663227
+},
+"first_label_probs": {
+"ulcer": 0.007254283388154128,
+"erosion": 0.03684029085950115,
+"erythema": 0.950123623914795,
+"active bleeding": 0.003426680836668774,
+"IBD": 0.002355121000880927
+}
+},
+{
+"order": 998,
+"row": 998,
+"galar_frame": 5055,
+"jpeg": "C:\\Users\\acer\\galar_data\\jpeg\\31\\005055.jpg",
+"status": "success",
+"section": "stomach",
+"findings": [
+{
+"label": "erythema",
+"confidence": 0.7
+}
+],
+"p_any": 0.9999999998837177,
+"section_probs": {
+"mouth": 5.313844535818886e-05,
+"esophagus": 0.03534459232298433,
+"stomach": 0.9115490502443783,
+"small intestine": 0.04005067011506732,
+"colon": 0.013002548872211925
+},
+"first_label_probs": {
+"ulcer": 0.0006932231189739421,
+"erosion": 0.022956396893036426,
+"erythema": 0.9761308347147885,
+"active bleeding": 2.0933524320871643e-05,
+"IBD": 0.00019861174888041668
+}
+},
+{
+"order": 1000,
+"row": 1000,
+"galar_frame": 5065,
+"jpeg": "C:\\Users\\acer\\galar_data\\jpeg\\31\\005065.jpg",
+"status": "success",
+"section": "stomach",
+"findings": [
+{
+"label": "erythema",
+"confidence": 0.8
+}
+],
+"p_any": 0.9999999999666846,
+"section_probs": {
+"mouth": 0.0,
+"esophagus": 0.4920416120498404,
+"stomach": 0.4920416120498404,
+"small intestine": 0.007953111933520008,
+"colon": 0.00796366396679917
+},
+"first_label_probs": {
+"ulcer": 7.128731909815905e-05,
+"erosion": 0.04741616384030403,
+"erythema": 0.9523791095703426,
+"active bleeding": 1.590635092692445e-05,
+"IBD": 0.0001175329193283223
+}
+},
+{
+"order": 1001,
+"row": 1001,
+"galar_frame": 5070,
+"jpeg": "C:\\Users\\acer\\galar_data\\jpeg\\31\\005070.jpg",
+"status": "success",
+"section": "stomach",
+"findings": [
+{
+"label": "erythema",
+"confidence": 0.8
+}
+],
+"p_any": 1.0,
+"section_probs": {
+"mouth": 0.0,
+"esophagus": 0.029559561376001454,
+"stomach": 0.7623511356902085,
+"small intestine": 0.17010353099589356,
+"colon": 0.037985771937896415
+},
+"first_label_probs": {
+"ulcer": 0.005755190855123902,
+"erosion": 0.025792975953118368,
+"erythema": 0.9678742821030125,
+"active bleeding": 0.0003246856501535336,
+"IBD": 0.00025286543859162023
+}
+},
+{
+"order": 1005,
+"row": 1005,
+"galar_frame": 5090,
+"jpeg": "C:\\Users\\acer\\galar_data\\jpeg\\31\\005090.jpg",
+"status": "success",
+"section": "stomach",
+"findings": [
+{
+"label": "foreign body",
+"confidence": 0.9
+}
+],
+"p_any": 0.9999999991407833,
+"section_probs": {
+"mouth": 1.4666577267009569e-05,
+"esophagus": 0.0007066752674194107,
+"stomach": 0.9950728701596219,
+"small intestine": 0.004066635384958805,
+"colon": 0.00013915261073292796
+},
+"first_label_probs": {
+"ulcer": 0.14170092212452512,
+"erosion": 0.011631519997596835,
+"polyp": 0.02790256595351929,
+"active bleeding": 0.0033324862740867203,
+"foreign body": 0.815432505650272
+}
+},
+{
+"order": 1009,
+"row": 1009,
+"galar_frame": 5110,
+"jpeg": "C:\\Users\\acer\\galar_data\\jpeg\\31\\005110.jpg",
+"status": "success",
+"section": "stomach",
+"findings": [
+{
+"label": "erythema",
+"confidence": 0.7
+}
+],
+"p_any": 0.9999999995400946,
+"section_probs": {
+"mouth": 1.0613754071455802e-05,
+"esophagus": 0.0033347423998206734,
+"stomach": 0.7201038480060672,
+"small intestine": 0.2649114011898772,
+"colon": 0.011639394650163488
+},
+"first_label_probs": {
+"ulcer": 0.0002582277586000855,
+"erosion": 0.010980123698126653,
+"erythema": 0.988399236630238,
+"lymphangioectasis": 3.084090769847014e-05,
+"IBD": 0.0003315710053368163
+}
+},
+{
+"order": 1011,
+"row": 1011,
+"galar_frame": 5120,
+"jpeg": "C:\\Users\\acer\\galar_data\\jpeg\\31\\005120.jpg",
+"status": "success",
+"section": "stomach",
+"findings": [
+{
+"label": "ulcer",
+"confidence": 0.9
+}
+],
+"p_any": 0.999999999994891,
+"section_probs": {
+"mouth": 3.2821700959094234e-06,
+"esophagus": 0.0001231625242117222,
+"stomach": 0.9979962704196201,
+"small intestine": 0.001168533494659931,
+"colon": 0.000708751391412397
+},
+"first_label_probs": {
+"ulcer": 0.9265520798873191,
+"erosion": 0.010293063847969436,
+"erythema": 0.0033416685749203074,
+"cancer": 0.000580694925968331,
+"active bleeding": 0.05923249276382276
+}
+},
+{
+"order": 1015,
+"row": 1015,
+"galar_frame": 5140,
+"jpeg": "C:\\Users\\acer\\galar_data\\jpeg\\31\\005140.jpg",
+"status": "success",
+"section": "stomach",
+"findings": [
+{
+"label": "ulcer",
+"confidence": 0.8
+}
+],
+"p_any": 0.999999999994891,
+"section_probs": {
+"mouth": 2.2502436203680655e-05,
+"esophagus": 0.0015775425688640697,
+"stomach": 0.9259945046135665,
+"small intestine": 0.059196848169110014,
+"colon": 0.013208602212255803
+},
+"first_label_probs": {
+"ulcer": 0.6133111447808064,
+"erosion": 0.13684821395575816,
+"erythema": 0.19911297641146283,
+"active bleeding": 0.02378065379324234,
+"blood": 0.02694701105873031
+}
+},
+{
+"order": 1018,
+"row": 1018,
+"galar_frame": 5155,
+"jpeg": "C:\\Users\\acer\\galar_data\\jpeg\\31\\005155.jpg",
+"status": "success",
+"section": "stomach",
+"findings": [
+{
+"label": "erythema",
+"confidence": 0.8
+}
+],
+"p_any": 1.0,
+"section_probs": {
+"mouth": 0.0,
+"esophagus": 0.0007448546746208844,
+"stomach": 0.7208520050386817,
+"small intestine": 0.26518663278094395,
+"colon": 0.013216507505753428
+},
+"first_label_probs": {
+"ulcer": 2.416610939792968e-05,
+"erosion": 0.005218426577633267,
+"erythema": 0.9944560801249108,
+"active bleeding": 6.923706263954974e-06,
+"IBD": 0.00029440348179397775
+}
+},
+{
+"order": 1025,
+"row": 1025,
+"galar_frame": 5190,
+"jpeg": "C:\\Users\\acer\\galar_data\\jpeg\\31\\005190.jpg",
+"status": "success",
+"section": "stomach",
+"findings": [],
+"p_any": 0.0,
+"section_probs": {
+"mouth": 1.7573566612138867e-05,
+"esophagus": 0.021837760339193234,
+"stomach": 0.9285651980805544,
+"small intestine": 0.046230539000855685,
+"colon": 0.0033489290127844723
+},
+"first_label_probs": null
+},
+{
+"order": 1028,
+"row": 1028,
+"galar_frame": 5205,
+"jpeg": "C:\\Users\\acer\\galar_data\\jpeg\\31\\005205.jpg",
+"status": "success",
+"section": "stomach",
+"findings": [
+{
+"label": "erythema",
+"confidence": 0.8
+}
+],
+"p_any": 0.9999999999771028,
+"section_probs": {
+"mouth": 5.406711910229622e-06,
+"esophagus": 0.0028007461087860134,
+"stomach": 0.9971346830055455,
+"small intestine": 5.129745434755204e-05,
+"colon": 7.866719410698074e-06
+},
+"first_label_probs": {
+"erosion": 0.004071007470702057,
+"erythema": 0.9959006306074436,
+"IBD": 2.7423539920773494e-05,
+"foreign body": 9.38381933533724e-07
+}
+},
+{
+"order": 1040,
+"row": 1040,
+"galar_frame": 5265,
+"jpeg": "C:\\Users\\acer\\galar_data\\jpeg\\31\\005265.jpg",
+"status": "success",
+"section": "stomach",
+"findings": [
+{
+"label": "erythema",
+"confidence": 0.8
+}
+],
+"p_any": 1.0,
+"section_probs": {
+"mouth": 1.637163043634375e-07,
+"esophagus": 9.609908546895635e-05,
+"stomach": 0.999869250063142,
+"small intestine": 3.119880520837761e-05,
+"colon": 3.2883298762196546e-06
+},
+"first_label_probs": {
+"ulcer": 0.07571274881359913,
+"erosion": 0.20580858928269066,
+"erythema": 0.7183425601879959,
+"active bleeding": 4.7451201094404356e-05,
+"IBD": 8.865051461992439e-05
+}
+},
+{
+"order": 1042,
+"row": 1042,
+"galar_frame": 5275,
+"jpeg": "C:\\Users\\acer\\galar_data\\jpeg\\31\\005275.jpg",
+"status": "success",
+"section": "stomach",
+"findings": [
+{
+"label": "ulcer",
+"confidence": 0.8
+}
+],
+"p_any": 0.9999999998082829,
+"section_probs": {
+"mouth": 0.00026958114934878336,
+"esophagus": 0.002557714731483172,
+"stomach": 0.5523125925234529,
+"small intestine": 0.43014147955746285,
+"colon": 0.014718632038252341
+},
+"first_label_probs": {
+"ulcer": 0.892977306108286,
+"erosion": 0.05708612928563013,
+"erythema": 0.0444587221901642,
+"cancer": 0.004135305335476913,
+"active bleeding": 0.0013425370804427282
+}
+},
+{
+"order": 1045,
+"row": 1045,
+"galar_frame": 5290,
+"jpeg": "C:\\Users\\acer\\galar_data\\jpeg\\31\\005290.jpg",
+"status": "success",
+"section": "stomach",
+"findings": [
+{
+"label": "ulcer",
+"confidence": 0.8
+}
+],
+"p_any": 0.9999999999377585,
+"section_probs": {
+"mouth": 0.00012152942575522497,
+"esophagus": 0.04902846960629534,
+"stomach": 0.8690504177977764,
+"small intestine": 0.055556534490607476,
+"colon": 0.02624304867956554
+},
+"first_label_probs": {
+"ulcer": 0.4638200260054465,
+"erosion": 0.10349223668264416,
+"erythema": 0.409319736306513,
+"active bleeding": 0.015871048525174385,
+"blood": 0.00749695248022199
+}
+},
+{
+"order": 1049,
+"row": 1049,
+"galar_frame": 5310,
+"jpeg": "C:\\Users\\acer\\galar_data\\jpeg\\31\\005310.jpg",
+"status": "success",
+"section": "stomach",
+"findings": [
+{
+"label": "ulcer",
+"confidence": 0.8
+}
+],
+"p_any": 0.9999999999821676,
+"section_probs": {
+"mouth": 0.0,
+"esophagus": 0.0004337067431016778,
+"stomach": 0.6107045676605409,
+"small intestine": 0.37041104431266647,
+"colon": 0.01845068128369104
+},
+"first_label_probs": {
+"ulcer": 0.8178005960838226,
+"erosion": 0.09767235264058358,
+"erythema": 0.0760673047209129,
+"polyp": 0.002949449482447605,
+"cancer": 0.005510297072233299
+}
+},
+{
+"order": 1053,
+"row": 1053,
+"galar_frame": 5330,
+"jpeg": "C:\\Users\\acer\\galar_data\\jpeg\\31\\005330.jpg",
+"status": "success",
+"section": "small intestine",
+"findings": [
+{
+"label": "erythema",
+"confidence": 0.8
+}
+],
+"p_any": 0.9999999999200804,
+"section_probs": {
+"mouth": 0.0,
+"esophagus": 0.004035377777229885,
+"stomach": 0.36325313122011044,
+"small intestine": 0.5285301872584396,
+"colon": 0.10418130374422009
+},
+"first_label_probs": {
+"ulcer": 0.09409894945515923,
+"erosion": 0.008752565718831677,
+"erythema": 0.8927859749094038,
+"active bleeding": 0.002841542056334812,
+"IBD": 0.0015209678602705603
+}
+},
+{
+"order": 1054,
+"row": 1054,
+"galar_frame": 5335,
+"jpeg": "C:\\Users\\acer\\galar_data\\jpeg\\31\\005335.jpg",
+"status": "success",
+"section": "small intestine",
+"findings": [
+{
+"label": "erythema",
+"confidence": 0.8
+}
+],
+"p_any": 0.9999999585777274,
+"section_probs": {
+"mouth": 0.0,
+"esophagus": 0.0042168087057323,
+"stomach": 0.3349826070059526,
+"small intestine": 0.4301261815439643,
+"colon": 0.23067440274435078
+},
+"first_label_probs": {
+"ulcer": 0.012974061362277883,
+"erosion": 0.007869165997214591,
+"erythema": 0.9095519216137219,
+"blood": 0.0037171308150510665,
+"lymphangioectasis": 0.06588772021173454
+}
+},
+{
+"order": 1055,
+"row": 1055,
+"galar_frame": 5340,
+"jpeg": "C:\\Users\\acer\\galar_data\\jpeg\\31\\005340.jpg",
+"status": "success",
+"section": "stomach",
+"findings": [
+{
+"label": "erythema",
+"confidence": 0.7
+}
+],
+"p_any": 0.9999999995941349,
+"section_probs": {
+"mouth": 4.727615680194168e-05,
+"esophagus": 0.0037556103109937958,
+"stomach": 0.810986011004426,
+"small intestine": 0.18095543851355386,
+"colon": 0.004255664014224443
+},
+"first_label_probs": {
+"ulcer": 0.1709915094392257,
+"erosion": 0.043233424132657315,
+"erythema": 0.7663307789743858,
+"active bleeding": 0.010931121482956248,
+"blood": 0.008513165970774983
+}
+},
+{
+"order": 1057,
+"row": 1057,
+"galar_frame": 5350,
+"jpeg": "C:\\Users\\acer\\galar_data\\jpeg\\31\\005350.jpg",
+"status": "success",
+"section": "stomach",
+"findings": [
+{
+"label": "erythema",
+"confidence": 0.8
+}
+],
+"p_any": 0.9999999966017321,
+"section_probs": {
+"mouth": 0.00014160965299310895,
+"esophagus": 0.4221324261320157,
+"stomach": 0.4221324261320157,
+"small intestine": 0.1370463336957252,
+"colon": 0.01854720438725031
+},
+"first_label_probs": {
+"ulcer": 0.0012354040208205875,
+"erosion": 0.06748562244310315,
+"erythema": 0.9311640630621109,
+"IBD": 0.00011491047396542682
+}
+},
+{
+"order": 1060,
+"row": 1060,
+"galar_frame": 5365,
+"jpeg": "C:\\Users\\acer\\galar_data\\jpeg\\31\\005365.jpg",
+"status": "success",
+"section": "esophagus",
+"findings": [
+{
+"label": "esophagitis",
+"confidence": 0.8
+}
+],
+"p_any": 0.9999999999934397,
+"section_probs": {
+"mouth": 0.0,
+"esophagus": 0.6591448985226463,
+"stomach": 0.0255578212865364,
+"small intestine": 0.10108314405894415,
+"colon": 0.21421413613187312
+},
+"first_label_probs": {
+"erosion": 0.08227348910201034,
+"erythema": 0.1356460514971996,
+"IBD": 0.038863244429092066,
+"esophagitis": 0.4178192533108772,
+"foreign body": 0.3253979616608208
+}
+},
+{
+"order": 1064,
+"row": 1064,
+"galar_frame": 5385,
+"jpeg": "C:\\Users\\acer\\galar_data\\jpeg\\31\\005385.jpg",
+"status": "success",
+"section": "small intestine",
+"findings": [
+{
+"label": "erythema",
+"confidence": 0.7
+}
+],
+"p_any": 0.9999999585207052,
+"section_probs": {
+"mouth": 0.0,
+"esophagus": 0.32918637917815324,
+"stomach": 0.12110090121330952,
+"small intestine": 0.37301703633639405,
+"colon": 0.1766956832721431
+},
+"first_label_probs": {
+"ulcer": 0.08125859616372484,
+"erosion": 0.01813124357544851,
+"erythema": 0.8736122388382593,
+"active bleeding": 0.01099715512722723,
+"lymphangioectasis": 0.016000766295340155
+}
+},
+{
+"order": 1067,
+"row": 1067,
+"galar_frame": 5400,
+"jpeg": "C:\\Users\\acer\\galar_data\\jpeg\\31\\005400.jpg",
+"status": "success",
+"section": "colon",
+"findings": [
+{
+"label": "polyp",
+"confidence": 0.9
+}
+],
+"p_any": 0.999999982679931,
+"section_probs": {
+"mouth": 0.0,
+"esophagus": 0.03093995375092094,
+"stomach": 0.3326358507527436,
+"small intestine": 0.25905706104385967,
+"colon": 0.3773671344524759
+},
+"first_label_probs": {
+"ulcer": 0.010734378726821116,
+"erosion": 0.0012820387138433764,
+"erythema": 0.004474754796056666,
+"polyp": 0.8527373237518767,
+"cancer": 0.13077150401140208
+}
+},
+{
+"order": 1071,
+"row": 1071,
+"galar_frame": 5420,
+"jpeg": "C:\\Users\\acer\\galar_data\\jpeg\\31\\005420.jpg",
+"status": "success",
+"section": "stomach",
+"findings": [
+{
+"label": "ulcer",
+"confidence": 0.9
+}
+],
+"p_any": 1.0,
+"section_probs": {
+"mouth": 0.0009738329089971006,
+"esophagus": 0.002999616534323729,
+"stomach": 0.9424514995230582,
+"small intestine": 0.028459569288036807,
+"colon": 0.025115481745584162
+},
+"first_label_probs": {
+"ulcer": 0.9806626957437699,
+"erosion": 0.008484394740645723,
+"erythema": 0.009614078775571017,
+"cancer": 0.0005423892094029195,
+"active bleeding": 0.0006964415306105184
+}
+},
+{
+"order": 1072,
+"row": 1072,
+"galar_frame": 5425,
+"jpeg": "C:\\Users\\acer\\galar_data\\jpeg\\31\\005425.jpg",
+"status": "success",
+"section": "stomach",
+"findings": [],
+"p_any": 0.0,
+"section_probs": {
+"mouth": 0.0007091829767873353,
+"esophagus": 0.012570569043276204,
+"stomach": 0.8812649262113877,
+"small intestine": 0.08197040697082528,
+"colon": 0.023484914797723407
+},
+"first_label_probs": null
+},
+{
+"order": 1075,
+"row": 1075,
+"galar_frame": 5440,
+"jpeg": "C:\\Users\\acer\\galar_data\\jpeg\\31\\005440.jpg",
+"status": "success",
+"section": "small intestine",
+"findings": [],
+"p_any": 0.0,
+"section_probs": {
+"mouth": 0.0005529821045387523,
+"esophagus": 0.0006266108163317252,
+"stomach": 0.10537973618635008,
+"small intestine": 0.8823337284142043,
+"colon": 0.011106942478575133
+},
+"first_label_probs": null
+},
+{
+"order": 1084,
+"row": 1084,
+"galar_frame": 5485,
+"jpeg": "C:\\Users\\acer\\galar_data\\jpeg\\31\\005485.jpg",
+"status": "success",
+"section": "stomach",
+"findings": [
+{
+"label": "ulcer",
+"confidence": 0.8
+}
+],
+"p_any": 0.999999999987744,
+"section_probs": {
+"mouth": 0.0,
+"esophagus": 0.00013435080606743642,
+"stomach": 0.7482214990165501,
+"small intestine": 0.21436904858216363,
+"colon": 0.03727510159521871
+},
+"first_label_probs": {
+"ulcer": 0.9448995520801485,
+"erosion": 0.009263469252096338,
+"polyp": 0.003007408148991283,
+"cancer": 0.032332684665718765,
+"active bleeding": 0.010496885853045076
+}
+},
+{
+"order": 1086,
+"row": 1086,
+"galar_frame": 5495,
+"jpeg": "C:\\Users\\acer\\galar_data\\jpeg\\31\\005495.jpg",
+"status": "success",
+"section": "stomach",
+"findings": [
+{
+"label": "erythema",
+"confidence": 0.7
+}
+],
+"p_any": 0.999999931664052,
+"section_probs": {
+"mouth": 0.0,
+"esophagus": 0.01778343488098693,
+"stomach": 0.5197081475670741,
+"small intestine": 0.21664658803818676,
+"colon": 0.24586182951375224
+},
+"first_label_probs": {
+"ulcer": 0.27384816890466324,
+"erosion": 0.1293567155199349,
+"erythema": 0.5797365781205226,
+"polyp": 0.006440291639433326,
+"cancer": 0.010618245815445924
+}
+},
+{
+"order": 1088,
+"row": 1088,
+"galar_frame": 5505,
+"jpeg": "C:\\Users\\acer\\galar_data\\jpeg\\31\\005505.jpg",
+"status": "success",
+"section": "stomach",
+"findings": [
+{
+"label": "erythema",
+"confidence": 0.7
+}
+],
+"p_any": 0.9999999966017321,
+"section_probs": {
+"mouth": 0.0,
+"esophagus": 0.009147821527659705,
+"stomach": 0.726701474410009,
+"small intestine": 0.23592542670016006,
+"colon": 0.028225277362171324
+},
+"first_label_probs": {
+"ulcer": 0.2719624714629217,
+"erosion": 0.06068302981188448,
+"erythema": 0.6524040536786346,
+"active bleeding": 0.00930604402485135,
+"blood": 0.0056444010217079005
+}
+},
+{
+"order": 1089,
+"row": 1089,
+"galar_frame": 5510,
+"jpeg": "C:\\Users\\acer\\galar_data\\jpeg\\31\\005510.jpg",
+"status": "success",
+"section": "small intestine",
+"findings": [],
+"p_any": 0.0,
+"section_probs": {
+"mouth": 0.0005452282353411949,
+"esophagus": 0.1713056192682539,
+"stomach": 0.2824352182780279,
+"small intestine": 0.527658454784413,
+"colon": 0.018055479433963927
+},
+"first_label_probs": null
+},
+{
+"order": 1090,
+"row": 1090,
+"galar_frame": 5515,
+"jpeg": "C:\\Users\\acer\\galar_data\\jpeg\\31\\005515.jpg",
+"status": "success",
+"section": "stomach",
+"findings": [
+{
+"label": "ulcer",
+"confidence": 0.8
+}
+],
+"p_any": 0.999999998394772,
+"section_probs": {
+"mouth": 0.0,
+"esophagus": 0.0005556056577887666,
+"stomach": 0.6092955873416165,
+"small intestine": 0.13595222198126647,
+"colon": 0.25419658501932824
+},
+"first_label_probs": {
+"ulcer": 0.5645844063442994,
+"erosion": 0.08658182291609366,
+"erythema": 0.09811005870107742,
+"polyp": 0.06742999148680345,
+"cancer": 0.18329372055172594
+}
+},
+{
+"order": 1091,
+"row": 1091,
+"galar_frame": 5520,
+"jpeg": "C:\\Users\\acer\\galar_data\\jpeg\\31\\005520.jpg",
+"status": "success",
+"section": "small intestine",
+"findings": [],
+"p_any": 0.0,
+"section_probs": {
+"mouth": 0.0005160950542860315,
+"esophagus": 0.013310266879618957,
+"stomach": 0.3889830164939569,
+"small intestine": 0.3889830164939569,
+"colon": 0.2082076050781813
+},
+"first_label_probs": null
+},
+{
+"order": 1093,
+"row": 1093,
+"galar_frame": 5530,
+"jpeg": "C:\\Users\\acer\\galar_data\\jpeg\\31\\005530.jpg",
+"status": "success",
+"section": "small intestine",
+"findings": [
+{
+"label": "foreign body",
+"confidence": 0.9
+}
+],
+"p_any": 0.9999999996418252,
+"section_probs": {
+"mouth": 0.0,
+"esophagus": 0.0,
+"stomach": 7.460875106398458e-05,
+"small intestine": 0.9967526773458508,
+"colon": 0.0031727139030851715
+},
+"first_label_probs": {
+"erythema": 0.00033528606984768516,
+"blood": 5.419394575470465e-06,
+"lymphangioectasis": 0.0001794657007091899,
+"IBD": 6.140978579753107e-06,
+"foreign body": 0.9994736878562879
+}
+},
+{
+"order": 1095,
+"row": 1095,
+"galar_frame": 5540,
+"jpeg": "C:\\Users\\acer\\galar_data\\jpeg\\31\\005540.jpg",
+"status": "success",
+"section": "stomach",
+"findings": [],
+"p_any": 0.0,
+"section_probs": {
+"mouth": 0.0,
+"esophagus": 0.002201671774610316,
+"stomach": 0.7838494464640697,
+"small intestine": 0.12020720587391295,
+"colon": 0.09374167588740692
+},
+"first_label_probs": null
+},
+{
+"order": 1096,
+"row": 1096,
+"galar_frame": 5545,
+"jpeg": "C:\\Users\\acer\\galar_data\\jpeg\\31\\005545.jpg",
+"status": "success",
+"section": "stomach",
+"findings": [
+{
+"label": "erythema",
+"confidence": 0.7
+}
+],
+"p_any": 0.9999999907396532,
+"section_probs": {
+"mouth": 0.00033137412040195555,
+"esophagus": 0.020501390871536625,
+"stomach": 0.769309016841183,
+"small intestine": 0.11797735877118413,
+"colon": 0.09188085939569428
+},
+"first_label_probs": {
+"ulcer": 0.00013853413053101254,
+"erosion": 0.008570803162358248,
+"erythema": 0.9906501513445356,
+"IBD": 0.000483531626867019,
+"foreign body": 0.00015697973570817463
+}
+},
+{
+"order": 1100,
+"row": 1100,
+"galar_frame": 5565,
+"jpeg": "C:\\Users\\acer\\galar_data\\jpeg\\31\\005565.jpg",
+"status": "success",
+"section": "stomach",
+"findings": [
+{
+"label": "erythema",
+"confidence": 0.8
+}
+],
+"p_any": 1.0,
+"section_probs": {
+"mouth": 8.632655726162026e-06,
+"esophagus": 0.002112341210206373,
+"stomach": 0.9656456168658923,
+"small intestine": 0.029159970942580618,
+"colon": 0.003073438325594493
+},
+"first_label_probs": {
+"ulcer": 0.009346755042773889,
+"erosion": 0.03696713330451554,
+"erythema": 0.953394933687644,
+"active bleeding": 7.136335539218312e-05,
+"IBD": 0.00021981460967432788
+}
+},
+{
+"order": 1101,
+"row": 1101,
+"galar_frame": 5570,
+"jpeg": "C:\\Users\\acer\\galar_data\\jpeg\\31\\005570.jpg",
+"status": "success",
+"section": "stomach",
+"findings": [
+{
+"label": "erythema",
+"confidence": 0.8
+}
+],
+"p_any": 0.9999999999094393,
+"section_probs": {
+"mouth": 3.403357573717142e-05,
+"esophagus": 0.006485651530536925,
+"stomach": 0.8494527172325235,
+"small intestine": 0.11496092408277384,
+"colon": 0.029066673578428685
+},
+"first_label_probs": {
+"ulcer": 0.000703188016061246,
+"erosion": 0.0058877211733604,
+"erythema": 0.9901624546152816,
+"blood": 9.516614932224048e-05,
+"IBD": 0.003151470045974393
+}
+},
+{
+"order": 1103,
+"row": 1103,
+"galar_frame": 5580,
+"jpeg": "C:\\Users\\acer\\galar_data\\jpeg\\31\\005580.jpg",
+"status": "success",
+"section": "stomach",
+"findings": [
+{
+"label": "erythema",
+"confidence": 0.8
+}
+],
+"p_any": 0.9999999997538302,
+"section_probs": {
+"mouth": 0.0,
+"esophagus": 0.0034326804923494776,
+"stomach": 0.9517871621517359,
+"small intestine": 0.022383888588496655,
+"colon": 0.022396268767418084
+},
+"first_label_probs": {
+"ulcer": 0.0211887814156685,
+"erosion": 0.07395611399137689,
+"erythema": 0.9009699120570465,
+"IBD": 0.0013545534774801204,
+"foreign body": 0.0025306390584279937
+}
+},
+{
+"order": 1114,
+"row": 1114,
+"galar_frame": 5635,
+"jpeg": "C:\\Users\\acer\\galar_data\\jpeg\\31\\005635.jpg",
+"status": "success",
+"section": "stomach",
+"findings": [
+{
+"label": "erythema",
+"confidence": 0.7
+}
+],
+"p_any": 0.9999999803820779,
+"section_probs": {
+"mouth": 0.00015145563042918937,
+"esophagus": 0.013633601370547645,
+"stomach": 0.843481048988596,
+"small intestine": 0.041994448652992816,
+"colon": 0.10073944535743434
+},
+"first_label_probs": {
+"ulcer": 0.11224909927554164,
+"erosion": 0.04679238623109568,
+"erythema": 0.829414891601413,
+"blood": 0.002329655732383056,
+"foreign body": 0.009213967159566714
+}
+},
+{
+"order": 1120,
+"row": 1120,
+"galar_frame": 5665,
+"jpeg": "C:\\Users\\acer\\galar_data\\jpeg\\31\\005665.jpg",
+"status": "success",
+"section": "small intestine",
+"findings": [
+{
+"label": "erythema",
+"confidence": 0.7
+}
+],
+"p_any": 0.9999999965909163,
+"section_probs": {
+"mouth": 0.0010133726729547716,
+"esophagus": 0.023064255727097374,
+"stomach": 0.06269514722990124,
+"small intestine": 0.594834995138908,
+"colon": 0.3183922292311386
+},
+"first_label_probs": {
+"ulcer": 0.1753792846451848,
+"erosion": 0.01439600833876035,
+"erythema": 0.4767303225391523,
+"blood": 0.04434282744221411,
+"lymphangioectasis": 0.2891515570346886
+}
+},
+{
+"order": 1124,
+"row": 1124,
+"galar_frame": 5685,
+"jpeg": "C:\\Users\\acer\\galar_data\\jpeg\\31\\005685.jpg",
+"status": "success",
+"section": "small intestine",
+"findings": [],
+"p_any": 0.0,
+"section_probs": {
+"mouth": 0.000595096819053977,
+"esophagus": 0.01739127831734364,
+"stomach": 0.3958236700450673,
+"small intestine": 0.5082476528644886,
+"colon": 0.07794230195404638
+},
+"first_label_probs": null
+},
+{
+"order": 1130,
+"row": 1130,
+"galar_frame": 5715,
+"jpeg": "C:\\Users\\acer\\galar_data\\jpeg\\31\\005715.jpg",
+"status": "success",
+"section": "small intestine",
+"findings": [
+{
+"label": "foreign body",
+"confidence": 0.9
+}
+],
+"p_any": 0.9999999634102514,
+"section_probs": {
+"mouth": 0.0,
+"esophagus": 0.025444276204147766,
+"stomach": 0.30997474119150126,
+"small intestine": 0.4510105871821332,
+"colon": 0.21357039542221778
+},
+"first_label_probs": {
+"ulcer": 0.12544411238160866,
+"erythema": 0.0461483099611938,
+"polyp": 0.2068223763676555,
+"active bleeding": 0.12544411238160866,
+"foreign body": 0.49614108890793335
+}
+},
+{
+"order": 1132,
+"row": 1132,
+"galar_frame": 5725,
+"jpeg": "C:\\Users\\acer\\galar_data\\jpeg\\31\\005725.jpg",
+"status": "success",
+"section": "stomach",
+"findings": [
+{
+"label": "erythema",
+"confidence": 0.8
+}
+],
+"p_any": 0.999999999979793,
+"section_probs": {
+"mouth": 3.9269616733081576e-05,
+"esophagus": 0.013980951972066918,
+"stomach": 0.9801404030009901,
+"small intestine": 0.005143304798528753,
+"colon": 0.0006960706116811179
+},
+"first_label_probs": {
+"ulcer": 1.2863215764309689e-05,
+"erosion": 0.010988030175141241,
+"erythema": 0.988925083913235,
+"IBD": 7.402269585933564e-05
+}
+},
+{
+"order": 1133,
+"row": 1133,
+"galar_frame": 5730,
+"jpeg": "C:\\Users\\acer\\galar_data\\jpeg\\31\\005730.jpg",
+"status": "success",
+"section": "stomach",
+"findings": [
+{
+"label": "erythema",
+"confidence": 0.8
+}
+],
+"p_any": 0.9999999530084427,
+"section_probs": {
+"mouth": 6.081407566568763e-06,
+"esophagus": 0.0021651310652883527,
+"stomach": 0.9897782200308513,
+"small intestine": 0.005885436431005503,
+"colon": 0.0021651310652883527
+},
+"first_label_probs": {
+"ulcer": 0.12804400080689032,
+"erosion": 0.3071615900763523,
+"erythema": 0.3480596806365652,
+"blood": 0.005625860764327865,
+"foreign body": 0.2111088677158644
+}
+},
+{
+"order": 1135,
+"row": 1135,
+"galar_frame": 5740,
+"jpeg": "C:\\Users\\acer\\galar_data\\jpeg\\31\\005740.jpg",
+"status": "success",
+"section": "stomach",
+"findings": [
+{
+"label": "erythema",
+"confidence": 0.8
+}
+],
+"p_any": 0.9999999998837177,
+"section_probs": {
+"mouth": 4.663106725678802e-06,
+"esophagus": 0.020225144880468657,
+"stomach": 0.974502053669383,
+"small intestine": 0.0051137174566701325,
+"colon": 0.0001544208867524714
+},
+"first_label_probs": {
+"ulcer": 3.949172663761232e-05,
+"erosion": 0.014060028575459096,
+"erythema": 0.9856841008887741,
+"IBD": 9.473572734707053e-05,
+"foreign body": 0.00012164308178203851
+}
+},
+{
+"order": 1137,
+"row": 1137,
+"galar_frame": 5750,
+"jpeg": "C:\\Users\\acer\\galar_data\\jpeg\\31\\005750.jpg",
+"status": "success",
+"section": "stomach",
+"findings": [
+{
+"label": "erosion",
+"confidence": 0.8
+}
+],
+"p_any": 1.0,
+"section_probs": {
+"mouth": 0.00011457311712071039,
+"esophagus": 0.011686775667041396,
+"stomach": 0.9283955838730404,
+"small intestine": 0.028035117413801457,
+"colon": 0.03176794992899597
+},
+"first_label_probs": {
+"ulcer": 0.12961775897793726,
+"erosion": 0.580906493733135,
+"erythema": 0.2744007979095908,
+"active bleeding": 0.004435275812000069,
+"foreign body": 0.010639673567336824
+}
+},
+{
+"order": 1139,
+"row": 1139,
+"galar_frame": 5760,
+"jpeg": "C:\\Users\\acer\\galar_data\\jpeg\\31\\005760.jpg",
+"status": "success",
+"section": "stomach",
+"findings": [
+{
+"label": "erythema",
+"confidence": 0.8
+}
+],
+"p_any": 1.0,
+"section_probs": {
+"mouth": 1.6507404834388373e-05,
+"esophagus": 0.22053441925406841,
+"stomach": 0.7697407571213748,
+"small intestine": 0.007546272849830273,
+"colon": 0.00216204336989219
+},
+"first_label_probs": {
+"ulcer": 0.0023998312266708404,
+"erosion": 0.029235929425625123,
+"erythema": 0.9681610163620077,
+"active bleeding": 4.9806908118181934e-05,
+"IBD": 0.0001534160775781363
+}
+},
+{
+"order": 1141,
+"row": 1141,
+"galar_frame": 5770,
+"jpeg": "C:\\Users\\acer\\galar_data\\jpeg\\31\\005770.jpg",
+"status": "success",
+"section": "stomach",
+"findings": [],
+"p_any": 0.0,
+"section_probs": {
+"mouth": 1.4667671594117945e-05,
+"esophagus": 0.0011651974780419907,
+"stomach": 0.9951471161951353,
+"small intestine": 0.00217687547796217,
+"colon": 0.0014961431772663727
+},
+"first_label_probs": null
+},
+{
+"order": 1144,
+"row": 1144,
+"galar_frame": 5785,
+"jpeg": "C:\\Users\\acer\\galar_data\\jpeg\\31\\005785.jpg",
+"status": "success",
+"section": "stomach",
+"findings": [
+{
+"label": "erythema",
+"confidence": 0.8
+}
+],
+"p_any": 0.9999999993308415,
+"section_probs": {
+"mouth": 3.776714160188523e-05,
+"esophagus": 0.04141669977969024,
+"stomach": 0.9426397421058413,
+"small intestine": 0.015236352370117843,
+"colon": 0.000669438602748714
+},
+"first_label_probs": {
+"ulcer": 0.0007355993948481558,
+"erosion": 0.0850237297521563,
+"erythema": 0.9140912396948249,
+"IBD": 0.00011280782080808837,
+"foreign body": 3.6623337362664475e-05
+}
+},
+{
+"order": 1146,
+"row": 1146,
+"galar_frame": 5795,
+"jpeg": "C:\\Users\\acer\\galar_data\\jpeg\\31\\005795.jpg",
+"status": "success",
+"section": "stomach",
+"findings": [
+{
+"label": "erythema",
+"confidence": 0.8
+}
+],
+"p_any": 0.9999999998973812,
+"section_probs": {
+"mouth": 8.926543912458685e-05,
+"esophagus": 0.003349660890870337,
+"stomach": 0.9287681275894146,
+"small intestine": 0.03178069767395912,
+"colon": 0.03601224840663127
+},
+"first_label_probs": {
+"ulcer": 3.4716366135381193e-05,
+"erosion": 0.017987396018176966,
+"erythema": 0.9818709536797842,
+"IBD": 0.00010693393590340852
+}
+},
+{
+"order": 1147,
+"row": 1147,
+"galar_frame": 5800,
+"jpeg": "C:\\Users\\acer\\galar_data\\jpeg\\31\\005800.jpg",
+"status": "success",
+"section": "stomach",
+"findings": [
+{
+"label": "erythema",
+"confidence": 0.8
+}
+],
+"p_any": 0.9999999999515263,
+"section_probs": {
+"mouth": 4.709636886242749e-06,
+"esophagus": 0.0019000031268057937,
+"stomach": 0.9842259865953513,
+"small intestine": 0.01238957671796222,
+"colon": 0.00147972392299447
+},
+"first_label_probs": {
+"erosion": 0.004071324431570999,
+"erythema": 0.9959094363230058,
+"IBD": 1.884806628727555e-05,
+"celiac": 3.911791359920062e-07
+}
+},
+{
+"order": 1152,
+"row": 1152,
+"galar_frame": 5825,
+"jpeg": "C:\\Users\\acer\\galar_data\\jpeg\\31\\005825.jpg",
+"status": "success",
+"section": "stomach",
+"findings": [
+{
+"label": "erythema",
+"confidence": 0.8
+}
+],
+"p_any": 0.9999999999915765,
+"section_probs": {
+"mouth": 1.6293797340805487e-05,
+"esophagus": 0.0035184805172285604,
+"stomach": 0.975577131062101,
+"small intestine": 0.01576873567826066,
+"colon": 0.005119358945068963
+},
+"first_label_probs": {
+"ulcer": 0.08333852625174556,
+"erosion": 0.1212568402032234,
+"erythema": 0.7906939220679923,
+"active bleeding": 0.004149180904172681,
+"blood": 0.0005615305728661544
+}
+},
+{
+"order": 1154,
+"row": 1154,
+"galar_frame": 5835,
+"jpeg": "C:\\Users\\acer\\galar_data\\jpeg\\31\\005835.jpg",
+"status": "success",
+"section": "stomach",
+"findings": [
+{
+"label": "erythema",
+"confidence": 0.8
+}
+],
+"p_any": 0.9999999998973812,
+"section_probs": {
+"mouth": 1.5427660521467798e-06,
+"esophagus": 0.006691390259097094,
+"stomach": 0.9930903671408083,
+"small intestine": 0.0002020624772823221,
+"colon": 1.463735676007037e-05
+},
+"first_label_probs": {
+"erosion": 0.001170178675934602,
+"erythema": 0.9988172895677543,
+"IBD": 1.1465315816819654e-05,
+"foreign body": 1.066440494340421e-06
+}
+},
+{
+"order": 1156,
+"row": 1156,
+"galar_frame": 5845,
+"jpeg": "C:\\Users\\acer\\galar_data\\jpeg\\31\\005845.jpg",
+"status": "success",
+"section": "stomach",
+"findings": [
+{
+"label": "erythema",
+"confidence": 0.7
+},
+{
+"label": "ulcer",
+"confidence": 0.9
+}
+],
+"p_any": 1.0,
+"section_probs": {
+"mouth": 8.279755747489378e-07,
+"esophagus": 0.001922205254308869,
+"stomach": 0.9957269733768661,
+"small intestine": 0.00132111106292216,
+"colon": 0.0010288823303280742
+},
+"first_label_probs": {
+"ulcer": 0.9820450208242049,
+"erosion": 0.006616967301029277,
+"erythema": 0.008496354195913276,
+"cancer": 8.329532559889112e-05,
+"active bleeding": 0.002758362353253713
+}
+},
+{
+"order": 1157,
+"row": 1157,
+"galar_frame": 5850,
+"jpeg": "C:\\Users\\acer\\galar_data\\jpeg\\31\\005850.jpg",
+"status": "success",
+"section": "stomach",
+"findings": [
+{
+"label": "erythema",
+"confidence": 0.7
+},
+{
+"label": "ulcer",
+"confidence": 0.8
+}
+],
+"p_any": 1.0,
+"section_probs": {
+"mouth": 2.545475591796456e-06,
+"esophagus": 0.005215120666658051,
+"stomach": 0.9938260850065077,
+"small intestine": 0.0006228573410880847,
+"colon": 0.0003333915101543482
+},
+"first_label_probs": {
+"ulcer": 0.44079770533572543,
+"erosion": 0.3432935980915414,
+"erythema": 0.2082180925255862,
+"active bleeding": 0.006287641575458917,
+"IBD": 0.0014029624716880738
+}
+},
+{
+"order": 1158,
+"row": 1158,
+"galar_frame": 5855,
+"jpeg": "C:\\Users\\acer\\galar_data\\jpeg\\31\\005855.jpg",
+"status": "success",
+"section": "stomach",
+"findings": [
+{
+"label": "ulcer",
+"confidence": 0.9
+}
+],
+"p_any": 1.0,
+"section_probs": {
+"mouth": 2.060104946021792e-05,
+"esophagus": 0.022591793936499672,
+"stomach": 0.9606275225024237,
+"small intestine": 0.013702615680397018,
+"colon": 0.0030574668312193724
+},
+"first_label_probs": {
+"ulcer": 0.8007347113111446,
+"erosion": 0.09563412336608483,
+"erythema": 0.0744799301658542,
+"active bleeding": 0.027399635087902493,
+"IBD": 0.0017516000690138654
+}
+},
+{
+"order": 1163,
+"row": 1163,
+"galar_frame": 5880,
+"jpeg": "C:\\Users\\acer\\galar_data\\jpeg\\31\\005880.jpg",
+"status": "success",
+"section": "small intestine",
+"findings": [
+{
+"label": "cancer",
+"confidence": 0.8
+}
+],
+"p_any": 0.999999991839556,
+"section_probs": {
+"mouth": 0.00029903381655807163,
+"esophagus": 0.0,
+"stomach": 0.10646341306917548,
+"small intestine": 0.7866641316517642,
+"colon": 0.10657342146250222
+},
+"first_label_probs": {
+"ulcer": 0.10011611600873321,
+"erythema": 0.1456680892576267,
+"polyp": 0.1456680892576267,
+"cancer": 0.5084315894672802,
+"lymphangioectasis": 0.10011611600873321
+}
+},
+{
+"order": 1169,
+"row": 1169,
+"galar_frame": 5910,
+"jpeg": "C:\\Users\\acer\\galar_data\\jpeg\\31\\005910.jpg",
+"status": "success",
+"section": "stomach",
+"findings": [
+{
+"label": "erythema",
+"confidence": 0.8
+}
+],
+"p_any": 1.0,
+"section_probs": {
+"mouth": 3.8932542701605334e-05,
+"esophagus": 0.0035045958082335796,
+"stomach": 0.7567819713302726,
+"small intestine": 0.216821664963434,
+"colon": 0.02285283535535829
+},
+"first_label_probs": {
+"ulcer": 0.03661977506204914,
+"erosion": 0.013471662385650557,
+"erythema": 0.9444364465413969,
+"active bleeding": 0.002065946338497511,
+"IBD": 0.0034061696724058932
+}
+},
+{
+"order": 1174,
+"row": 1174,
+"galar_frame": 5935,
+"jpeg": "C:\\Users\\acer\\galar_data\\jpeg\\31\\005935.jpg",
+"status": "success",
+"section": "small intestine",
+"findings": [
+{
+"label": "erythema",
+"confidence": 0.8
+}
+],
+"p_any": 1.0,
+"section_probs": {
+"mouth": 0.0,
+"esophagus": 0.0008187407964723592,
+"stomach": 0.2270141310701813,
+"small intestine": 0.4805889192468858,
+"colon": 0.29157820888646047
+},
+"first_label_probs": {
+"ulcer": 0.3858252921626058,
+"erosion": 0.013202215494853158,
+"erythema": 0.5613724876391506,
+"active bleeding": 0.011650914281462263,
+"IBD": 0.02794909042192825
+}
+},
+{
+"order": 1179,
+"row": 1179,
+"galar_frame": 5960,
+"jpeg": "C:\\Users\\acer\\galar_data\\jpeg\\31\\005960.jpg",
+"status": "success",
+"section": "stomach",
+"findings": [
+{
+"label": "erythema",
+"confidence": 0.8
+}
+],
+"p_any": 0.999999999990455,
+"section_probs": {
+"mouth": 0.0002143721805490678,
+"esophagus": 0.0008478584213313453,
+"stomach": 0.8205364936679895,
+"small intestine": 0.06735373695359566,
+"colon": 0.11104753877653442
+},
+"first_label_probs": {
+"ulcer": 0.005764531838373453,
+"erosion": 0.022799165692485406,
+"erythema": 0.9694451939431901,
+"active bleeding": 0.00011963904145730213,
+"IBD": 0.001871469484493705
+}
+},
+{
+"order": 1181,
+"row": 1181,
+"galar_frame": 5970,
+"jpeg": "C:\\Users\\acer\\galar_data\\jpeg\\31\\005970.jpg",
+"status": "success",
+"section": "stomach",
+"findings": [
+{
+"label": "erythema",
+"confidence": 0.7
+}
+],
+"p_any": 0.9999999999821676,
+"section_probs": {
+"mouth": 0.0018861728856055266,
+"esophagus": 0.02950470811946422,
+"stomach": 0.7609364515585484,
+"small intestine": 0.16978787229903683,
+"colon": 0.03788479513734524
+},
+"first_label_probs": {
+"ulcer": 0.14538830185318988,
+"erosion": 0.11322852333268604,
+"erythema": 0.7383427199145235,
+"active bleeding": 0.0016151181419880134,
+"IBD": 0.0014253367576126089
+}
+},
+{
+"order": 1182,
+"row": 1182,
+"galar_frame": 5975,
+"jpeg": "C:\\Users\\acer\\galar_data\\jpeg\\31\\005975.jpg",
+"status": "success",
+"section": "stomach",
+"findings": [],
+"p_any": 0.0,
+"section_probs": {
+"mouth": 1.5268113229307783e-05,
+"esophagus": 5.3290951483644396e-05,
+"stomach": 0.9141651752152609,
+"small intestine": 0.08503060682682416,
+"colon": 0.0007356588932020713
+},
+"first_label_probs": null
+},
+{
+"order": 1184,
+"row": 1184,
+"galar_frame": 5985,
+"jpeg": "C:\\Users\\acer\\galar_data\\jpeg\\31\\005985.jpg",
+"status": "success",
+"section": "stomach",
+"findings": [
+{
+"label": "erythema",
+"confidence": 0.8
+}
+],
+"p_any": 0.999999999987744,
+"section_probs": {
+"mouth": 0.0,
+"esophagus": 0.0004052830788734771,
+"stomach": 0.9408940160213014,
+"small intestine": 0.04684435470256661,
+"colon": 0.011856346197258437
+},
+"first_label_probs": {
+"ulcer": 4.4578053790870256e-05,
+"erosion": 0.017984070457105036,
+"erythema": 0.9818969770236575,
+"active bleeding": 2.38609127526976e-05,
+"IBD": 5.0513552693854404e-05
+}
+},
+{
+"order": 1186,
+"row": 1186,
+"galar_frame": 5995,
+"jpeg": "C:\\Users\\acer\\galar_data\\jpeg\\31\\005995.jpg",
+"status": "success",
+"section": "stomach",
+"findings": [
+{
+"label": "erythema",
+"confidence": 0.8
+}
+],
+"p_any": 0.9999999998973812,
+"section_probs": {
+"mouth": 0.0002733794803433558,
+"esophagus": 0.07580055305654945,
+"stomach": 0.9234397798293968,
+"small intestine": 0.0002733794803433558,
+"colon": 0.00021290815336705917
+},
+"first_label_probs": {
+"erosion": 0.008577400292767183,
+"erythema": 0.9913244448121872,
+"IBD": 9.527775611273913e-05,
+"foreign body": 2.877138932954534e-06
+}
+},
+{
+"order": 1187,
+"row": 1187,
+"galar_frame": 6000,
+"jpeg": "C:\\Users\\acer\\galar_data\\jpeg\\31\\006000.jpg",
+"status": "success",
+"section": "stomach",
+"findings": [
+{
+"label": "erythema",
+"confidence": 0.8
+}
+],
+"p_any": 1.0,
+"section_probs": {
+"mouth": 3.722857636496295e-06,
+"esophagus": 8.930671207147704e-06,
+"stomach": 0.9989815162809318,
+"small intestine": 0.00037974180271472716,
+"colon": 0.0006260883875097824
+},
+"first_label_probs": {
+"ulcer": 0.14778633745017036,
+"erosion": 0.18976141352521017,
+"erythema": 0.6623324132957215,
+"active bleeding": 6.365786245566224e-05,
+"foreign body": 5.617786644227815e-05
+}
+},
+{
+"order": 1188,
+"row": 1188,
+"galar_frame": 6005,
+"jpeg": "C:\\Users\\acer\\galar_data\\jpeg\\31\\006005.jpg",
+"status": "success",
+"section": "stomach",
+"findings": [
+{
+"label": "erythema",
+"confidence": 0.8
+}
+],
+"p_any": 0.999999999986112,
+"section_probs": {
+"mouth": 1.1045124437398889e-05,
+"esophagus": 0.0027026528406858944,
+"stomach": 0.9622110605161127,
+"small intestine": 0.02564205620981173,
+"colon": 0.009433185308952251
+},
+"first_label_probs": {
+"ulcer": 0.004501773671036789,
+"erosion": 0.02286189311206929,
+"erythema": 0.9721124316949689,
+"IBD": 0.00032610739095309527,
+"foreign body": 0.00019779413097194656
+}
+},
+{
+"order": 1190,
+"row": 1190,
+"galar_frame": 6015,
+"jpeg": "C:\\Users\\acer\\galar_data\\jpeg\\31\\006015.jpg",
+"status": "success",
+"section": "stomach",
+"findings": [
+{
+"label": "ulcer",
+"confidence": 0.8
+}
+],
+"p_any": 1.0,
+"section_probs": {
+"mouth": 0.0,
+"esophagus": 0.000431706599745544,
+"stomach": 0.6888275237265128,
+"small intestine": 0.28714603275077977,
+"colon": 0.023594736922961705
+},
+"first_label_probs": {
+"ulcer": 0.6433368840011893,
+"erosion": 0.16266103771714577,
+"erythema": 0.18431910326342843,
+"active bleeding": 0.006307052882568183,
+"IBD": 0.003375922135668261
+}
+},
+{
+"order": 1191,
+"row": 1191,
+"galar_frame": 6020,
+"jpeg": "C:\\Users\\acer\\galar_data\\jpeg\\31\\006020.jpg",
+"status": "success",
+"section": "stomach",
+"findings": [
+{
+"label": "ulcer",
+"confidence": 0.85
+}
+],
+"p_any": 1.0,
+"section_probs": {
+"mouth": 2.9152132838627588e-05,
+"esophagus": 0.0049026349174567715,
+"stomach": 0.9342768418347204,
+"small intestine": 0.05270829264409611,
+"colon": 0.008083078470888147
+},
+"first_label_probs": {
+"ulcer": 0.5775404639797888,
+"erosion": 0.1460250974735355,
+"erythema": 0.27281079803857894,
+"active bleeding": 0.002360275872749886,
+"IBD": 0.0012633646353470104
+}
+},
+{
+"order": 1193,
+"row": 1193,
+"galar_frame": 6030,
+"jpeg": "C:\\Users\\acer\\galar_data\\jpeg\\31\\006030.jpg",
+"status": "success",
+"section": "stomach",
+"findings": [
+{
+"label": "erythema",
+"confidence": 0.7
+}
+],
+"p_any": 0.9999999994094697,
+"section_probs": {
+"mouth": 5.442191431893752e-05,
+"esophagus": 0.0009646515128050138,
+"stomach": 0.8238690772952301,
+"small intestine": 0.1431669784484717,
+"colon": 0.0319448708291743
+},
+"first_label_probs": {
+"ulcer": 0.35881519708412357,
+"erosion": 0.16949229771771523,
+"erythema": 0.4607278329498358,
+"active bleeding": 0.0035177004138231696,
+"IBD": 0.007446971834502063
+}
+}
+]

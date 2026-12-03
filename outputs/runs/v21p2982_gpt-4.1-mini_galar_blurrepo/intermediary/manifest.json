@@ -1,0 +1,245 @@
+[
+ {
+  "file": "esophagus_000070.jpg",
+  "landmark": "esophagus",
+  "galar_frame": 70,
+  "finding_type": "foreign_body",
+  "label": "Foreign body presence",
+  "description": "A foreign body resembling a thin wire or filament is visible within the esophageal lumen.",
+  "confidence": 0.95
+ },
+ {
+  "file": "esophagus_000100.jpg",
+  "landmark": "esophagus",
+  "galar_frame": 100,
+  "finding_type": "foreign_body",
+  "label": "White foreign material",
+  "description": "There is a presence of white, irregular foreign material adherent to the esophageal mucosa.",
+  "confidence": 0.85
+ },
+ {
+  "file": "esophagus_000110.jpg",
+  "landmark": "esophagus",
+  "galar_frame": 110,
+  "finding_type": "foreign_body",
+  "label": "White foreign material",
+  "description": "There is a white, irregular foreign material adherent to the esophageal mucosa.",
+  "confidence": 0.85
+ },
+ {
+  "file": "esophagus_003650.jpg",
+  "landmark": "esophagus",
+  "galar_frame": 3650,
+  "finding_type": "esophagitis",
+  "label": "Patchy white plaques",
+  "description": "Multiple patchy white plaques are visible on the esophageal mucosa, suggestive of esophagitis.",
+  "confidence": 0.85
+ },
+ {
+  "file": "esophagus_003685.jpg",
+  "landmark": "esophagus",
+  "galar_frame": 3685,
+  "finding_type": "esophagitis",
+  "label": "White plaque esophagitis",
+  "description": "There is a white plaque-like lesion on the esophageal mucosa suggestive of esophagitis.",
+  "confidence": 0.85
+ },
+ {
+  "file": "esophagus_003820.jpg",
+  "landmark": "esophagus",
+  "galar_frame": 3820,
+  "finding_type": "esophagitis",
+  "label": "White exudate with erythema",
+  "description": "There is a patch of white exudate surrounded by erythematous mucosa, consistent with esophagitis.",
+  "confidence": 0.85
+ },
+ {
+  "file": "esophagus_003920.jpg",
+  "landmark": "esophagus",
+  "galar_frame": 3920,
+  "finding_type": "esophagitis",
+  "label": "Patchy white plaques",
+  "description": "There are patchy white plaques adherent to the esophageal mucosa, suggestive of esophagitis.",
+  "confidence": 0.85
+ },
+ {
+  "file": "esophagus_000835.jpg",
+  "landmark": "esophagus",
+  "galar_frame": 835,
+  "finding_type": "ulcer",
+  "label": "Esophageal ulcer with white exudate",
+  "description": "There is a round ulcer with a white exudate covering its surface visible in the esophageal mucosa.",
+  "confidence": 0.9
+ },
+ {
+  "file": "esophagus_003665.jpg",
+  "landmark": "esophagus",
+  "galar_frame": 3665,
+  "finding_type": "erythema",
+  "label": "Patchy esophageal erythema",
+  "description": "There is a patchy area of erythema visible on the esophageal mucosa adjacent to the bubbles.",
+  "confidence": 0.85
+ },
+ {
+  "file": "esophagus_003815.jpg",
+  "landmark": "esophagus",
+  "galar_frame": 3815,
+  "finding_type": "esophagitis",
+  "label": "Esophageal mucosal inflammation",
+  "description": "The esophageal mucosa shows erythema and irregularity consistent with inflammation.",
+  "confidence": 0.85
+ },
+ {
+  "file": "esophagus_003855.jpg",
+  "landmark": "esophagus",
+  "galar_frame": 3855,
+  "finding_type": "erythema",
+  "label": "Patchy mucosal erythema",
+  "description": "There is a patchy area of erythema with irregular mucosal pattern visible in the esophageal mucosa.",
+  "confidence": 0.85
+ },
+ {
+  "file": "stomach_001865.jpg",
+  "landmark": "stomach",
+  "galar_frame": 1865,
+  "finding_type": "ulcer",
+  "label": "Gastric ulcer with exudate",
+  "description": "There is a visible mucosal defect with a white exudate base consistent with an ulcer in the stomach.",
+  "confidence": 0.9
+ },
+ {
+  "file": "stomach_001895.jpg",
+  "landmark": "stomach",
+  "galar_frame": 1895,
+  "finding_type": "ulcer",
+  "label": "Gastric ulcer with exudate",
+  "description": "There is a visible ulcer with a white exudate base on the gastric mucosa.",
+  "confidence": 0.9
+ },
+ {
+  "file": "stomach_002460.jpg",
+  "landmark": "stomach",
+  "galar_frame": 2460,
+  "finding_type": "ulcer",
+  "label": "Gastric ulcer with necrotic base",
+  "description": "There is a visible ulcer with a necrotic base and surrounding erythematous mucosa in the stomach.",
+  "confidence": 0.9
+ },
+ {
+  "file": "stomach_000035.jpg",
+  "landmark": "stomach",
+  "galar_frame": 35,
+  "finding_type": "foreign_body",
+  "label": "Peeling mucosal layer",
+  "description": "There is a visible peeling or sloughing of the mucosal layer in the stomach.",
+  "confidence": 0.85
+ },
+ {
+  "file": "stomach_000045.jpg",
+  "landmark": "stomach",
+  "galar_frame": 45,
+  "finding_type": "erosion",
+  "label": "Gastric mucosal erosion",
+  "description": "There is a visible area of mucosal erosion with irregularity and loss of surface integrity in the gastric mucosa.",
+  "confidence": 0.85
+ },
+ {
+  "file": "stomach_000040.jpg",
+  "landmark": "stomach",
+  "galar_frame": 40,
+  "finding_type": "foreign_body",
+  "label": "Foreign body in stomach lumen",
+  "description": "A dark elongated foreign body is visible lodged between the mucosal folds in the stomach.",
+  "confidence": 0.95
+ },
+ {
+  "file": "stomach_002235.jpg",
+  "landmark": "stomach",
+  "galar_frame": 2235,
+  "finding_type": "foreign_body",
+  "label": "White foreign material present",
+  "description": "There is a presence of white, irregular foreign material on the gastric mucosa.",
+  "confidence": 0.9
+ },
+ {
+  "file": "stomach_002570.jpg",
+  "landmark": "stomach",
+  "galar_frame": 2570,
+  "finding_type": "foreign_body",
+  "label": "Foamy substance covering mucosa",
+  "description": "A foamy, bubbly substance is seen covering the mucosal surface, partially obscuring the view.",
+  "confidence": 0.85
+ },
+ {
+  "file": "stomach_004475.jpg",
+  "landmark": "stomach",
+  "galar_frame": 4475,
+  "finding_type": "foreign_body",
+  "label": "Adherent foreign material",
+  "description": "There is a patch of adherent material on the gastric mucosa, possibly food residue or debris.",
+  "confidence": 0.85
+ },
+ {
+  "file": "duodenum_001590.jpg",
+  "landmark": "duodenum",
+  "galar_frame": 1590,
+  "finding_type": "erythema",
+  "label": "Patchy erythematous mucosa",
+  "description": "There are areas of patchy erythema visible on the duodenal mucosa.",
+  "confidence": 0.85
+ },
+ {
+  "file": "duodenum_004165.jpg",
+  "landmark": "duodenum",
+  "galar_frame": 4165,
+  "finding_type": "erythema",
+  "label": "Patchy erythematous mucosa",
+  "description": "There is a patch of erythematous mucosa with irregular surface texture visible in the upper left quadrant of the frame.",
+  "confidence": 0.85
+ },
+ {
+  "file": "duodenum_006380.jpg",
+  "landmark": "duodenum",
+  "galar_frame": 6380,
+  "finding_type": "erythema",
+  "label": "Patchy erythema in duodenum",
+  "description": "There is a patchy area of erythema visible on the duodenal mucosa with irregular vascular pattern.",
+  "confidence": 0.85
+ },
+ {
+  "file": "duodenum_006265.jpg",
+  "landmark": "duodenum",
+  "galar_frame": 6265,
+  "finding_type": "erythema",
+  "label": "Mild mucosal erythema",
+  "description": "There is mild erythema visible on the duodenal mucosa with no ulceration or erosion.",
+  "confidence": 0.85
+ },
+ {
+  "file": "duodenum_001620.jpg",
+  "landmark": "duodenum",
+  "galar_frame": 1620,
+  "finding_type": "foreign_body",
+  "label": "Suture material in duodenum",
+  "description": "There is visible suture material attached to the mucosa in the duodenum.",
+  "confidence": 0.95
+ },
+ {
+  "file": "duodenum_004145.jpg",
+  "landmark": "duodenum",
+  "galar_frame": 4145,
+  "finding_type": "foreign_body",
+  "label": "Duodenal foreign body",
+  "description": "A white, curved foreign body is visible embedded in the duodenal mucosa.",
+  "confidence": 0.95
+ },
+ {
+  "file": "duodenum_009320.jpg",
+  "landmark": "duodenum",
+  "galar_frame": 9320,
+  "finding_type": "foreign_body",
+  "label": "Metallic foreign body presence",
+  "description": "A metallic foreign body with a distinct circular pattern is embedded in the duodenal mucosa.",
+  "confidence": 0.95
+ }
+]

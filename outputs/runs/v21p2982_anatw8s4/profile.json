@@ -1,0 +1,25 @@
+{
+  "timings": {
+    "vlm_call_online": {
+      "calls": 398,
+      "total_s": 663.122,
+      "mean_s": 1.6661,
+      "max_s": 3.848
+    },
+    "anatomy_window": {
+      "calls": 1,
+      "total_s": 83.799,
+      "mean_s": 83.7994,
+      "max_s": 83.799
+    }
+  },
+  "counters": {
+    "cached_tokens_anatomy_window": 0.0,
+    "calls_anatomy_window": 398.0,
+    "failed_anatomy_window": 0.0,
+    "prompt_tokens_anatomy_window": 1486928.0,
+    "completion_tokens_anatomy_window": 23744.0,
+    "cost_usd_anatomy_window": 0.63276,
+    "cost_usd_total": 0.63276
+  }
+}

@@ -1,0 +1,26 @@
+{
+ "video": 64,
+ "sections": [
+  {
+   "section": "small intestine",
+   "repo_segments": [
+    "duodenum",
+    "jejunum",
+    "ileum"
+   ],
+   "lines": [
+    "Ulceration in 6 episodes (frames 12,175-36,405; 26 positive frames; Saurin P2).",
+    "Erosion in 6 episodes (frames 750-28,325; 21 positive frames; Saurin P1).",
+    "Lymphangiectasia in 2 episodes (frames 36,260-43,970; 18 positive frames; Saurin P0)."
+   ]
+  }
+ ],
+ "impression": "Findings by bleeding potential - P2: ulcer (small intestine); P1: erosion (small intestine); P0: lymphangioectasis (small intestine). Incomplete study: capsule did not reach the colon.",
+ "recommendation": "",
+ "study_labels": [
+  "erosion",
+  "lymphangioectasis",
+  "ulcer"
+ ],
+ "study_saurin_max": "P2"
+}

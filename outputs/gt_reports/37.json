@@ -1,0 +1,56 @@
+{
+ "video": 37,
+ "sections": [
+  {
+   "section": "stomach",
+   "repo_segments": [
+    "stomach"
+   ],
+   "lines": [
+    "Hematin (digested blood) in 2 episodes (frames 4,225-4,555; 6 positive frames; Saurin P2).",
+    "Erosion in 11 episodes (frames 1,035-7,600; 71 positive frames; Saurin P1)."
+   ]
+  },
+  {
+   "section": "small intestine",
+   "repo_segments": [
+    "duodenum",
+    "jejunum",
+    "ileum"
+   ],
+   "lines": [
+    "Ulceration in 52 episodes (frames 53,865-61,115; 408 positive frames; Saurin P2).",
+    "Hematin (digested blood) in 3 episodes (frames 13,480-54,615; 9 positive frames; Saurin P2).",
+    "Erosion in 61 episodes (frames 19,065-61,680; 489 positive frames; Saurin P1).",
+    "Inflammatory (IBD-type) mucosa in 61 episodes (frames 19,065-61,680; 489 positive frames; Saurin P1).",
+    "Erythema in 1 episode (frames 19,980-19,990; 3 positive frames; Saurin P1)."
+   ]
+  },
+  {
+   "section": "colon",
+   "repo_segments": [
+    "cecum",
+    "ascending_colon",
+    "transverse_colon",
+    "descending_colon",
+    "sigmoid_colon",
+    "rectum"
+   ],
+   "lines": [
+    "Ulceration in 32 episodes (frames 62,325-75,050; 613 positive frames; Saurin P2).",
+    "Erosion in 50 episodes (frames 62,325-84,830; 1434 positive frames; Saurin P1).",
+    "Inflammatory (IBD-type) mucosa in 50 episodes (frames 62,325-84,830; 1440 positive frames; Saurin P1)."
+   ]
+  }
+ ],
+ "impression": "Findings by bleeding potential - P2: hematin (small intestine), hematin (stomach), ulcer (colon), ulcer (small intestine); P1: IBD (colon), IBD (small intestine), erosion (colon), erosion (small intestine), erosion (stomach), erythema (small intestine). Complete study: capsule reached the colon. Gastric transit 186 frames (1.0% of recording); small-bowel transit 12,239 frames (67.5%).",
+ "recommendation": "",
+ "study_labels": [
+  "IBD",
+  "erosion",
+  "erythema",
+  "hematin",
+  "ulcer"
+ ],
+ "study_saurin_max": "P2"
+}

@@ -1,0 +1,13 @@
+[project]
+name = "galar-bench"
+version = "0.1.0"
+description = "Benchmark VLM-generated capsule endoscopy reports against Galar annotations"
+requires-python = ">=3.11"
+dependencies = [
+    "numpy>=2.1", "pandas>=2.2", "matplotlib>=3.9", "reportlab>=4.2", "pillow>=11",
+    "py7zr>=1.0", "requests>=2.32", "pyyaml>=6",
+]
+
+[tool.ruff]
+line-length = 120
+target-version = "py311"

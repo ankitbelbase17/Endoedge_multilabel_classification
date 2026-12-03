@@ -1,0 +1,130 @@
+[
+ {
+  "landmark": "stomach",
+  "start_order": 2,
+  "end_order": 8,
+  "start_row": 2,
+  "end_row": 8,
+  "confidence": 0.8516528925619821
+ },
+ {
+  "landmark": "esophagus",
+  "start_order": 9,
+  "end_order": 162,
+  "start_row": 9,
+  "end_row": 162,
+  "confidence": 0.8516528925619821
+ },
+ {
+  "landmark": "duodenum",
+  "start_order": 164,
+  "end_order": 357,
+  "start_row": 164,
+  "end_row": 357,
+  "confidence": 0.8516528925619821
+ },
+ {
+  "landmark": "stomach",
+  "start_order": 360,
+  "end_order": 724,
+  "start_row": 360,
+  "end_row": 724,
+  "confidence": 0.8516528925619821
+ },
+ {
+  "landmark": "esophagus",
+  "start_order": 725,
+  "end_order": 779,
+  "start_row": 725,
+  "end_row": 779,
+  "confidence": 0.8516528925619821
+ },
+ {
+  "landmark": "stomach",
+  "start_order": 780,
+  "end_order": 818,
+  "start_row": 780,
+  "end_row": 818,
+  "confidence": 0.8516528925619821
+ },
+ {
+  "landmark": "duodenum",
+  "start_order": 821,
+  "end_order": 885,
+  "start_row": 821,
+  "end_row": 885,
+  "confidence": 0.8516528925619821
+ },
+ {
+  "landmark": "stomach",
+  "start_order": 887,
+  "end_order": 1006,
+  "start_row": 887,
+  "end_row": 1006,
+  "confidence": 0.8516528925619821
+ },
+ {
+  "landmark": "duodenum",
+  "start_order": 1007,
+  "end_order": 1048,
+  "start_row": 1007,
+  "end_row": 1048,
+  "confidence": 0.8516528925619821
+ },
+ {
+  "landmark": "stomach",
+  "start_order": 1049,
+  "end_order": 1237,
+  "start_row": 1049,
+  "end_row": 1237,
+  "confidence": 0.8516528925619821
+ },
+ {
+  "landmark": "duodenum",
+  "start_order": 1238,
+  "end_order": 1250,
+  "start_row": 1238,
+  "end_row": 1250,
+  "confidence": 0.8516528925619821
+ },
+ {
+  "landmark": "stomach",
+  "start_order": 1251,
+  "end_order": 1258,
+  "start_row": 1251,
+  "end_row": 1258,
+  "confidence": 0.8516528925619821
+ },
+ {
+  "landmark": "duodenum",
+  "start_order": 1259,
+  "end_order": 1271,
+  "start_row": 1259,
+  "end_row": 1271,
+  "confidence": 0.8516528925619821
+ },
+ {
+  "landmark": "stomach",
+  "start_order": 1274,
+  "end_order": 1776,
+  "start_row": 1274,
+  "end_row": 1776,
+  "confidence": 0.8516528925619821
+ },
+ {
+  "landmark": "duodenum",
+  "start_order": 1845,
+  "end_order": 1902,
+  "start_row": 1845,
+  "end_row": 1902,
+  "confidence": 0.8516528925619821
+ },
+ {
+  "landmark": "stomach",
+  "start_order": 1934,
+  "end_order": 2980,
+  "start_row": 1934,
+  "end_row": 2980,
+  "confidence": 0.8516528925619821
+ }
+]

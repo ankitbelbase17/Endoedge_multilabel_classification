@@ -1,0 +1,551 @@
+[
+{
+"order": 9,
+"flagged": [
+"esophagitis"
+],
+"confirmed": [
+"esophagitis"
+],
+"observation": "The flagged frame shows erythematous mucosa with patchy whitish exudate and possible superficial erosions, consistent with esophagitis."
+},
+{
+"order": 17,
+"flagged": [
+"esophagitis"
+],
+"confirmed": [
+"esophagitis"
+],
+"observation": "The flagged frame shows patchy white exudate and some mucosal erythema, but no clear erosions or ulcerations. The appearance is consistent with esophagitis, likely with exudate."
+},
+{
+"order": 24,
+"flagged": [
+"ulcer"
+],
+"confirmed": [],
+"observation": "The flagged frame shows a patch of yellowish material with bubbles overlying the mucosa, without clear evidence of a mucosal break with depth or a red rim. The appearance is consistent with debris and bubbles rather than an ulcer."
+},
+{
+"order": 27,
+"flagged": [
+"esophagitis"
+],
+"confirmed": [
+"esophagitis"
+],
+"observation": "The flagged frame shows patchy pale exudate and some mucosal erythema, but no clear erosions or ulcerations are visible. The appearance is consistent with esophagitis, with exudate and inflamed mucosa."
+},
+{
+"order": 71,
+"flagged": [
+"esophagitis"
+],
+"confirmed": [],
+"observation": "The flagged frame shows patchy white and yellow material overlying the mucosa, with some background erythema, but no clear evidence of mucosal breaks, erosions, or exudate typical of esophagitis. The appearance is most consistent with adherent debris or food residue."
+},
+{
+"order": 72,
+"flagged": [
+"ulcer"
+],
+"confirmed": [
+"ulcer"
+],
+"observation": "The flagged frame shows a well-demarcated mucosal break with depth and a yellowish-white base, surrounded by erythematous mucosa, consistent with an ulcer."
+},
+{
+"order": 73,
+"flagged": [
+"celiac"
+],
+"confirmed": [],
+"observation": "The flagged frame shows a patch of pale, slightly elevated mucosa with a somewhat irregular border, but there is no clear evidence of villous atrophy, scalloping, mosaic pattern, or fissuring."
+},
+{
+"order": 121,
+"flagged": [
+"ulcer"
+],
+"confirmed": [],
+"observation": "The flagged frame shows a linear whitish strand overlying the mucosa, without clear evidence of a mucosal break with depth or a fibrin base. There is no definite ulceration visible."
+},
+{
+"order": 122,
+"flagged": [
+"polyp"
+],
+"confirmed": [
+"polyp"
+],
+"observation": "The flagged frame shows a well-circumscribed, protruding, reddish lesion with a smooth surface, consistent with a mucosal polyp."
+},
+{
+"order": 138,
+"flagged": [
+"ulcer"
+],
+"confirmed": [
+"ulcer"
+],
+"observation": "The flagged frame shows a mucosal break with depth and a white-yellow base, surrounded by a red rim, consistent with an ulcer. There is also some debris present, but the ulcer features are clearly visible."
+},
+{
+"order": 192,
+"flagged": [
+"ulcer"
+],
+"confirmed": [
+"ulcer"
+],
+"observation": "The flagged frame shows a well-demarcated mucosal break with depth and a whitish base, surrounded by a red rim, consistent with an ulcer."
+},
+{
+"order": 232,
+"flagged": [
+"cancer"
+],
+"confirmed": [],
+"observation": "The flagged frame shows a large amount of bubbles and debris partially obscuring the mucosa, with no clear evidence of a mass or other mucosal lesion."
+},
+{
+"order": 327,
+"flagged": [
+"ulcer"
+],
+"confirmed": [
+"ulcer"
+],
+"observation": "The flagged frame shows a well-demarcated mucosal break with depth, a yellowish fibrin base, and a surrounding red rim, consistent with an ulcer."
+},
+{
+"order": 328,
+"flagged": [
+"ulcer"
+],
+"confirmed": [
+"ulcer"
+],
+"observation": "The flagged frame shows a mucosal break with depth, a well-defined white/yellow fibrinous base, and a surrounding red rim, consistent with an ulcer."
+},
+{
+"order": 334,
+"flagged": [
+"ulcer"
+],
+"confirmed": [
+"ulcer"
+],
+"observation": "The flagged frame shows a well-demarcated mucosal break with depth and a yellowish fibrinous base, surrounded by a red rim, consistent with an ulcer."
+},
+{
+"order": 339,
+"flagged": [
+"ulcer"
+],
+"confirmed": [
+"ulcer"
+],
+"observation": "The flagged frame shows a well-demarcated mucosal break with depth and a yellowish fibrinous base, surrounded by erythematous mucosa, consistent with an ulcer."
+},
+{
+"order": 354,
+"flagged": [
+"esophagitis"
+],
+"confirmed": [],
+"observation": "The flagged frame shows mucosa partially obscured by bubbles and some yellowish fluid, with no clear evidence of mucosal breaks, erosions, or red streaks. The appearance is most consistent with normal mucosa and overlying debris or bile."
+},
+{
+"order": 378,
+"flagged": [
+"ulcer"
+],
+"confirmed": [
+"ulcer"
+],
+"observation": "The flagged frame shows mucosal breaks with depth and a yellowish fibrin base, surrounded by erythematous mucosa, consistent with ulcers."
+},
+{
+"order": 402,
+"flagged": [
+"ulcer"
+],
+"confirmed": [
+"ulcer"
+],
+"observation": "The flagged frame shows a well-demarcated mucosal break with depth, a red base, and a surrounding whitish area, consistent with an ulcer."
+},
+{
+"order": 404,
+"flagged": [
+"ulcer"
+],
+"confirmed": [
+"ulcer"
+],
+"observation": "The flagged frame shows a well-demarcated mucosal break with depth, a red base, and a surrounding whitish area, consistent with an ulcer."
+},
+{
+"order": 420,
+"flagged": [
+"hematin"
+],
+"confirmed": [],
+"observation": "The flagged frame shows a dark, brownish-red area with a shiny surface, but it appears to be a pool of fluid rather than a mucosal lesion. The color and appearance are consistent with bile-stained debris or fluid, not hematin."
+},
+{
+"order": 446,
+"flagged": [
+"ulcer"
+],
+"confirmed": [],
+"observation": "The flagged frame shows a patch of yellowish material adherent to the mucosa, with surrounding reddish mucosa, but there is no clear mucosal break with depth or a defined ulcer base. The appearance is most consistent with adherent debris or food residue rather than an ulcer."
+},
+{
+"order": 451,
+"flagged": [
+"cancer",
+"ulcer"
+],
+"confirmed": [],
+"observation": "The flagged frame shows a large, irregular lesion with a pale, exudative surface and surrounding mucosal disruption, but the lesion appears to be covered with adherent debris or food residue rather than demonstrating clear features of a mass or ulcer."
+},
+{
+"order": 457,
+"flagged": [
+"ulcer"
+],
+"confirmed": [],
+"observation": "The flagged frame shows a patch of mucosa with overlying whitish material and some surrounding erythema, but there is no clear mucosal break with depth or a well-defined ulcer base. The appearance is more consistent with debris or slough rather than a true ulcer."
+},
+{
+"order": 467,
+"flagged": [
+"ulcer"
+],
+"confirmed": [],
+"observation": "The flagged frame shows a patch of dark material with surrounding irregular pale and reddish areas, but there is no clear mucosal break with depth or a well-defined ulcer base. The appearance is more consistent with debris or possibly bile-stained material on the mucosa rather than a true ulcer."
+},
+{
+"order": 483,
+"flagged": [
+"ulcer"
+],
+"confirmed": [],
+"observation": "The flagged frame shows a piece of dark debris or food residue adherent to the mucosa, with no clear mucosal break, depth, or red rim visible. The surrounding mucosa appears normal without evidence of ulceration."
+},
+{
+"order": 486,
+"flagged": [
+"ulcer"
+],
+"confirmed": [
+"ulcer"
+],
+"observation": "The flagged frame shows a mucosal break with depth and a yellowish fibrinous base, surrounded by erythematous mucosa, consistent with an ulcer."
+},
+{
+"order": 500,
+"flagged": [
+"esophagitis"
+],
+"confirmed": [
+"esophagitis"
+],
+"observation": "The flagged frame shows inflamed esophageal mucosa with patchy erythema and whitish exudate, consistent with esophagitis."
+},
+{
+"order": 502,
+"flagged": [
+"esophagitis"
+],
+"confirmed": [
+"esophagitis"
+],
+"observation": "The flagged frame shows patchy mucosal redness with overlying whitish exudate and streaks, consistent with inflamed esophageal mucosa."
+},
+{
+"order": 541,
+"flagged": [
+"esophagitis"
+],
+"confirmed": [],
+"observation": "The flagged frame shows patchy areas of white and yellowish material overlying red mucosa, but there are no clear erosions, ulcers, or exudate. The appearance is most consistent with debris or food residue on the mucosa rather than true esophagitis."
+},
+{
+"order": 547,
+"flagged": [
+"esophagitis"
+],
+"confirmed": [
+"esophagitis"
+],
+"observation": "The flagged frame shows inflamed esophageal mucosa with patchy erythema and whitish exudate, consistent with esophagitis."
+},
+{
+"order": 566,
+"flagged": [
+"ulcer"
+],
+"confirmed": [],
+"observation": "The flagged frame shows a small, superficial, pale lesion with a slightly irregular border and no clear depth, along with some overlying debris and adjacent normal mucosa. There is no definite mucosal break with depth or a fibrin base."
+},
+{
+"order": 569,
+"flagged": [
+"ulcer"
+],
+"confirmed": [
+"ulcer"
+],
+"observation": "The flagged frame shows a mucosal break with depth and a yellowish fibrin base, surrounded by a red rim, consistent with an ulcer. There are also bubbles and some debris present, but the ulcer is clearly visible."
+},
+{
+"order": 593,
+"flagged": [
+"cancer"
+],
+"confirmed": [],
+"observation": "The flagged frame shows bubbles and foam overlying the mucosa, with no clear evidence of a mass or other abnormal mucosal lesion."
+},
+{
+"order": 612,
+"flagged": [
+"ulcer"
+],
+"confirmed": [],
+"observation": "The flagged frame shows a strand of whitish material overlying mucosa with some patchy redness, but there is no clear mucosal break with depth or a fibrin base."
+},
+{
+"order": 615,
+"flagged": [
+"cancer"
+],
+"confirmed": [],
+"observation": "The flagged frame shows a close-up view of mucosa with overlying yellowish material and some reddish areas, but there is no clear evidence of a large, irregular, infiltrative or ulcerated mass. The appearance is more consistent with normal folds and possibly some adherent debris or bile."
+},
+{
+"order": 629,
+"flagged": [
+"ulcer"
+],
+"confirmed": [
+"ulcer"
+],
+"observation": "The flagged frame shows a mucosal break with depth and a white base, surrounded by erythematous mucosa, consistent with an ulcer."
+},
+{
+"order": 647,
+"flagged": [
+"ulcer"
+],
+"confirmed": [],
+"observation": "The flagged frame shows a patch of yellowish material adherent to the mucosa, without clear evidence of a mucosal break with depth or a red rim. The underlying mucosa is not clearly disrupted, and there are no definitive features of an ulcer."
+},
+{
+"order": 715,
+"flagged": [
+"cancer"
+],
+"confirmed": [
+"cancer"
+],
+"observation": "The flagged frame shows a large, irregular, protruding lesion with a heterogeneous surface and possible ulceration, consistent with a mass lesion."
+},
+{
+"order": 718,
+"flagged": [
+"cancer"
+],
+"confirmed": [
+"polyp"
+],
+"observation": "The flagged frame shows a round, raised lesion with a central depression and overlying debris, but the lesion is well-circumscribed and does not display features of a large, irregular, infiltrative or ulcerated mass. The appearance is more consistent with a polypoid lesion rather than a mass."
+},
+{
+"order": 724,
+"flagged": [
+"cancer"
+],
+"confirmed": [],
+"observation": "The flagged frame shows a patch of dark material with bubbles and some overlying debris, but there is no clear evidence of a mass or tumor-like lesion. The mucosal surface appears otherwise unremarkable."
+},
+{
+"order": 725,
+"flagged": [
+"ulcer"
+],
+"confirmed": [],
+"observation": "The flagged frame shows a cluster of bubbles and some debris overlying the mucosa, with no clear mucosal break or ulcer base visible."
+},
+{
+"order": 802,
+"flagged": [
+"ulcer"
+],
+"confirmed": [
+"ulcer"
+],
+"observation": "The flagged frame shows a mucosal break with depth and a yellowish fibrin base, surrounded by erythematous mucosa, consistent with an ulcer."
+},
+{
+"order": 803,
+"flagged": [
+"ulcer"
+],
+"confirmed": [
+"ulcer"
+],
+"observation": "The flagged frame shows a well-demarcated mucosal break with depth and a fibrinous base, surrounded by erythematous mucosa, consistent with an ulcer. There is also some adherent debris, but the ulcer features are clearly visible."
+},
+{
+"order": 817,
+"flagged": [
+"celiac"
+],
+"confirmed": [],
+"observation": "The flagged frame shows normal small bowel mucosa with visible villi and some adherent debris, but no evidence of villous atrophy, scalloping, mosaic pattern, or fissuring."
+},
+{
+"order": 933,
+"flagged": [
+"ulcer"
+],
+"confirmed": [
+"ulcer"
+],
+"observation": "The flagged frame shows a linear mucosal break with depth and a white base, consistent with an ulcer. The surrounding mucosa appears erythematous."
+},
+{
+"order": 934,
+"flagged": [
+"ulcer"
+],
+"confirmed": [
+"erosion"
+],
+"observation": "The flagged frame shows a linear area with a whitish base and surrounding erythema, but without clear evidence of mucosal depth or a red rim; the appearance is more consistent with a superficial mucosal break rather than a true ulcer."
+},
+{
+"order": 936,
+"flagged": [
+"erosion"
+],
+"confirmed": [],
+"observation": "The flagged frame shows a patch of mucosa with a serpiginous yellowish material overlying it, but there is no clear evidence of a mucosal break, depth, or sharply demarcated lesion. The appearance is most consistent with debris or bile rather than an erosion."
+},
+{
+"order": 973,
+"flagged": [
+"cancer"
+],
+"confirmed": [
+"cancer"
+],
+"observation": "The flagged frame shows a large, irregular, infiltrative lesion with a heterogeneous surface and areas of ulceration, consistent with a mass lesion."
+},
+{
+"order": 974,
+"flagged": [
+"ulcer"
+],
+"confirmed": [
+"ulcer"
+],
+"observation": "The flagged frame shows a well-demarcated mucosal break with depth, a yellowish fibrin base, and a surrounding red rim, consistent with an ulcer."
+},
+{
+"order": 989,
+"flagged": [
+"esophagitis"
+],
+"confirmed": [
+"esophagitis"
+],
+"observation": "The flagged frame shows longitudinal whitish exudate and streaks on a background of erythematous mucosa, consistent with esophagitis."
+},
+{
+"order": 1001,
+"flagged": [
+"esophagitis"
+],
+"confirmed": [],
+"observation": "The flagged frame shows normal mucosa with overlying bubbles and some debris, but no clear evidence of mucosal breaks, erythema, or exudate."
+},
+{
+"order": 1054,
+"flagged": [
+"esophagitis"
+],
+"confirmed": [],
+"observation": "The flagged frame shows normal-appearing esophageal mucosa with some light reflections and possible debris, but no clear evidence of erosions, ulcers, erythema, or exudate."
+},
+{
+"order": 1067,
+"flagged": [
+"cancer"
+],
+"confirmed": [],
+"observation": "The flagged frame shows a well-circumscribed, raised lesion with a smooth surface and no clear features of ulceration, infiltration, or irregularity. The appearance is more consistent with a prominent fold or possibly a sessile polyp, but there are no defining features of a mass."
+},
+{
+"order": 1071,
+"flagged": [
+"ulcer"
+],
+"confirmed": [
+"ulcer"
+],
+"observation": "The flagged frame shows a well-demarcated mucosal break with depth, a white base, and a surrounding red rim, consistent with an ulcer."
+},
+{
+"order": 1090,
+"flagged": [
+"ulcer"
+],
+"confirmed": [
+"ulcer"
+],
+"observation": "The flagged frame shows a rounded area with a white base and surrounding erythematous rim, consistent with a mucosal break with depth, characteristic of an ulcer."
+},
+{
+"order": 1100,
+"flagged": [
+"esophagitis"
+],
+"confirmed": [
+"esophagitis"
+],
+"observation": "The flagged frame shows inflamed esophageal mucosa with linear erosions and whitish exudate, consistent with esophagitis."
+},
+{
+"order": 1174,
+"flagged": [
+"esophagitis"
+],
+"confirmed": [
+"esophagitis"
+],
+"observation": "The flagged frame shows patchy mucosal erythema with overlying whitish exudate, consistent with inflamed esophageal mucosa, but without clear erosions or ulcerations."
+},
+{
+"order": 1191,
+"flagged": [
+"cancer"
+],
+"confirmed": [],
+"observation": "The flagged frame shows a patch of yellowish material overlying the mucosa, with no clear evidence of a large, irregular, ulcerated or infiltrating lesion. The mucosal surface is partially obscured by debris or food residue."
+},
+{
+"order": 1193,
+"flagged": [
+"ulcer"
+],
+"confirmed": [
+"ulcer"
+],
+"observation": "The flagged frame shows a well-demarcated mucosal break with depth, a yellowish fibrinous base, and surrounding erythematous rim, consistent with an ulcer."
+}
+]

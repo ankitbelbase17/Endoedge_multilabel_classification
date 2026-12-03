@@ -1,0 +1,14 @@
+{
+ "config": {
+  "base_run": "v31p1200_galarml_v2",
+  "model": "gpt-4.1",
+  "backend": "online",
+  "context": 1,
+  "system": "You are a senior gastroenterologist double-checking findings in video capsule endoscopy (VCE) frames. A first reader flagged a frame. In capsule studies most such flags turn out to be look-alikes (bile, bubbles, debris, folds, reflections, normal mucosa). Confirm a finding only if its defining features are clearly visible on the mucosa of the flagged frame."
+ },
+ "info": {
+  "flagged": 104,
+  "failed": 0,
+  "confirmed_frames": 28
+ }
+}

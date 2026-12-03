@@ -1,0 +1,24 @@
+video,label,saurin,bleeding_sign,section,multi_section,start_row,end_row,start_frame,end_frame,span_rows,n_pos_frames,start_t,end_t,matches_gt
+31,ulcer,P2,False,small intestine,False,404,412,2085,2125,9,5,0.01621,0.01653,False
+31,ulcer,P2,False,small intestine,False,418,437,2155,2250,20,18,0.01678,0.01754,False
+31,ulcer,P2,False,small intestine,False,444,448,2285,2305,5,4,0.01782,0.01798,False
+31,ulcer,P2,False,small intestine,False,674,685,3435,3490,12,12,0.02705,0.02749,False
+31,ulcer,P2,False,small intestine,False,731,734,3720,3735,4,4,0.02934,0.02946,False
+31,ulcer,P2,False,small intestine,False,803,814,4080,4135,12,12,0.03223,0.03267,False
+31,ulcer,P2,False,stomach,False,1157,1161,5850,5870,5,4,0.04643,0.04659,False
+31,ulcer,P2,False,stomach,False,1169,1178,5910,5955,10,9,0.04691,0.04728,False
+31,polyp,P2,False,stomach,False,899,905,4560,4590,7,6,0.03608,0.03632,False
+31,active bleeding,P2,True,stomach,False,330,333,1715,1730,4,4,0.01324,0.01336,False
+31,erythema,P1,False,small intestine,False,5,9,90,110,5,4,0.0002,0.00036,False
+31,erythema,P1,False,small intestine,False,227,231,1200,1220,5,5,0.00911,0.00927,False
+31,erythema,P1,False,small intestine,False,378,383,1955,1980,6,6,0.01517,0.01537,False
+31,erythema,P1,False,small intestine,False,476,478,2445,2455,3,3,0.0191,0.01918,False
+31,erythema,P1,False,stomach,False,595,596,3040,3045,2,2,0.02388,0.02392,False
+31,erythema,P1,False,stomach,False,612,634,3125,3235,23,23,0.02456,0.02544,False
+31,erythema,P1,False,small intestine,False,679,696,3460,3545,18,18,0.02725,0.02793,False
+31,erythema,P1,False,small intestine,False,702,704,3575,3585,3,3,0.02817,0.02825,False
+31,erythema,P1,False,small intestine,False,936,946,4745,4795,11,9,0.03756,0.03796,False
+31,erythema,P1,False,small intestine,False,1057,1059,5350,5360,3,3,0.04242,0.0425,False
+31,erythema,P1,False,small intestine,False,1100,1119,5565,5660,20,16,0.04414,0.04491,False
+31,erythema,P1,False,stomach,False,1187,1197,6000,6050,11,11,0.04764,0.04804,False
+31,erosion,P1,False,stomach,False,449,467,2310,2400,19,14,0.01802,0.01874,False

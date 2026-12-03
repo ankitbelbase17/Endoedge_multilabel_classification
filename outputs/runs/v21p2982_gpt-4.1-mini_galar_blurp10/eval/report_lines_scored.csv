@@ -1,0 +1,15 @@
+landmark,section,text,categories,negated,cited_frames
+esophagus,esophagus,A white foreign body is lodged in the esophageal lumen with surrounding mucosa appearing slightly inflamed.,['foreign body'],[],"[3745, 3815]"
+esophagus,esophagus,There is a patch of erythematous mucosa with some bubbles or foam on the right side of the esophageal lumen.,['erythema'],[],[3810]
+esophagus,esophagus,"The mucosa shows erythema and irregularity consistent with inflammation, and a white exudate patch suggestive of esophagitis is present.","['erythema', 'esophagitis', 'inflammation']",[],"[3820, 4335]"
+stomach,stomach,"The gastric mucosa exhibits multiple ulcers and erosions, many of which are covered with white exudate or have a whitish base.","['erosion', 'ulcer']",[],"[150, 170, 290]"
+stomach,stomach,"There is diffuse erythema and patchy areas of redness throughout the gastric mucosa, indicating inflammation.","['erythema', 'inflammation']",[],"[225, 265]"
+stomach,stomach,"White, stringy foreign material or residue is adherent to the gastric mucosa in several locations.",[],[],"[100, 110]"
+duodenum,small intestine,"Multiple white, irregular foreign material deposits are adherent to the duodenal mucosa.",[],[],"[1715, 1720, 1730, 1750, 1760, 1765]"
+duodenum,small intestine,There are areas of patchy erythema with mucosal irregularity and discoloration on the duodenal mucosa.,['erythema'],[],"[3685, 4145, 4150, 4165, 4180, 5060, 5645]"
+duodenum,small intestine,"The mucosa exhibits a scalloped and mosaic pattern consistent with celiac disease changes, and a small, rounded polypoid lesion is present.","['celiac', 'polyp']",[],"[4265, 4975]"
+ileum,small intestine,The ileum shows a patchy area of erythematous mucosa.,['erythema'],[],[9100]
+ileum,small intestine,"A small, dark mucosal erosion is also present near the center-left.",['erosion'],[],[9105]
+cecum,colon,"A needle-like foreign body is embedded in the cecal mucosa, and a dark elongated foreign body is lodged between mucosal folds.",['foreign body'],[],"[25, 40]"
+cecum,colon,"Multiple white, irregularly shaped foreign materials and plaque-like lesions are adherent to the mucosal surface, suggestive of debris or pseudomembranes.",[],[],"[330, 340]"
+cecum,colon,"There is a small localized area of erythema and visible fecal material within the cecal lumen, along with a patch of erythematous mucosa.",['erythema'],[],"[360, 375, 1545]"

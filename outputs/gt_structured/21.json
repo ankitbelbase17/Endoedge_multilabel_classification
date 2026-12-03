@@ -1,0 +1,207 @@
+{
+ "video": 21,
+ "system": "PillCam SB3",
+ "split": "trainval",
+ "n_frames": 7478,
+ "event_gap_rows": 3,
+ "sections_visited": [
+  "mouth",
+  "esophagus",
+  "stomach",
+  "small intestine",
+  "colon"
+ ],
+ "reached_colon": true,
+ "transit_rows": {
+  "gastric": 743,
+  "small_bowel": 4639
+ },
+ "landmarks_first_frame": {
+  "z-line": 90,
+  "pylorus": 3745,
+  "ampulla of vater": null,
+  "ileocecal valve": 26955
+ },
+ "findings_by_section": {
+  "stomach": [
+   {
+    "label": "erosion",
+    "saurin": "P1",
+    "repo_finding_type": "erosion",
+    "n_events": 3,
+    "n_pos_frames": 6,
+    "frames": [
+     [
+      325,
+      330
+     ],
+     [
+      360,
+      360
+     ],
+     [
+      855,
+      865
+     ]
+    ]
+   }
+  ],
+  "small intestine": [
+   {
+    "label": "blood",
+    "saurin": "P2",
+    "repo_finding_type": "bleeding",
+    "n_events": 3,
+    "n_pos_frames": 13,
+    "frames": [
+     [
+      4055,
+      4075
+     ],
+     [
+      7970,
+      7995
+     ],
+     [
+      8940,
+      8945
+     ]
+    ]
+   },
+   {
+    "label": "lymphangioectasis",
+    "saurin": "P0",
+    "repo_finding_type": "other",
+    "n_events": 7,
+    "n_pos_frames": 32,
+    "frames": [
+     [
+      8940,
+      8945
+     ],
+     [
+      25170,
+      25180
+     ],
+     [
+      25260,
+      25280
+     ],
+     [
+      25325,
+      25340
+     ],
+     [
+      25425,
+      25455
+     ],
+     [
+      25485,
+      25485
+     ],
+     [
+      25525,
+      25595
+     ]
+    ]
+   },
+   {
+    "label": "polyp",
+    "saurin": "P2",
+    "repo_finding_type": "polyp",
+    "n_events": 16,
+    "n_pos_frames": 289,
+    "frames": [
+     [
+      24690,
+      24715
+     ],
+     [
+      24750,
+      24755
+     ],
+     [
+      24865,
+      24865
+     ],
+     [
+      24900,
+      25025
+     ],
+     [
+      25110,
+      25160
+     ],
+     [
+      25220,
+      25280
+     ],
+     [
+      25325,
+      25340
+     ],
+     [
+      25425,
+      25455
+     ],
+     [
+      25485,
+      25485
+     ],
+     [
+      25525,
+      25720
+     ],
+     [
+      25745,
+      26075
+     ],
+     [
+      26110,
+      26160
+     ],
+     [
+      26215,
+      26545
+     ],
+     [
+      26580,
+      26685
+     ],
+     [
+      26715,
+      26870
+     ],
+     [
+      26940,
+      27005
+     ]
+    ]
+   },
+   {
+    "label": "erosion",
+    "saurin": "P1",
+    "repo_finding_type": "erosion",
+    "n_events": 2,
+    "n_pos_frames": 6,
+    "frames": [
+     [
+      26795,
+      26795
+     ],
+     [
+      26850,
+      26870
+     ]
+    ]
+   }
+  ]
+ },
+ "study_labels": [
+  "blood",
+  "erosion",
+  "lymphangioectasis",
+  "polyp"
+ ],
+ "study_saurin_max": "P2"
+}
